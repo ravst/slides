@@ -1,0 +1,2312 @@
+{
+  "version": 3.1,
+  "presentation": "Symbolic Circuit Garbling in Lean",
+  "slideDict": {
+    "new_slide": "Title",
+    "Circuit_Garbling": "Circuit_Garbling",
+    "Symbolic_Crypto": "Symbolic_Crypto",
+    "Lean": "Lean",
+    "Garbling_NAND": "Garbling_NAND",
+    "Arbitrary_circuit": "Arbitrary_circuit",
+    "Sequential": "Sequential",
+    "Parallel": "Parallel",
+    "Duplicate": "Duplicate",
+    "Computational": "Computational",
+    "Symbolic": "Symbolic",
+    "Normalization": "Normalization",
+    "Masking": "Masking",
+    "Key_extraction": "Key_extraction",
+    "Variable_renaming": "Variable_renaming",
+    "Hiding": "Hiding",
+    "Fixpoint": "Fixpoint"
+  },
+  "tree": {
+    "type": "child",
+    "name": "Title",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "Formally_Verified_in_Lean",
+        "enabled": "enabled",
+        "name": "Verified Formally",
+        "merged": false,
+        "keywords": [
+          "Verified Formally"
+        ],
+        "eventId": "18"
+      },
+      {
+        "type": "show",
+        "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+        "enabled": "enabled",
+        "name": "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+        "merged": false,
+        "keywords": [
+          "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański"
+        ],
+        "eventId": "5"
+      },
+      {
+        "type": "show",
+        "id": "B__Li_and_D__Micciancio__Symbolic_security_of_garbled_circuits___2018__",
+        "enabled": "enabled",
+        "name": "B. Li and D. Micciancio. Symbolic security of garbled circuits. (2018).",
+        "merged": false,
+        "keywords": [
+          "B. Li and D. Micciancio. Symbolic security of garbled circuits. (2018)."
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "show",
+        "id": "Circuit_Garbling2",
+        "enabled": "enabled",
+        "name": "Circuit Garbling",
+        "merged": false,
+        "keywords": [
+          "Circuit Garbling"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "show",
+        "id": "Symbolic_Cryptography",
+        "enabled": "enabled",
+        "name": "Symbolic Cryptography",
+        "merged": false,
+        "keywords": [
+          "Symbolic Cryptography"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "show",
+        "id": "lean_logo_1",
+        "enabled": "enabled",
+        "name": "lean_logo 1",
+        "merged": false,
+        "keywords": [
+          "lean_logo 1"
+        ],
+        "eventId": "17"
+      },
+      {
+        "type": "child",
+        "name": "Circuit Garbling",
+        "id": "Circuit_Garbling",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_protocol_used_for_implementing_multi_party_computation_",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "A_way_of_obscuring_a_cirucit_and_its_input_in_a_way_that_allows_for_computing_the_circuit__without_revealing_the_input_",
+            "enabled": "enabled",
+            "name": "A way of obscuring a cirucit and its input in a way that allows for computing the circuit, without revealing the input.",
+            "merged": false,
+            "keywords": [
+              "A way of obscuring a cirucit and its input in a way that allows for computing the circuit, without revealing the input."
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Garble____circuit__input_____circuit___input__",
+            "enabled": "enabled",
+            "name": "Garble : (circuit, input) ↦ (circuit', input')",
+            "merged": false,
+            "keywords": [
+              "Garble : (circuit, input) ↦ (circuit', input')"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Correctness",
+            "enabled": "enabled",
+            "name": "Correctness",
+            "merged": false,
+            "keywords": [
+              "Correctness"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Privacy",
+            "enabled": "enabled",
+            "name": "Privacy",
+            "merged": false,
+            "keywords": [
+              "Privacy"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Evaluate____circuit___input_____output",
+            "enabled": "enabled",
+            "name": "Evaluate : (circuit’, input’) ↦ output",
+            "merged": false,
+            "keywords": [
+              "Evaluate : (circuit’, input’) ↦ output"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Evaluate_Garble_C__x_____C_x_",
+            "enabled": "enabled",
+            "name": "Evaluate(Garble(C, x)) = C(x)",
+            "merged": true,
+            "keywords": [
+              "Evaluate(Garble(C, x)) = C(x)"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Simulate____circuit__output_____circuit___input__",
+            "enabled": "enabled",
+            "name": "Simulate : (circuit, output) ↦ (circuit’, input’)",
+            "merged": false,
+            "keywords": [
+              "Simulate : (circuit, output) ↦ (circuit’, input’)"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Simulate_C__C_x_____Garble_C__x_",
+            "enabled": "enabled",
+            "name": "Simulate(C, C(x)) ≃ Garble(C, x)",
+            "merged": true,
+            "keywords": [
+              "Simulate(C, C(x)) ≃ Garble(C, x)"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Group_10",
+            "enabled": "enabled",
+            "name": "En : (masterInput’, input ∈ {0,1}*) ↦ (input’ ∈ Tⁿ)",
+            "merged": false,
+            "keywords": [
+              "Gb : (circuit) ↦ (circuit', masterInput’ ∈ (T²)ⁿ)",
+              "En : (masterInput’, input ∈ {0,1}*) ↦ (input’ ∈ Tⁿ)"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "child",
+            "name": "Garbling NAND",
+            "id": "Garbling_NAND",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_4",
+                "enabled": "enabled",
+                "name": "NAND",
+                "merged": false,
+                "keywords": [
+                  "NAND"
+                ],
+                "eventId": "32"
+              },
+              {
+                "type": "show",
+                "id": "_k_1_T__k_1_F_",
+                "enabled": "enabled",
+                "name": "(k_1^T, k_1^F)",
+                "merged": false,
+                "keywords": [
+                  "(k_1^T, k_1^F)"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "_k_2_T__k_2_F_",
+                "enabled": "enabled",
+                "name": "(k_2^T, k_2^F)",
+                "merged": false,
+                "keywords": [
+                  "(k_2^T, k_2^F)"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "_k_3_T__k_3_F_",
+                "enabled": "enabled",
+                "name": "(k_3^T, k_3^F)",
+                "merged": false,
+                "keywords": [
+                  "(k_3^T, k_3^F)"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Table_1",
+                "enabled": "enabled",
+                "name": "Table 1",
+                "merged": false,
+                "keywords": [
+                  "Table 1"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Enc__k_1_F__Enc__k_2_F__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^F}(Enc_{k_2^F}(k_3^T))",
+                "merged": false,
+                "keywords": [
+                  "Enc_{k_1^F}(Enc_{k_2^F}(k_3^T))"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Enc__k_1_F__Enc__k_2_T__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^F}(Enc_{k_2^T}(k_3^T))",
+                "merged": false,
+                "keywords": [
+                  "Enc_{k_1^F}(Enc_{k_2^T}(k_3^T))"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Enc__k_1_T__Enc__k_2_F__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^T}(Enc_{k_2^F}(k_3^T))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^T}(Enc_{k_2^F}(k_3^T))"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Enc__k_1_T__Enc__k_2_T__k_3_F__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^T}(Enc_{k_2^T}(k_3^F))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^T}(Enc_{k_2^T}(k_3^F))"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "animate",
+                "id": "Group_4",
+                "enabled": "enabled",
+                "name": "NAND",
+                "merged": false,
+                "keywords": [
+                  "NAND"
+                ],
+                "eventId": "13",
+                "params": {
+                  "x": -283,
+                  "y": -6
+                }
+              },
+              {
+                "type": "animate",
+                "id": "Enc__k_1_F__Enc__k_2_T__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^F}(Enc_{k_2^T}(k_3^T))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^F}(Enc_{k_2^T}(k_3^T))"
+                ],
+                "eventId": "15",
+                "params": {
+                  "x": -91.0291748046875,
+                  "y": -356
+                }
+              },
+              {
+                "type": "animate",
+                "id": "Enc__k_1_F__Enc__k_2_F__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^F}(Enc_{k_2^F}(k_3^T))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^F}(Enc_{k_2^F}(k_3^T))"
+                ],
+                "eventId": "14",
+                "params": {
+                  "x": -91.0291748046875,
+                  "y": -275
+                }
+              },
+              {
+                "type": "animate",
+                "id": "Enc__k_1_T__Enc__k_2_F__k_3_T__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^T}(Enc_{k_2^F}(k_3^T))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^T}(Enc_{k_2^F}(k_3^T))"
+                ],
+                "eventId": "16",
+                "params": {
+                  "x": -91.0291748046875,
+                  "y": -337
+                }
+              },
+              {
+                "type": "animate",
+                "id": "Enc__k_1_T__Enc__k_2_T__k_3_F__",
+                "enabled": "enabled",
+                "name": "Enc_{k_1^T}(Enc_{k_2^T}(k_3^F))",
+                "merged": true,
+                "keywords": [
+                  "Enc_{k_1^T}(Enc_{k_2^T}(k_3^F))"
+                ],
+                "eventId": "17",
+                "params": {
+                  "x": -91.0291748046875,
+                  "y": -483
+                }
+              },
+              {
+                "type": "show",
+                "id": "Arrow_4",
+                "enabled": "enabled",
+                "name": "Arrow 4",
+                "merged": true,
+                "keywords": [
+                  "Arrow 4"
+                ],
+                "eventId": "18"
+              },
+              {
+                "type": "animate",
+                "id": "_k_3_T__k_3_F_",
+                "enabled": "enabled",
+                "name": "(k_3^T, k_3^F)",
+                "merged": true,
+                "keywords": [
+                  "(k_3^T, k_3^F)"
+                ],
+                "eventId": "27",
+                "params": {
+                  "x": -283,
+                  "y": -7
+                }
+              },
+              {
+                "type": "animate",
+                "id": "_k_1_T__k_1_F_",
+                "enabled": "enabled",
+                "name": "(k_1^T, k_1^F)",
+                "merged": true,
+                "keywords": [
+                  "(k_1^T, k_1^F)"
+                ],
+                "eventId": "28",
+                "params": {
+                  "x": -281,
+                  "y": -4
+                }
+              },
+              {
+                "type": "animate",
+                "id": "_k_2_T__k_2_F_",
+                "enabled": "enabled",
+                "name": "(k_2^T, k_2^F)",
+                "merged": true,
+                "keywords": [
+                  "(k_2^T, k_2^F)"
+                ],
+                "eventId": "29",
+                "params": {
+                  "x": -283.0291748046875,
+                  "y": -3
+                }
+              },
+              {
+                "type": "show",
+                "id": "Enc__k_1_T__Enc__k_2_F__k_3_T__2",
+                "enabled": "enabled",
+                "name": "k_3^T",
+                "merged": false,
+                "keywords": [
+                  "k_3^T"
+                ],
+                "eventId": "23"
+              },
+              {
+                "type": "show",
+                "id": "_",
+                "enabled": "enabled",
+                "name": ",",
+                "merged": true,
+                "keywords": [
+                  ","
+                ],
+                "eventId": "24"
+              },
+              {
+                "type": "show",
+                "id": "k_3_T",
+                "enabled": "enabled",
+                "name": "(",
+                "merged": true,
+                "keywords": [
+                  "("
+                ],
+                "eventId": "25"
+              },
+              {
+                "type": "show",
+                "id": "_2",
+                "enabled": "enabled",
+                "name": ")",
+                "merged": true,
+                "keywords": [
+                  ")"
+                ],
+                "eventId": "26"
+              }
+            ],
+            "keywords": [
+              "NAND",
+              "Garbling NAND"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "_k_1_T__k_1_F_": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "_k_2_T__k_2_F_": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "_k_3_T__k_3_F_": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "Table_1": {
+                "opacity": 1
+              },
+              "Enc__k_1_F__Enc__k_2_F__k_3_T__": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "Enc__k_1_F__Enc__k_2_T__k_3_T__": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "Enc__k_1_T__Enc__k_2_F__k_3_T__": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "Enc__k_1_T__Enc__k_2_T__k_3_F__": {
+                "opacity": 1,
+                "x": 0,
+                "y": 0
+              },
+              "Group_4": {
+                "x": 0,
+                "y": 0,
+                "opacity": 1
+              },
+              "Arrow_4": {
+                "opacity": 1
+              },
+              "Enc__k_1_T__Enc__k_2_F__k_3_T__2": {
+                "opacity": 1
+              },
+              "_": {
+                "opacity": 1
+              },
+              "k_3_T": {
+                "opacity": 1
+              },
+              "_2": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Arbitrary circuit",
+            "id": "Arbitrary_circuit",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                "enabled": "enabled",
+                "name": "All functions can be obtained from the NAND gates using the following two types of composition.",
+                "merged": false,
+                "keywords": [
+                  "All functions can be obtained from the NAND gates using the following two types of composition."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "child",
+                "name": "Sequential",
+                "id": "Sequential",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "Group_4",
+                    "enabled": "enabled",
+                    "name": "X",
+                    "merged": false,
+                    "keywords": [
+                      "X"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_5",
+                    "enabled": "enabled",
+                    "name": "Y",
+                    "merged": true,
+                    "keywords": [
+                      "Y"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_1_T__k_1_F_",
+                    "enabled": "enabled",
+                    "name": "(k_1^T, k_1^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_1^T, k_1^F)"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_2_T__k_2_F_",
+                    "enabled": "enabled",
+                    "name": "(k_2^T, k_2^F)",
+                    "merged": true,
+                    "keywords": [
+                      "(k_2^T, k_2^F)"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_3_T__k_3_F_",
+                    "enabled": "enabled",
+                    "name": "(k_3^T, k_3^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_3^T, k_3^F)"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_4_T__k_4_F_",
+                    "enabled": "enabled",
+                    "name": "(k_4^T, k_4^F)",
+                    "merged": true,
+                    "keywords": [
+                      "(k_4^T, k_4^F)"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_5_T__k_5_F_",
+                    "enabled": "enabled",
+                    "name": "(k_5^T, k_5^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_5^T, k_5^F)"
+                    ],
+                    "eventId": "7"
+                  }
+                ],
+                "keywords": [
+                  "Sequential Composition",
+                  "Sequential"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "_k_1_T__k_1_F_": {
+                    "opacity": 1
+                  },
+                  "_k_2_T__k_2_F_": {
+                    "opacity": 1
+                  },
+                  "_k_3_T__k_3_F_": {
+                    "opacity": 1
+                  },
+                  "_k_4_T__k_4_F_": {
+                    "opacity": 1
+                  },
+                  "_k_5_T__k_5_F_": {
+                    "opacity": 1
+                  },
+                  "Group_4": {
+                    "opacity": 1
+                  },
+                  "Group_5": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Parallel",
+                "id": "Parallel",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "_k_1_T__k_1_F_2",
+                    "enabled": "enabled",
+                    "name": "(k_1^T, k_1^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_1^T, k_1^F)"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_2_T__k_2_F_2",
+                    "enabled": "enabled",
+                    "name": "(k_2^T, k_2^F)",
+                    "merged": true,
+                    "keywords": [
+                      "(k_2^T, k_2^F)"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_3_T__k_3_F_2",
+                    "enabled": "enabled",
+                    "name": "(k_3^T, k_3^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_3^T, k_3^F)"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_4_T__k_4_F_2",
+                    "enabled": "enabled",
+                    "name": "(k_4^T, k_4^F)",
+                    "merged": false,
+                    "keywords": [
+                      "(k_4^T, k_4^F)"
+                    ],
+                    "eventId": "10"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_5_T__k_5_F_",
+                    "enabled": "enabled",
+                    "name": "(k_5^T, k_5^F)",
+                    "merged": true,
+                    "keywords": [
+                      "(k_5^T, k_5^F)"
+                    ],
+                    "eventId": "11"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_k_6_T__k_6_F_",
+                    "enabled": "enabled",
+                    "name": "(k_6^T, k_6^F)",
+                    "merged": true,
+                    "keywords": [
+                      "(k_6^T, k_6^F)"
+                    ],
+                    "eventId": "12"
+                  }
+                ],
+                "keywords": [
+                  "Parallel Composition",
+                  "X",
+                  "Y",
+                  "Parallel"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "_k_1_T__k_1_F_2": {
+                    "opacity": 1
+                  },
+                  "_k_2_T__k_2_F_2": {
+                    "opacity": 1
+                  },
+                  "_k_3_T__k_3_F_2": {
+                    "opacity": 1
+                  },
+                  "_k_4_T__k_4_F_2": {
+                    "opacity": 1
+                  },
+                  "_k_5_T__k_5_F_": {
+                    "opacity": 1
+                  },
+                  "_k_6_T__k_6_F_": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "Arbitrary Function",
+              "Arbitrary circuit"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "A_protocol_used_for_implementing_multi_party_computation_": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Duplicate",
+            "id": "Duplicate",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "_k_1_T__k_1_F_2",
+                "enabled": "enabled",
+                "name": "(k_1^T, k_1^F)",
+                "merged": false,
+                "keywords": [
+                  "(k_1^T, k_1^F)"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Use_a_secure__length_doubling_pseudorandom_generator_",
+                "enabled": "enabled",
+                "name": "Use a secure, length-doubling pseudorandom generator.",
+                "merged": false,
+                "keywords": [
+                  "Use a secure, length-doubling pseudorandom generator."
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "__textrm_PRG__0_k_1_T____textrm_PRG__0_k_1_F__",
+                "enabled": "enabled",
+                "name": "(\\textrm{PRG}_0(k_1^T), \\textrm{PRG}_0(k_1^F))",
+                "merged": false,
+                "keywords": [
+                  "(\\textrm{PRG}_0(k_1^T), \\textrm{PRG}_0(k_1^F))"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "__textrm_PRG__1_k_1_T____textrm_PRG__1_k_1_F__",
+                "enabled": "enabled",
+                "name": "(\\textrm{PRG}_1(k_1^T), \\textrm{PRG}_1(k_1^F))",
+                "merged": true,
+                "keywords": [
+                  "(\\textrm{PRG}_1(k_1^T), \\textrm{PRG}_1(k_1^F))"
+                ],
+                "eventId": "3"
+              }
+            ],
+            "keywords": [
+              "Duplicate"
+            ],
+            "eventId": "3",
+            "originalParams": {
+              "_k_1_T__k_1_F_2": {
+                "opacity": 1
+              },
+              "__textrm_PRG__0_k_1_T____textrm_PRG__0_k_1_F__": {
+                "opacity": 1
+              },
+              "__textrm_PRG__1_k_1_T____textrm_PRG__1_k_1_F__": {
+                "opacity": 1
+              },
+              "Use_a_secure__length_doubling_pseudorandom_generator_": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Circuit Garbling"
+        ],
+        "eventId": "12",
+        "originalParams": {
+          "A_protocol_used_for_implementing_multi_party_computation_": {
+            "opacity": 1
+          },
+          "A_way_of_obscuring_a_cirucit_and_its_input_in_a_way_that_allows_for_computing_the_circuit__without_revealing_the_input_": {
+            "opacity": 1
+          },
+          "Garble____circuit__input_____circuit___input__": {
+            "opacity": 1
+          },
+          "Correctness": {
+            "opacity": 1
+          },
+          "Privacy": {
+            "opacity": 1
+          },
+          "Evaluate____circuit___input_____output": {
+            "opacity": 1
+          },
+          "Evaluate_Garble_C__x_____C_x_": {
+            "opacity": 1
+          },
+          "Simulate____circuit__output_____circuit___input__": {
+            "opacity": 1
+          },
+          "Simulate_C__C_x_____Garble_C__x_": {
+            "opacity": 1
+          },
+          "Group_10": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Symbolic Crypto",
+        "id": "Symbolic_Crypto",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_protocol_used_for_implementing_multi_party_computation_",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "Group_11",
+            "enabled": "enabled",
+            "name": "1 ∈ \\mathbb{B}",
+            "merged": false,
+            "keywords": [
+              "1 ∈ \\mathbb{B}"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "Group 13",
+            "merged": false,
+            "keywords": [
+              "Group 13"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "show",
+            "id": "Group_14",
+            "enabled": "enabled",
+            "name": "Group 14",
+            "merged": false,
+            "keywords": [
+              "Group 14"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "Group_15",
+            "enabled": "enabled",
+            "name": "Group 15",
+            "merged": false,
+            "keywords": [
+              "Group 15"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "Group_18",
+            "enabled": "enabled",
+            "name": "Group 18",
+            "merged": false,
+            "keywords": [
+              "Group 18"
+            ],
+            "eventId": "18"
+          },
+          {
+            "type": "show",
+            "id": "Circuit_Garbling2",
+            "enabled": "enabled",
+            "name": "Circuit Garbling",
+            "merged": false,
+            "keywords": [
+              "Circuit Garbling"
+            ],
+            "eventId": "19"
+          },
+          {
+            "type": "show",
+            "id": "Circuit_Garbling3",
+            "enabled": "enabled",
+            "name": "Circuit Garbling",
+            "merged": false,
+            "keywords": [
+              "Circuit Garbling"
+            ],
+            "eventId": "20"
+          },
+          {
+            "type": "show",
+            "id": "_Leftarrow",
+            "enabled": "enabled",
+            "name": "\\Leftarrow",
+            "merged": false,
+            "keywords": [
+              "\\Leftarrow"
+            ],
+            "eventId": "21"
+          },
+          {
+            "type": "show",
+            "id": "B__Li_and_D__Micciancio__Symbolic_security_of_garbled_circuits___2018__",
+            "enabled": "enabled",
+            "name": "B. Li and D. Micciancio. Symbolic security of garbled circuits. (2018).",
+            "merged": false,
+            "keywords": [
+              "B. Li and D. Micciancio. Symbolic security of garbled circuits. (2018)."
+            ],
+            "eventId": "22"
+          },
+          {
+            "type": "child",
+            "name": "Computational",
+            "id": "Computational",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_3",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_4",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_19",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Group_21",
+                "enabled": "enabled",
+                "name": "Group 21",
+                "merged": false,
+                "keywords": [
+                  "Group 21"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "_textrm_for_all_choices_of_encryption_scheme_and_pseudorandom_generators__",
+                "enabled": "enabled",
+                "name": "\\textrm{for all choices of encryption scheme and pseudorandom generators.}",
+                "merged": false,
+                "keywords": [
+                  "\\textrm{for all choices of encryption scheme and pseudorandom generators.}"
+                ],
+                "eventId": "6"
+              }
+            ],
+            "keywords": [
+              "Computational"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "A_protocol_used_for_implementing_multi_party_computation_": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_2": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_4": {
+                "opacity": 1
+              },
+              "Group_19": {
+                "opacity": 1
+              },
+              "Group_21": {
+                "opacity": 1
+              },
+              "_textrm_for_all_choices_of_encryption_scheme_and_pseudorandom_generators__": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_3": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Symbolic",
+            "id": "Symbolic",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Circuit_Garbling2",
+                "enabled": "enabled",
+                "name": "Circuit Garbling",
+                "merged": false,
+                "keywords": [
+                  "Circuit Garbling"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Circuit_Garbling3",
+                "enabled": "enabled",
+                "name": "Circuit Garbling",
+                "merged": false,
+                "keywords": [
+                  "Circuit Garbling"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Circuit_Garbling4",
+                "enabled": "enabled",
+                "name": "Circuit Garbling",
+                "merged": false,
+                "keywords": [
+                  "Circuit Garbling"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Group_22",
+                "enabled": "enabled",
+                "name": "Group 22",
+                "merged": false,
+                "keywords": [
+                  "Group 22"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "child",
+                "name": "Normalization",
+                "id": "Normalization",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                    "enabled": "enabled",
+                    "name": "A protocol used for implementing multi-party computation.",
+                    "merged": false,
+                    "keywords": [
+                      "A protocol used for implementing multi-party computation."
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_23",
+                    "enabled": "enabled",
+                    "name": "Group 23",
+                    "merged": false,
+                    "keywords": [
+                      "Group 23"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_24",
+                    "enabled": "enabled",
+                    "name": "Group 24",
+                    "merged": false,
+                    "keywords": [
+                      "Group 24"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "____b_i__T_1__T_2___rightsquigarrow__pi_b_i__T_2__T_1___",
+                    "enabled": "enabled",
+                    "name": "π[¬ b_i](T_1, T_2) \\rightsquigarrow \\pi[b_i](T_2, T_1)  ",
+                    "merged": false,
+                    "keywords": [
+                      "π[¬ b_i](T_1, T_2) \\rightsquigarrow \\pi[b_i](T_2, T_1)  "
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_25",
+                    "enabled": "enabled",
+                    "name": "A protocol used for implementing multi-party computation.",
+                    "merged": false,
+                    "keywords": [
+                      "A protocol used for implementing multi-party computation."
+                    ],
+                    "eventId": "6"
+                  }
+                ],
+                "keywords": [
+                  "Normalization"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "A_protocol_used_for_implementing_multi_party_computation_": {
+                    "opacity": 1
+                  },
+                  "Group_23": {
+                    "opacity": 1
+                  },
+                  "Group_24": {
+                    "opacity": 1
+                  },
+                  "____b_i__T_1__T_2___rightsquigarrow__pi_b_i__T_2__T_1___": {
+                    "opacity": 1
+                  },
+                  "Group_25": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Variable renaming",
+                "id": "Variable_renaming",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                    "enabled": "enabled",
+                    "name": "A protocol used for implementing multi-party computation.",
+                    "merged": false,
+                    "keywords": [
+                      "A protocol used for implementing multi-party computation."
+                    ],
+                    "eventId": "15"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Boolean_variables",
+                    "enabled": "enabled",
+                    "name": "Boolean variables",
+                    "merged": false,
+                    "keywords": [
+                      "Boolean variables"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Rectangle_52",
+                    "enabled": "enabled",
+                    "name": "Rectangle 5",
+                    "merged": true,
+                    "keywords": [
+                      "Rectangle 5"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "__k_1__k_3__",
+                    "enabled": "enabled",
+                    "name": "b_1 ↦ b_2",
+                    "merged": false,
+                    "keywords": [
+                      "b_1 ↦ b_2"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "__b_1_____b_2",
+                    "enabled": "enabled",
+                    "name": "¬ b_1 ↦ ¬ b_2",
+                    "merged": false,
+                    "keywords": [
+                      "¬ b_1 ↦ ¬ b_2"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_b_3_____b_4",
+                    "enabled": "enabled",
+                    "name": " b_3 ↦ ¬ b_4",
+                    "merged": false,
+                    "keywords": [
+                      " b_3 ↦ ¬ b_4"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "___b_3___b_4",
+                    "enabled": "enabled",
+                    "name": " ¬ b_3 ↦ b_4",
+                    "merged": false,
+                    "keywords": [
+                      " ¬ b_3 ↦ b_4"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Key_variables",
+                    "enabled": "enabled",
+                    "name": "Key variables",
+                    "merged": false,
+                    "keywords": [
+                      "Key variables"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Rectangle_5",
+                    "enabled": "enabled",
+                    "name": "Rectangle 5",
+                    "merged": true,
+                    "keywords": [
+                      "Rectangle 5"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "b_1___b_2",
+                    "enabled": "enabled",
+                    "name": "k_1 ↦ k_2",
+                    "merged": false,
+                    "keywords": [
+                      "k_1 ↦ k_2"
+                    ],
+                    "eventId": "17"
+                  },
+                  {
+                    "type": "show",
+                    "id": "page12",
+                    "enabled": "enabled",
+                    "name": "page1",
+                    "merged": false,
+                    "keywords": [
+                      "page1"
+                    ],
+                    "eventId": "11"
+                  },
+                  {
+                    "type": "show",
+                    "id": "page13",
+                    "enabled": "enabled",
+                    "name": "page1",
+                    "merged": false,
+                    "keywords": [
+                      "page1"
+                    ],
+                    "eventId": "12"
+                  },
+                  {
+                    "type": "show",
+                    "id": "page14",
+                    "enabled": "enabled",
+                    "name": "page1",
+                    "merged": false,
+                    "keywords": [
+                      "page1"
+                    ],
+                    "eventId": "13"
+                  }
+                ],
+                "keywords": [
+                  "Variable renaming"
+                ],
+                "eventId": "4",
+                "originalParams": {
+                  "Boolean_variables": {
+                    "opacity": 1
+                  },
+                  "Rectangle_52": {
+                    "opacity": 1
+                  },
+                  "__k_1__k_3__": {
+                    "opacity": 1
+                  },
+                  "__b_1_____b_2": {
+                    "opacity": 1
+                  },
+                  "_b_3_____b_4": {
+                    "opacity": 1
+                  },
+                  "___b_3___b_4": {
+                    "opacity": 1
+                  },
+                  "Key_variables": {
+                    "opacity": 1
+                  },
+                  "Rectangle_5": {
+                    "opacity": 1
+                  },
+                  "page12": {
+                    "opacity": 1
+                  },
+                  "page13": {
+                    "opacity": 1
+                  },
+                  "page14": {
+                    "opacity": 1
+                  },
+                  "A_protocol_used_for_implementing_multi_party_computation_": {
+                    "opacity": 1
+                  },
+                  "b_1___b_2": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Masking",
+                "id": "Masking",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                    "enabled": "enabled",
+                    "name": "A protocol used for implementing multi-party computation.",
+                    "merged": false,
+                    "keywords": [
+                      "A protocol used for implementing multi-party computation."
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_25",
+                    "enabled": "enabled",
+                    "name": "Group 25",
+                    "merged": false,
+                    "keywords": [
+                      "Group 25"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+                    "enabled": "enabled",
+                    "name": "A protocol used for implementing multi-party computation.",
+                    "merged": false,
+                    "keywords": [
+                      "A protocol used for implementing multi-party computation."
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                    "enabled": "enabled",
+                    "name": "Key Extraction",
+                    "merged": false,
+                    "keywords": [
+                      "Key Extraction"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Hiding2",
+                    "enabled": "enabled",
+                    "name": "Hiding",
+                    "merged": false,
+                    "keywords": [
+                      "Hiding"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Fixpoint2",
+                    "enabled": "enabled",
+                    "name": "Fixpoint",
+                    "merged": false,
+                    "keywords": [
+                      "Fixpoint"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "child",
+                    "name": "Key extraction",
+                    "id": "Key_extraction",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "2"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_k_1__PRG_0_k_2____square__PRG_1_k_3____Enc_k_4__k_5___Enc_k_3_1____mapsto",
+                        "enabled": "enabled",
+                        "name": "(k_1, PRG_0(k_2), \\square_{PRG_1(k_3)}, Enc(k_4, k_5), Enc(k_3,1)) \\mapsto",
+                        "merged": false,
+                        "keywords": [
+                          "(k_1, PRG_0(k_2), \\square_{PRG_1(k_3)}, Enc(k_4, k_5), Enc(k_3,1)) \\mapsto"
+                        ],
+                        "eventId": "3"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__PRG_0_k_2___k_5___",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, PRG_0(k_2), k_5\\} ",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, PRG_0(k_2), k_5\\} "
+                        ],
+                        "eventId": "8"
+                      },
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_3",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "4"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_26",
+                        "enabled": "enabled",
+                        "name": "Group 26",
+                        "merged": false,
+                        "keywords": [
+                          "Group 26"
+                        ],
+                        "eventId": "5"
+                      },
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_4",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "6"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_k_1__PRG_0_k_2____square__PRG_1_k_3____Enc_k_4__k_5___Enc_k_3_1_______k_1__PRG_0_k_2___k_5__k_3__",
+                        "enabled": "enabled",
+                        "name": "(k_1, PRG_0(k_2), \\square_{PRG_1(k_3)}, Enc(k_4, k_5), Enc(k_3,1)) ↦ \\{k_1, PRG_0(k_2), k_5, k_3\\}",
+                        "merged": false,
+                        "keywords": [
+                          "(k_1, PRG_0(k_2), \\square_{PRG_1(k_3)}, Enc(k_4, k_5), Enc(k_3,1)) ↦ \\{k_1, PRG_0(k_2), k_5, k_3\\}"
+                        ],
+                        "eventId": "7"
+                      }
+                    ],
+                    "keywords": [
+                      "Key extraction"
+                    ],
+                    "eventId": "1",
+                    "originalParams": {
+                      "A_protocol_used_for_implementing_multi_party_computation_": {
+                        "opacity": 1
+                      },
+                      "A_protocol_used_for_implementing_multi_party_computation_2": {
+                        "opacity": 1
+                      },
+                      "_k_1__PRG_0_k_2____square__PRG_1_k_3____Enc_k_4__k_5___Enc_k_3_1____mapsto": {
+                        "opacity": 1
+                      },
+                      "A_protocol_used_for_implementing_multi_party_computation_3": {
+                        "opacity": 1
+                      },
+                      "Group_26": {
+                        "opacity": 1
+                      },
+                      "A_protocol_used_for_implementing_multi_party_computation_4": {
+                        "opacity": 1
+                      },
+                      "_k_1__PRG_0_k_2____square__PRG_1_k_3____Enc_k_4__k_5___Enc_k_3_1_______k_1__PRG_0_k_2___k_5__k_3__": {
+                        "opacity": 1
+                      },
+                      "__k_1__PRG_0_k_2___k_5___": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "child",
+                    "name": "Hiding",
+                    "id": "Hiding",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__k_3__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, k_3\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, k_3\\}"
+                        ],
+                        "eventId": "6"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2___Enc_k_2__1__right_",
+                        "enabled": "enabled",
+                        "name": "\\left(Enc(k_1, 0), Enc(PRG_0(k_3), k_2), Enc(k_2, 1)\\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(Enc(k_1, 0), Enc(PRG_0(k_3), k_2), Enc(k_2, 1)\\right)"
+                        ],
+                        "eventId": "2"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Arrow_5",
+                        "enabled": "enabled",
+                        "name": "Arrow 5",
+                        "merged": false,
+                        "keywords": [
+                          "Arrow 5"
+                        ],
+                        "eventId": "5"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2____square_k_2_right_",
+                        "enabled": "enabled",
+                        "name": "\\left(Enc(k_1, 0), Enc(PRG_0(k_3), k_2), \\square_k_2\\right)",
+                        "merged": true,
+                        "keywords": [
+                          "\\left(Enc(k_1, 0), Enc(PRG_0(k_3), k_2), \\square_k_2\\right)"
+                        ],
+                        "eventId": "3"
+                      }
+                    ],
+                    "keywords": [
+                      "Hiding"
+                    ],
+                    "eventId": "2",
+                    "originalParams": {
+                      "A_protocol_used_for_implementing_multi_party_computation_": {
+                        "opacity": 1
+                      },
+                      "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2___Enc_k_2__1__right_": {
+                        "opacity": 1
+                      },
+                      "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2____square_k_2_right_": {
+                        "opacity": 1
+                      },
+                      "__k_1__k_3__": {
+                        "opacity": 1
+                      },
+                      "Arrow_5": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "child",
+                    "name": "Fixpoint",
+                    "id": "Fixpoint",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+                        "enabled": "enabled",
+                        "name": "A protocol used for implementing multi-party computation.",
+                        "merged": false,
+                        "keywords": [
+                          "A protocol used for implementing multi-party computation."
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_40",
+                        "enabled": "enabled",
+                        "name": "Group 40",
+                        "merged": false,
+                        "keywords": [
+                          "Group 40"
+                        ],
+                        "eventId": "30"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__k_2__k_3__k_4__k_5__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, k_2, k_3, k_4, k_5\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, k_2, k_3, k_4, k_5\\}"
+                        ],
+                        "eventId": "3"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_27",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "4"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2____square_k_2_right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), Enc(k_3, k_4),  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), Enc(k_3, k_4),  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)"
+                        ],
+                        "eventId": "5"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_28",
+                        "enabled": "enabled",
+                        "name": "extract",
+                        "merged": false,
+                        "keywords": [
+                          "extract"
+                        ],
+                        "eventId": "6"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__k_2__k_4__k_5__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, k_2, k_4, k_5\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, k_2, k_4, k_5\\}"
+                        ],
+                        "eventId": "7"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_29",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "8"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3____Enc_k_4__1___Enc_left_k_5___k_5__0__right___right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)"
+                        ],
+                        "eventId": "9"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_30",
+                        "enabled": "enabled",
+                        "name": "extract",
+                        "merged": false,
+                        "keywords": [
+                          "extract"
+                        ],
+                        "eventId": "10"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__k_2__k_5__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, k_2, k_5\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, k_2, k_5\\}"
+                        ],
+                        "eventId": "33"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_31",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "12"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4___Enc_left_k_5___k_5__0__right___right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  \\square_{k_4}, Enc\\left(k_5, (k_5, 0)\\right) \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  \\square_{k_4}, Enc\\left(k_5, (k_5, 0)\\right) \\right)"
+                        ],
+                        "eventId": "13"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_32",
+                        "enabled": "enabled",
+                        "name": "Group 32",
+                        "merged": false,
+                        "keywords": [
+                          "Group 32"
+                        ],
+                        "eventId": "14"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_emptyset",
+                        "enabled": "enabled",
+                        "name": "\\emptyset",
+                        "merged": false,
+                        "keywords": [
+                          "\\emptyset"
+                        ],
+                        "eventId": "15"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_33",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "16"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_k_1___square__k_1____square__k_2____square__k_3_____square__k_4____square__k_5___right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, \\square_{k_1}, \\square_{k_2}, \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, \\square_{k_1}, \\square_{k_2}, \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)"
+                        ],
+                        "eventId": "17"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_34",
+                        "enabled": "enabled",
+                        "name": "extract",
+                        "merged": false,
+                        "keywords": [
+                          "extract"
+                        ],
+                        "eventId": "18"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1\\}"
+                        ],
+                        "eventId": "19"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_35",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "20"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_k_1__Enc_k_1__k_2____square__k_2____square__k_3_____square__k_4____square__k_5___right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, Enc(k_1, k_2), \\square_{k_2}, \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, Enc(k_1, k_2), \\square_{k_2}, \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)"
+                        ],
+                        "eventId": "21"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_41",
+                        "enabled": "enabled",
+                        "name": "extract",
+                        "merged": false,
+                        "keywords": [
+                          "extract"
+                        ],
+                        "eventId": "34"
+                      },
+                      {
+                        "type": "show",
+                        "id": "__k_1__k_2__",
+                        "enabled": "enabled",
+                        "name": "\\{k_1, k_2\\}",
+                        "merged": false,
+                        "keywords": [
+                          "\\{k_1, k_2\\}"
+                        ],
+                        "eventId": "23"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_37",
+                        "enabled": "enabled",
+                        "name": "hide",
+                        "merged": false,
+                        "keywords": [
+                          "hide"
+                        ],
+                        "eventId": "24"
+                      },
+                      {
+                        "type": "show",
+                        "id": "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4____square__k_5___right_",
+                        "enabled": "enabled",
+                        "name": "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)",
+                        "merged": false,
+                        "keywords": [
+                          "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), \\square_{k_3},  \\square_{k_4}, \\square_{k_5} \\right)"
+                        ],
+                        "eventId": "25"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_38",
+                        "enabled": "enabled",
+                        "name": "Group 38",
+                        "merged": false,
+                        "keywords": [
+                          "Group 38"
+                        ],
+                        "eventId": "26"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Rectangle_3",
+                        "enabled": "enabled",
+                        "name": "Rectangle 3",
+                        "merged": false,
+                        "keywords": [
+                          "Rectangle 3"
+                        ],
+                        "eventId": "27"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Least_Fixpoint__Bona_fide_counterparty_under_all_encryption_schemes_",
+                        "enabled": "enabled",
+                        "name": "Least Fixpoint: Bona fide counterparty under all encryption schemes.",
+                        "merged": false,
+                        "keywords": [
+                          "Least Fixpoint: Bona fide counterparty under all encryption schemes."
+                        ],
+                        "eventId": "28"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Greatest_Fixpoint__Clever_adversary_under_some_encryption_schemes_",
+                        "enabled": "enabled",
+                        "name": "Greatest Fixpoint: Clever adversary under some encryption schemes.",
+                        "merged": false,
+                        "keywords": [
+                          "Greatest Fixpoint: Clever adversary under some encryption schemes."
+                        ],
+                        "eventId": "29"
+                      }
+                    ],
+                    "keywords": [
+                      "Fixpoint"
+                    ],
+                    "eventId": "3",
+                    "originalParams": {
+                      "A_protocol_used_for_implementing_multi_party_computation_2": {
+                        "opacity": 1
+                      },
+                      "__k_1__k_2__k_3__k_4__k_5__": {
+                        "opacity": 1
+                      },
+                      "Group_27": {
+                        "opacity": 1
+                      },
+                      "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2____square_k_2_right_": {
+                        "opacity": 1
+                      },
+                      "Group_28": {
+                        "opacity": 1
+                      },
+                      "__k_1__k_2__k_4__k_5__": {
+                        "opacity": 1
+                      },
+                      "Group_29": {
+                        "opacity": 1
+                      },
+                      "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3____Enc_k_4__1___Enc_left_k_5___k_5__0__right___right_": {
+                        "opacity": 1
+                      },
+                      "Group_30": {
+                        "opacity": 1
+                      },
+                      "Group_31": {
+                        "opacity": 1
+                      },
+                      "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4___Enc_left_k_5___k_5__0__right___right_": {
+                        "opacity": 1
+                      },
+                      "Group_32": {
+                        "opacity": 1
+                      },
+                      "_emptyset": {
+                        "opacity": 1
+                      },
+                      "Group_33": {
+                        "opacity": 1
+                      },
+                      "_left_k_1___square__k_1____square__k_2____square__k_3_____square__k_4____square__k_5___right_": {
+                        "opacity": 1
+                      },
+                      "Group_34": {
+                        "opacity": 1
+                      },
+                      "__k_1__": {
+                        "opacity": 1
+                      },
+                      "Group_35": {
+                        "opacity": 1
+                      },
+                      "_left_k_1__Enc_k_1__k_2____square__k_2____square__k_3_____square__k_4____square__k_5___right_": {
+                        "opacity": 1
+                      },
+                      "__k_1__k_2__": {
+                        "opacity": 1
+                      },
+                      "Group_37": {
+                        "opacity": 1
+                      },
+                      "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4____square__k_5___right_": {
+                        "opacity": 1
+                      },
+                      "Group_38": {
+                        "opacity": 1
+                      },
+                      "Rectangle_3": {
+                        "opacity": 1
+                      },
+                      "Least_Fixpoint__Bona_fide_counterparty_under_all_encryption_schemes_": {
+                        "opacity": 1
+                      },
+                      "Greatest_Fixpoint__Clever_adversary_under_some_encryption_schemes_": {
+                        "opacity": 1
+                      },
+                      "Group_40": {
+                        "opacity": 1
+                      },
+                      "__k_1__k_2__k_5__": {
+                        "opacity": 1
+                      },
+                      "Group_41": {
+                        "opacity": 1
+                      }
+                    }
+                  }
+                ],
+                "keywords": [
+                  "Masking"
+                ],
+                "eventId": "3",
+                "originalParams": {
+                  "A_protocol_used_for_implementing_multi_party_computation_": {
+                    "opacity": 1
+                  },
+                  "Group_25": {
+                    "opacity": 1
+                  },
+                  "A_protocol_used_for_implementing_multi_party_computation_2": {
+                    "opacity": 1
+                  },
+                  "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets": {
+                    "opacity": 1
+                  },
+                  "Hiding2": {
+                    "opacity": 1
+                  },
+                  "Fixpoint2": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "Symbolic"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "Circuit_Garbling2": {
+                "opacity": 1
+              },
+              "Circuit_Garbling3": {
+                "opacity": 1
+              },
+              "Circuit_Garbling4": {
+                "opacity": 1
+              },
+              "Group_22": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Symbolic Crypto"
+        ],
+        "eventId": "14",
+        "originalParams": {
+          "A_protocol_used_for_implementing_multi_party_computation_": {
+            "opacity": 1
+          },
+          "Group_11": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "Group_14": {
+            "opacity": 1
+          },
+          "Group_15": {
+            "opacity": 1
+          },
+          "Group_18": {
+            "opacity": 1
+          },
+          "Circuit_Garbling2": {
+            "opacity": 1
+          },
+          "Circuit_Garbling3": {
+            "opacity": 1
+          },
+          "_Leftarrow": {
+            "opacity": 1
+          },
+          "B__Li_and_D__Micciancio__Symbolic_security_of_garbled_circuits___2018__": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Lean",
+        "id": "Lean",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [],
+        "keywords": [
+          "Lean"
+        ],
+        "eventId": "16",
+        "originalParams": {}
+      }
+    ],
+    "keywords": [
+      "Symbolic Circuit Garbling",
+      "Title"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
+        "opacity": 1
+      },
+      "B__Li_and_D__Micciancio__Symbolic_security_of_garbled_circuits___2018__": {
+        "opacity": 1
+      },
+      "Symbolic_Cryptography": {
+        "opacity": 1
+      },
+      "Circuit_Garbling2": {
+        "opacity": 1
+      },
+      "lean_logo_1": {
+        "opacity": 1
+      },
+      "Formally_Verified_in_Lean": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

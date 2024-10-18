@@ -1,0 +1,1333 @@
+{
+  "version": 1,
+  "presentation": "Obrona",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Slajd1": "Slajd1",
+    "new_slide2": "Infinite_alphabets",
+    "new_slide3": "Finite_alphabets",
+    "new_slide4": "Infnite_alphabets",
+    "new_slide5": "Computational_models_over_finite_alphabets",
+    "obrazek_z_chata": "obrazek_z_chata",
+    "Computational_Models_For_Infinite_Alphabets": "Computational_Models_For_Infinite_Alphabets",
+    "Multiple-use_regular_landscape": "Multiple-use_regular_landscape",
+    "GPT_Archipelago": "GPT_Archipelago",
+    "Single-use_functions": "Single-use_functions",
+    "Single-use_computation_models": "Single-use_computation_models",
+    "Single-use_transdcuers": "Single-use_transdcuers",
+    "new_slide6": "GPT_regularity"
+  },
+  "tree": {
+    "type": "child",
+    "name": "Root",
+    "id": "new_slide",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "Context",
+        "name": "Context",
+        "merged": false,
+        "keywords": [
+          "Context"
+        ],
+        "eventId": "8",
+        "disabled": false
+      },
+      {
+        "type": "show",
+        "id": "Context3",
+        "name": "Context",
+        "merged": false,
+        "keywords": [
+          "Context"
+        ],
+        "eventId": "9",
+        "disabled": false
+      },
+      {
+        "type": "child",
+        "name": "Context",
+        "id": "Slajd1",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_computational_model_is_conceptual_device_that_defines_a_formal_language.",
+            "name": "A computational model is conceptual device that defines a formal language.",
+            "merged": false,
+            "keywords": [
+              "A computational model is conceptual device that defines a formal language."
+            ],
+            "eventId": "7",
+            "disabled": false
+          },
+          {
+            "type": "show",
+            "id": "A_formal_language_is_any_set_of_words_over_some_alphabet.",
+            "name": "A formal language is any set of words over some alphabet.",
+            "merged": false,
+            "keywords": [
+              "A formal language is any set of words over some alphabet."
+            ],
+            "eventId": "8",
+            "disabled": false
+          },
+          {
+            "type": "child",
+            "name": "Finite alphabets",
+            "id": "new_slide3",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                "name": "Context",
+                "merged": false,
+                "keywords": [
+                  "Context"
+                ],
+                "eventId": "8",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "For_example_the_alphabet__7B0,1_7D.",
+                "name": "For example the alphabet {0,1}.",
+                "merged": false,
+                "keywords": [
+                  "For example the alphabet {0,1}."
+                ],
+                "eventId": "9",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "10",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings2",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "11",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings3",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "12",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Examples_",
+                "name": "Examples:",
+                "merged": false,
+                "keywords": [
+                  "Examples:"
+                ],
+                "eventId": "13",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "_E2_80_9CAll_bistrings_that_encode_even_numbers._E2_80_9D",
+                "name": "“All bistrings that encode even numbers.”",
+                "merged": false,
+                "keywords": [
+                  "“All bistrings that encode even numbers.”"
+                ],
+                "eventId": "14",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "_E2_80_9CAll_bitstrings_that_encode_prime_numbers_E2_80_9D",
+                "name": "“All bitstrings that encode prime numbers”",
+                "merged": false,
+                "keywords": [
+                  "“All bitstrings that encode prime numbers”"
+                ],
+                "eventId": "15",
+                "disabled": false
+              },
+              {
+                "type": "child",
+                "name": "Computational models over finite alphabets",
+                "id": "new_slide5",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                    "name": "Title",
+                    "merged": false,
+                    "keywords": [
+                      "Title"
+                    ],
+                    "eventId": "47",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_272",
+                    "name": "Deterministic Finite Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Deterministic Finite Automata"
+                    ],
+                    "eventId": "28",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Turing_Machines",
+                    "name": "Det Turing Machines",
+                    "merged": false,
+                    "keywords": [
+                      "Deterministic Turing Machines",
+                      "Det Turing Machines"
+                    ],
+                    "eventId": "29",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_30",
+                    "name": "Regular Expressions",
+                    "merged": false,
+                    "keywords": [
+                      "Regular Expressions"
+                    ],
+                    "eventId": "30",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_23",
+                    "name": "Nondeterministic Pushdown Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Nondeterministic Pushdown Automata"
+                    ],
+                    "eventId": "31",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_282",
+                    "name": "Regular Langauges",
+                    "merged": false,
+                    "keywords": [
+                      "Regular Langauges"
+                    ],
+                    "eventId": "32",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_28",
+                    "name": "Nondeterministic Finite Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Nondeterministic Finite Automata"
+                    ],
+                    "eventId": "34",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_25",
+                    "name": "Two-Way Finite Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Two-Way Finite Automata"
+                    ],
+                    "eventId": "33",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_27",
+                    "name": "Finite Monoids",
+                    "merged": false,
+                    "keywords": [
+                      "Finite Monoids"
+                    ],
+                    "eventId": "35",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_29",
+                    "name": "MSO Logic on Words",
+                    "merged": false,
+                    "keywords": [
+                      "MSO Logic on Words"
+                    ],
+                    "eventId": "36",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Regular_Langauges",
+                    "name": "Decidable",
+                    "merged": false,
+                    "keywords": [
+                      "Decidable"
+                    ],
+                    "eventId": "37",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Turing_Machines2",
+                    "name": "Turing Machines",
+                    "merged": false,
+                    "keywords": [
+                      "Nondeterministic Turing Machines",
+                      "Turing Machines"
+                    ],
+                    "eventId": "38",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "_CE_BB-Calculus",
+                    "name": "λ-Calculus",
+                    "merged": false,
+                    "keywords": [
+                      "λ-Calculus"
+                    ],
+                    "eventId": "40",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Automata_with_Two_Stacks",
+                    "name": "Automata with Two Stacks",
+                    "merged": false,
+                    "keywords": [
+                      "Automata with Two Stacks"
+                    ],
+                    "eventId": "39",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_18",
+                    "name": "Type 0 Grammars",
+                    "merged": false,
+                    "keywords": [
+                      "String Rewriting Systems",
+                      "Type 0 Grammars"
+                    ],
+                    "eventId": "41",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Automata_with_Two_Stacks2",
+                    "name": "Two-counter machines",
+                    "merged": false,
+                    "keywords": [
+                      "Two-Counter Machines",
+                      "Two-counter machines"
+                    ],
+                    "eventId": "42",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Nondeterministic_Pushdown_Automata",
+                    "name": "Deterministic Pushdown Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Deterministic Pushdown Automata"
+                    ],
+                    "eventId": "44",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_22",
+                    "name": "Context Free Grammars",
+                    "merged": false,
+                    "keywords": [
+                      "Context Free Grammars"
+                    ],
+                    "eventId": "45",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Ellipse_6",
+                    "name": "Context Free Languages",
+                    "merged": false,
+                    "keywords": [
+                      "Context Free Languages"
+                    ],
+                    "eventId": "46",
+                    "disabled": false
+                  },
+                  {
+                    "type": "child",
+                    "name": "Islands of stability",
+                    "id": "obrazek_z_chata",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "2ae05711-0a95-4a06-8f69-ed7c8e3bc077_1",
+                        "name": "2ae05711-0a95-4a06-8f69-ed7c8e3bc077 1",
+                        "merged": false,
+                        "keywords": [
+                          "2ae05711-0a95-4a06-8f69-ed7c8e3bc077 1"
+                        ],
+                        "eventId": "1",
+                        "disabled": false
+                      }
+                    ],
+                    "keywords": [
+                      "Islands of stability"
+                    ],
+                    "eventId": "43"
+                  }
+                ],
+                "keywords": [
+                  "Computational models over finite alphabets"
+                ],
+                "eventId": "1"
+              }
+            ],
+            "keywords": [
+              "Finite alphabets"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "child",
+            "name": "Infnite alphabets",
+            "id": "new_slide4",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                "name": "Context",
+                "merged": false,
+                "keywords": [
+                  "Context"
+                ],
+                "eventId": "1",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "For_example_the_alphabet__7B0,1_7D.",
+                "name": "For example the alphabet {0,1}.",
+                "merged": false,
+                "keywords": [
+                  "For example the alphabet {0,1}."
+                ],
+                "eventId": "3",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "4",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings2",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "5",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings3",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "6",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Examples_",
+                "name": "Examples:",
+                "merged": false,
+                "keywords": [
+                  "Examples:"
+                ],
+                "eventId": "7",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "_E2_80_9CAll_bistrings_that_encode_even_numbers._E2_80_9D",
+                "name": "“All bistrings that encode even numbers.”",
+                "merged": false,
+                "keywords": [
+                  "“All bistrings that encode even numbers.”"
+                ],
+                "eventId": "8",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "_E2_80_9CAll_bitstrings_that_encode_prime_numbers_E2_80_9D",
+                "name": "“All bitstrings that encode prime numbers”",
+                "merged": false,
+                "keywords": [
+                  "“All bitstrings that encode prime numbers”"
+                ],
+                "eventId": "9",
+                "disabled": false
+              },
+              {
+                "type": "child",
+                "name": "Computational Models For Infinite Alphabets",
+                "id": "Computational_Models_For_Infinite_Alphabets",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                    "name": "Title",
+                    "merged": false,
+                    "keywords": [
+                      "Title"
+                    ],
+                    "eventId": "3",
+                    "disabled": false
+                  },
+                  {
+                    "type": "show",
+                    "id": "Group_272",
+                    "name": "Deterministic Finite Automata",
+                    "merged": false,
+                    "keywords": [
+                      "Orbit-Finite Turing Machines",
+                      "Deterministic Finite Automata"
+                    ],
+                    "eventId": "2",
+                    "disabled": false
+                  },
+                  {
+                    "type": "child",
+                    "name": "Multiple-use regular landscape",
+                    "id": "Multiple-use_regular_landscape",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                        "name": "Title",
+                        "merged": false,
+                        "keywords": [
+                          "Title"
+                        ],
+                        "eventId": "12",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_272",
+                        "name": "Deterministic Finite Automata",
+                        "merged": false,
+                        "keywords": [
+                          "Deterministic Orbit-Finite Automata",
+                          "Deterministic Finite Automata"
+                        ],
+                        "eventId": "13",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Deterministic_Finite_Automata2",
+                        "name": "Deterministic Finite Automata",
+                        "merged": false,
+                        "keywords": [
+                          "Nondeterministic Orbit-Finite Automata",
+                          "Deterministic Finite Automata"
+                        ],
+                        "eventId": "14",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_35",
+                        "name": "MSO~ Logic on Words",
+                        "merged": false,
+                        "keywords": [
+                          "MSO~ Logic on Words"
+                        ],
+                        "eventId": "15",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_31",
+                        "name": "Two-Way Orbit-Finite Automata",
+                        "merged": false,
+                        "keywords": [
+                          "Two-Way Orbit-Finite Automata"
+                        ],
+                        "eventId": "16",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_29",
+                        "name": "Orbit-Finite Monoids",
+                        "merged": false,
+                        "keywords": [
+                          "Orbit-Finite Monoids"
+                        ],
+                        "eventId": "17",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Ellipse_6",
+                        "name": "MonoidsC",
+                        "merged": false,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "18",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "MonoidsC",
+                        "name": "MonoidsC",
+                        "merged": false,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "19",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "MonoidsC3",
+                        "name": "MonoidsC",
+                        "merged": false,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "20",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "MonoidsC4",
+                        "name": "MonoidsC",
+                        "merged": true,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "21",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "MonoidsC2",
+                        "name": "MonoidsC",
+                        "merged": true,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "22",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "Group_33",
+                        "name": "Right-to-Left Deterministic Orbit-Finite Automata",
+                        "merged": false,
+                        "keywords": [
+                          "Right-to-Left Deterministic Orbit-Finite Automata"
+                        ],
+                        "eventId": "24",
+                        "disabled": false
+                      },
+                      {
+                        "type": "child",
+                        "name": "GPT Archipelago",
+                        "id": "GPT_Archipelago",
+                        "merged": false,
+                        "children": [
+                          {
+                            "type": "show",
+                            "id": "image_1",
+                            "name": "image 1",
+                            "merged": false,
+                            "keywords": [
+                              "image 1"
+                            ],
+                            "eventId": "1",
+                            "disabled": false
+                          }
+                        ],
+                        "keywords": [
+                          "GPT Archipelago"
+                        ],
+                        "eventId": "25"
+                      },
+                      {
+                        "type": "show",
+                        "id": "Orbit-Finite_Monoids",
+                        "name": "Orbit-Finite Monoids",
+                        "merged": false,
+                        "keywords": [
+                          "Rigidly-Guarded MSO~ Logic on Words",
+                          "Orbit-Finite Monoids"
+                        ],
+                        "eventId": "26",
+                        "disabled": false
+                      },
+                      {
+                        "type": "show",
+                        "id": "MonoidsC5",
+                        "name": "MonoidsC",
+                        "merged": false,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "27",
+                        "disabled": false
+                      },
+                      {
+                        "type": "hide",
+                        "id": "Ellipse_6",
+                        "name": "MonoidsC",
+                        "merged": true,
+                        "keywords": [
+                          "MonoidsC"
+                        ],
+                        "eventId": "28",
+                        "disabled": false
+                      }
+                    ],
+                    "keywords": [
+                      "Multiple-use regular landscape"
+                    ],
+                    "eventId": "1"
+                  }
+                ],
+                "keywords": [
+                  "Computational Models For Infinite Alphabets"
+                ],
+                "eventId": "2"
+              }
+            ],
+            "keywords": [
+              "Infnite alphabets"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "Context"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "child",
+        "name": "Contributions",
+        "id": "new_slide2",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Context",
+            "name": "Context",
+            "merged": false,
+            "keywords": [
+              "Context"
+            ],
+            "eventId": "7",
+            "disabled": false
+          },
+          {
+            "type": "show",
+            "id": "Context2",
+            "name": "Context",
+            "merged": false,
+            "keywords": [
+              "Context"
+            ],
+            "eventId": "8",
+            "disabled": false
+          },
+          {
+            "type": "child",
+            "name": "Single-use functions",
+            "id": "Single-use_functions",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings5",
+                "name": "Statement",
+                "merged": false,
+                "keywords": [
+                  "Statement"
+                ],
+                "eventId": "10",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Fs_functions",
+                "name": "Fs functions",
+                "merged": false,
+                "keywords": [
+                  "Fs functions"
+                ],
+                "eventId": "11",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Fs_functions_description",
+                "name": "Fs functions description",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "Fs functions description"
+                ],
+                "eventId": "12",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "fun-eq",
+                "name": "fun-eq",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "fun-eq"
+                ],
+                "eventId": "15",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "eq-fs",
+                "name": "eq-fs",
+                "merged": false,
+                "keywords": [
+                  "eq-fs"
+                ],
+                "eventId": "18",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Fun-facebook",
+                "name": "Fun-facebook",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "Fun-facebook"
+                ],
+                "eventId": "13",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings",
+                "name": "fb-not-fs",
+                "merged": false,
+                "keywords": [
+                  "fb-not-fs"
+                ],
+                "eventId": "14",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Group_35",
+                "name": "Su functions",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "Su functions"
+                ],
+                "eventId": "19",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Group_352",
+                "name": "Su functions description",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "Su functions description"
+                ],
+                "eventId": "20",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings8",
+                "name": "fb-not-single-use",
+                "merged": false,
+                "keywords": [
+                  "fb-not-single-use"
+                ],
+                "eventId": "21",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings4",
+                "name": "eq-single-use",
+                "merged": false,
+                "keywords": [
+                  "eq-single-use"
+                ],
+                "eventId": "22",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "fun-eq-copy",
+                "name": "fun-eq-copy",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings",
+                  "fun-eq-copy"
+                ],
+                "eventId": "23",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings2",
+                "name": "eq-copy-fs",
+                "merged": false,
+                "keywords": [
+                  "eq-copy-fs"
+                ],
+                "eventId": "24",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings3",
+                "name": "fun-copy-not-su",
+                "merged": false,
+                "keywords": [
+                  "fun-copy-not-su"
+                ],
+                "eventId": "25",
+                "disabled": false
+              }
+            ],
+            "keywords": [
+              "Single-use functions"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "child",
+            "name": "Single-use automata models",
+            "id": "Single-use_computation_models",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Deterministic_Finite_Automata2",
+                "name": "Deterministic Finite Automata",
+                "merged": false,
+                "keywords": [
+                  "Single-Use Deterministic Automata",
+                  "Deterministic Finite Automata"
+                ],
+                "eventId": "1",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Deterministic_Finite_Automata4",
+                "name": "Deterministic Finite Automata",
+                "merged": false,
+                "keywords": [
+                  "Single-Use  Two-Way Automata",
+                  "Deterministic Finite Automata"
+                ],
+                "eventId": "2",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Group_282",
+                "name": "Regular Langauges",
+                "merged": false,
+                "keywords": [
+                  "Regular Langauges"
+                ],
+                "eventId": "3",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Rigidly-Guarded MSO~ Logic on Words",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "5",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Group_29",
+                "name": "Orbit-Finite Monoids",
+                "merged": true,
+                "keywords": [
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "10",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids2",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Regular List Functions with Atoms",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "6",
+                "disabled": false
+              },
+              {
+                "type": "child",
+                "name": "GPT regularity",
+                "id": "new_slide6",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "image_3",
+                    "name": "image 3",
+                    "merged": false,
+                    "keywords": [
+                      "image 3"
+                    ],
+                    "eventId": "1",
+                    "disabled": false
+                  }
+                ],
+                "keywords": [
+                  "GPT regularity"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Deterministic_Finite_Automata3",
+                "name": "Deterministic Finite Automata",
+                "merged": false,
+                "keywords": [
+                  "Single-Use Nondeterministic Automata",
+                  "Deterministic Finite Automata"
+                ],
+                "eventId": "7",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings2",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "9",
+                "disabled": false
+              }
+            ],
+            "keywords": [
+              "Single-use automata models"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "child",
+            "name": "Single-use transdcuers",
+            "id": "Single-use_transdcuers",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+                "name": "Context",
+                "merged": false,
+                "keywords": [
+                  "Context"
+                ],
+                "eventId": "1",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Words_--_3E_Bitstrings_Languages_--_3E_Properties_of_bitstrings7",
+                "name": "Words --> Bitstrings Languages --> Properties of bitstrings",
+                "merged": false,
+                "keywords": [
+                  "Words --> Bitstrings Languages --> Properties of bitstrings"
+                ],
+                "eventId": "2",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Regular_Langauges",
+                "name": "Regular Langauges",
+                "merged": false,
+                "keywords": [
+                  "Regular Langauges"
+                ],
+                "eventId": "3",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Regular_Langauges2",
+                "name": "Regular Langauges",
+                "merged": true,
+                "keywords": [
+                  "Regular Langauges"
+                ],
+                "eventId": "4",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Regular_Langauges3",
+                "name": "Regular Langauges",
+                "merged": true,
+                "keywords": [
+                  "Regular Langauges"
+                ],
+                "eventId": "5",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "seq-ex",
+                "name": "seq-ex",
+                "merged": false,
+                "keywords": [
+                  "seq-ex"
+                ],
+                "eventId": "17",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Single-Use Mealy Machines",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "6",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids5",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Local Orbit-Finite Semigroup Transductions",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "7",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids8",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Krohn-Rhodes Decompositions with Atoms",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "16",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "rati-ex",
+                "name": "rati-ex",
+                "merged": false,
+                "keywords": [
+                  "rati-ex"
+                ],
+                "eventId": "18",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids6",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Local Rational Orbit-Finite Semigroup Transductions",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "9",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids9",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Rational  Krohn-Rhodes Decompositions with Atoms",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "10",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "reg-ex",
+                "name": "reg-ex",
+                "merged": false,
+                "keywords": [
+                  "reg-ex"
+                ],
+                "eventId": "19",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids2",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Single-Use Two-Way Transducers",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "11",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids3",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Single-Use Copyless Streaming String Transducers",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "12",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids4",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Regular List Functions with Atoms",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "13",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "Orbit-Finite_Monoids10",
+                "name": "Orbit-Finite Monoids",
+                "merged": false,
+                "keywords": [
+                  "Two-Way  Krohn-Rhodes Decompositions with Atoms",
+                  "Orbit-Finite Monoids"
+                ],
+                "eventId": "14",
+                "disabled": false
+              },
+              {
+                "type": "show",
+                "id": "For_example_the_alphabet__7B0,1_7D.",
+                "name": "For example the alphabet {0,1}.",
+                "merged": false,
+                "keywords": [
+                  "For example the alphabet {0,1}."
+                ],
+                "eventId": "15",
+                "disabled": false
+              }
+            ],
+            "keywords": [
+              "Single-use transdcuers"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "Contributions"
+        ],
+        "eventId": "7"
+      }
+    ],
+    "keywords": [
+      "The Single-Use Restriction for Register Automata and Transducers over Infinite Alphabets",
+      "Mikołaj Bojańczyk",
+      "Supervisor",
+      "Rafał Stefański",
+      "PhD Defence",
+      "Root"
+    ],
+    "eventId": "root"
+  },
+  "soundDict": {}
+}
