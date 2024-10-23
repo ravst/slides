@@ -10,11 +10,22 @@
   },
   "tree": {
     "type": "child",
-    "name": "new slide",
+    "name": "Title",
     "id": "new_slide",
     "enabled": "enabled",
     "merged": false,
     "children": [
+      {
+        "type": "show",
+        "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+        "enabled": "enabled",
+        "name": "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+        "merged": false,
+        "keywords": [
+          "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański"
+        ],
+        "eventId": "9"
+      },
       {
         "type": "child",
         "name": "Why3",
@@ -137,7 +148,7 @@
             "id": "image_4",
             "enabled": "enabled",
             "name": "image 4",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "image 4"
             ],
@@ -805,7 +816,7 @@
             "id": "Group_5",
             "enabled": "enabled",
             "name": "Adv. Party",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "Adv. Party"
             ],
@@ -938,7 +949,7 @@
             "id": "You_want_to_fund_a_channel",
             "enabled": "enabled",
             "name": "You want to fund a channel",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "You want to fund a channel"
             ],
@@ -960,7 +971,7 @@
             "id": "I_want_to_fund_a_channel",
             "enabled": "enabled",
             "name": "I want to fund a channel",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "I want to fund a channel"
             ],
@@ -1048,7 +1059,7 @@
             "id": "You_want_to_transfer_3_coins_on_chain",
             "enabled": "enabled",
             "name": "You want to transfer 3 coins in channel",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "You want to transfer 3 coins in channel"
             ],
@@ -1070,7 +1081,7 @@
             "id": "Arrow_9",
             "enabled": "enabled",
             "name": "Arrow 9",
-            "merged": false,
+            "merged": true,
             "keywords": [
               "Arrow 9"
             ],
@@ -1444,30 +1455,134 @@
         "id": "Techniques",
         "enabled": "enabled",
         "merged": false,
-        "children": [],
+        "children": [
+          {
+            "type": "show",
+            "id": "Honest_Party_Interface",
+            "enabled": "enabled",
+            "name": "Honest Party Interface",
+            "merged": false,
+            "keywords": [
+              "Honest Party Interface"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "A_set_of_properties_of_an_implementation_of_Honest_Party_that_guarantees_FundsSecurity_",
+            "enabled": "enabled",
+            "name": "A set of properties of an implementation of Honest Party that guarantees FundsSecurity.",
+            "merged": false,
+            "keywords": [
+              "A set of properties of an implementation of Honest Party that guarantees FundsSecurity."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Simple_Party",
+            "enabled": "enabled",
+            "name": "Simple Party",
+            "merged": false,
+            "keywords": [
+              "Simple Party"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "A_set_of_data_about_Honest_Party_that_every_implementation_should_be_able_to_produce",
+            "enabled": "enabled",
+            "name": "A set of data about Honest Party that every implementation should be able to produce",
+            "merged": false,
+            "keywords": [
+              "A set of data about Honest Party that every implementation should be able to produce"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Evaluator",
+            "enabled": "enabled",
+            "name": "Evaluator",
+            "merged": false,
+            "keywords": [
+              "Evaluator"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "A_formalization_of_the_abstract_notion_of_funds_ownership_",
+            "enabled": "enabled",
+            "name": "A formalization of the abstract notion of funds ownership.",
+            "merged": false,
+            "keywords": [
+              "A formalization of the abstract notion of funds ownership."
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Signatures_Functionality",
+            "enabled": "enabled",
+            "name": "Signatures Functionality",
+            "merged": false,
+            "keywords": [
+              "Signatures Functionality"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "A_modeling_of_signatures_free_of_the_probabilistic__polynomial_time_modeling_of_the_Adversary_",
+            "enabled": "enabled",
+            "name": "A modeling of signatures free of the probabilistic, polynomial-time modeling of the Adversary.",
+            "merged": false,
+            "keywords": [
+              "A modeling of signatures free of the probabilistic, polynomial-time modeling of the Adversary."
+            ],
+            "eventId": "8"
+          }
+        ],
         "keywords": [
-          "Honest Party Interface",
-          "Simple Party",
-          "Evaluator",
-          "Signatures Component",
-          "A set of properties of an implementation of Honest Party that guarantees FundsSecurity.",
-          "A set of data about Honest Party that every implementation should be able to produce",
           "Techniques"
         ],
         "eventId": "3",
-        "originalParams": {}
+        "originalParams": {
+          "Honest_Party_Interface": {
+            "opacity": 1
+          },
+          "A_set_of_properties_of_an_implementation_of_Honest_Party_that_guarantees_FundsSecurity_": {
+            "opacity": 1
+          },
+          "Simple_Party": {
+            "opacity": 1
+          },
+          "A_set_of_data_about_Honest_Party_that_every_implementation_should_be_able_to_produce": {
+            "opacity": 1
+          },
+          "Evaluator": {
+            "opacity": 1
+          },
+          "A_formalization_of_the_abstract_notion_of_funds_ownership_": {
+            "opacity": 1
+          },
+          "Signatures_Functionality": {
+            "opacity": 1
+          },
+          "A_modeling_of_signatures_free_of_the_probabilistic__polynomial_time_modeling_of_the_Adversary_": {
+            "opacity": 1
+          }
+        }
       }
     ],
     "keywords": [
       "A Verified Lightning Channel",
-      "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
-      "new slide"
+      "Title"
     ],
     "eventId": "root",
     "originalParams": {
-      "Why32": {
-        "opacity": 1
-      },
       "Lightning_Channel": {
         "opacity": 1
       },
@@ -1475,6 +1590,9 @@
         "opacity": 1
       },
       "Proof_techinques": {
+        "opacity": 1
+      },
+      "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
         "opacity": 1
       }
     }
