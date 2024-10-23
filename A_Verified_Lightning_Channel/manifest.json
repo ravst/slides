@@ -1,0 +1,1484 @@
+{
+  "version": 3.1,
+  "presentation": "A Verified Lightning Channel",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Why3": "Why3",
+    "Lightning": "Lightning",
+    "Statement": "Statement",
+    "Techniques": "Techniques"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "Why3",
+        "id": "Why3",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Code",
+            "enabled": "enabled",
+            "name": "Code",
+            "merged": false,
+            "keywords": [
+              "Code"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "code_1",
+            "enabled": "enabled",
+            "name": "code 1",
+            "merged": false,
+            "keywords": [
+              "code 1"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "hide",
+            "id": "code_1",
+            "enabled": "enabled",
+            "name": "code 1",
+            "merged": false,
+            "keywords": [
+              "code 1"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_6",
+            "enabled": "enabled",
+            "name": "Arrow 6",
+            "merged": true,
+            "keywords": [
+              "Arrow 6"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Logic",
+            "enabled": "enabled",
+            "name": "Logic",
+            "merged": true,
+            "keywords": [
+              "Logic"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "image_2",
+            "enabled": "enabled",
+            "name": "image 2",
+            "merged": false,
+            "keywords": [
+              "image 2"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "hide",
+            "id": "image_2",
+            "enabled": "enabled",
+            "name": "image 2",
+            "merged": false,
+            "keywords": [
+              "image 2"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_5",
+            "enabled": "enabled",
+            "name": "Arrow 5",
+            "merged": true,
+            "keywords": [
+              "Arrow 5"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Provers",
+            "enabled": "enabled",
+            "name": "Provers",
+            "merged": true,
+            "keywords": [
+              "Provers"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "image_3",
+            "enabled": "enabled",
+            "name": "image 3",
+            "merged": false,
+            "keywords": [
+              "image 3"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "image_4",
+            "enabled": "enabled",
+            "name": "image 4",
+            "merged": false,
+            "keywords": [
+              "image 4"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "hide",
+            "id": "image_3",
+            "enabled": "enabled",
+            "name": "image 3",
+            "merged": false,
+            "keywords": [
+              "image 3"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "hide",
+            "id": "image_4",
+            "enabled": "enabled",
+            "name": "image 4",
+            "merged": true,
+            "keywords": [
+              "image 4"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_7",
+            "enabled": "enabled",
+            "name": "Arrow 7",
+            "merged": true,
+            "keywords": [
+              "Arrow 7"
+            ],
+            "eventId": "18"
+          },
+          {
+            "type": "show",
+            "id": "image_5",
+            "enabled": "enabled",
+            "name": "image 5",
+            "merged": true,
+            "keywords": [
+              "image 5"
+            ],
+            "eventId": "24"
+          },
+          {
+            "type": "show",
+            "id": "If_the_provers_don_t_find_a_proof_",
+            "enabled": "enabled",
+            "name": "If the provers don’t find a proof:",
+            "merged": false,
+            "keywords": [
+              "If the provers don’t find a proof:"
+            ],
+            "eventId": "21"
+          },
+          {
+            "type": "show",
+            "id": "code_1",
+            "enabled": "enabled",
+            "name": "code 1",
+            "merged": false,
+            "keywords": [
+              "code 1"
+            ],
+            "eventId": "25"
+          }
+        ],
+        "keywords": [
+          "Why3"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Code": {
+            "opacity": 1
+          },
+          "code_1": {
+            "opacity": 1
+          },
+          "Arrow_6": {
+            "opacity": 1
+          },
+          "Logic": {
+            "opacity": 1
+          },
+          "image_2": {
+            "opacity": 1
+          },
+          "Arrow_5": {
+            "opacity": 1
+          },
+          "Provers": {
+            "opacity": 1
+          },
+          "image_3": {
+            "opacity": 1
+          },
+          "image_4": {
+            "opacity": 1
+          },
+          "Arrow_7": {
+            "opacity": 1
+          },
+          "If_the_provers_don_t_find_a_proof_": {
+            "opacity": 1
+          },
+          "image_5": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Lightning_Channel",
+        "enabled": "enabled",
+        "name": "Lightning Channel",
+        "merged": false,
+        "keywords": [
+          "Lightning Channel"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "show",
+        "id": "What_we_verify",
+        "enabled": "enabled",
+        "name": "Funds Security - The Verified Property",
+        "merged": false,
+        "keywords": [
+          "Funds Security - The Verified Property"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "show",
+        "id": "Proof_techinques",
+        "enabled": "enabled",
+        "name": "Proof techinques",
+        "merged": false,
+        "keywords": [
+          "Proof techinques"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "child",
+        "name": "Lightning",
+        "id": "Lightning",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "Alice",
+            "merged": false,
+            "keywords": [
+              "Alice"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "Bob",
+            "merged": true,
+            "keywords": [
+              "Bob"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "₿",
+            "merged": true,
+            "keywords": [
+              "₿"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "Channel_opening",
+            "enabled": "enabled",
+            "name": "Channel opening",
+            "merged": false,
+            "keywords": [
+              "Channel opening"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_4",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "I_want_to_fund_a_channel3",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "55"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_42",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "18"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_1",
+            "enabled": "enabled",
+            "name": "Arrow 1",
+            "merged": false,
+            "keywords": [
+              "Arrow 1"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_43",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "19"
+          },
+          {
+            "type": "animate",
+            "id": "Channel_opening",
+            "enabled": "enabled",
+            "name": "Channel opening",
+            "merged": false,
+            "keywords": [
+              "Channel opening"
+            ],
+            "eventId": "20",
+            "params": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "type": "show",
+            "id": "1_message_to__",
+            "enabled": "enabled",
+            "name": "1 message to ₿",
+            "merged": true,
+            "keywords": [
+              "1 message to ₿"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_1",
+            "enabled": "enabled",
+            "name": "Arrow 1",
+            "merged": false,
+            "keywords": [
+              "Arrow 1"
+            ],
+            "eventId": "21"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_4",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "22"
+          },
+          {
+            "type": "hide",
+            "id": "I_want_to_fund_a_channel3",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "48"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_42",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "24"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_43",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "25"
+          },
+          {
+            "type": "show",
+            "id": "Channel_transfer",
+            "enabled": "enabled",
+            "name": "Channel transfer",
+            "merged": false,
+            "keywords": [
+              "Channel transfer"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_4",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "27"
+          },
+          {
+            "type": "show",
+            "id": "I_want_to_fund_a_channel2",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "50"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_42",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "28"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_43",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "29"
+          },
+          {
+            "type": "show",
+            "id": "Group_22",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "51"
+          },
+          {
+            "type": "animate",
+            "id": "Channel_transfer",
+            "enabled": "enabled",
+            "name": "Channel transfer",
+            "merged": false,
+            "keywords": [
+              "Channel transfer"
+            ],
+            "eventId": "30",
+            "params": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "type": "show",
+            "id": "0_messages_to__",
+            "enabled": "enabled",
+            "name": "0 messages to ₿",
+            "merged": true,
+            "keywords": [
+              "0 messages to ₿"
+            ],
+            "eventId": "31"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_4",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": false,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "33"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_42",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "34"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_43",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "35"
+          },
+          {
+            "type": "hide",
+            "id": "Group_22",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "52"
+          },
+          {
+            "type": "hide",
+            "id": "I_want_to_fund_a_channel2",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "54"
+          },
+          {
+            "type": "show",
+            "id": "Channel_closing",
+            "enabled": "enabled",
+            "name": "Channel closing",
+            "merged": false,
+            "keywords": [
+              "Channel closing"
+            ],
+            "eventId": "36"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_3",
+            "enabled": "enabled",
+            "name": "Arrow 3",
+            "merged": false,
+            "keywords": [
+              "Arrow 3"
+            ],
+            "eventId": "37"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_2",
+            "enabled": "enabled",
+            "name": "Arrow 2",
+            "merged": false,
+            "keywords": [
+              "Arrow 2"
+            ],
+            "eventId": "38"
+          },
+          {
+            "type": "animate",
+            "id": "Channel_closing",
+            "enabled": "enabled",
+            "name": "Channel closing",
+            "merged": false,
+            "keywords": [
+              "Channel closing"
+            ],
+            "eventId": "40",
+            "params": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "type": "show",
+            "id": "0_messages_to__2",
+            "enabled": "enabled",
+            "name": "2 messages to ₿",
+            "merged": false,
+            "keywords": [
+              "2 messages to ₿"
+            ],
+            "eventId": "46"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_2",
+            "enabled": "enabled",
+            "name": "Arrow 2",
+            "merged": false,
+            "keywords": [
+              "Arrow 2"
+            ],
+            "eventId": "42"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_3",
+            "enabled": "enabled",
+            "name": "Arrow 3",
+            "merged": true,
+            "keywords": [
+              "Arrow 3"
+            ],
+            "eventId": "43"
+          }
+        ],
+        "keywords": [
+          "Lightning"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "Arrow_1": {
+            "opacity": 1
+          },
+          "Arrow_3": {
+            "opacity": 1
+          },
+          "Arrow_2": {
+            "opacity": 1,
+            "x": -8,
+            "y": 0
+          },
+          "Channel_opening": {
+            "opacity": 1,
+            "x": 142,
+            "y": -439
+          },
+          "1_message_to__": {
+            "opacity": 1
+          },
+          "Channel_transfer": {
+            "opacity": 1,
+            "x": 141,
+            "y": -490
+          },
+          "0_messages_to__": {
+            "opacity": 1
+          },
+          "Channel_closing": {
+            "opacity": 1,
+            "x": 147,
+            "y": -541
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_3": {
+            "opacity": 1
+          },
+          "Arrow_4": {
+            "opacity": 1
+          },
+          "Arrow_42": {
+            "opacity": 1
+          },
+          "Arrow_43": {
+            "opacity": 1
+          },
+          "0_messages_to__2": {
+            "opacity": 1
+          },
+          "I_want_to_fund_a_channel3": {
+            "opacity": 1
+          },
+          "I_want_to_fund_a_channel2": {
+            "opacity": 1
+          },
+          "Group_22": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Statement",
+        "id": "Statement",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+            "enabled": "enabled",
+            "name": "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+            "merged": false,
+            "keywords": [
+              "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "Honest Party",
+            "merged": false,
+            "keywords": [
+              "Honest Party"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "Adv. Party",
+            "merged": false,
+            "keywords": [
+              "Adv. Party"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "_",
+            "enabled": "enabled",
+            "name": "₿",
+            "merged": false,
+            "keywords": [
+              "₿"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "Bob",
+            "merged": false,
+            "keywords": [
+              "Net",
+              "Bob"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Bob3",
+            "enabled": "enabled",
+            "name": "Bob",
+            "merged": false,
+            "keywords": [
+              "Time",
+              "Bob"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Bob",
+            "enabled": "enabled",
+            "name": "Bob",
+            "merged": false,
+            "keywords": [
+              "Sigs",
+              "Bob"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Bob2",
+            "enabled": "enabled",
+            "name": "Bob",
+            "merged": false,
+            "keywords": [
+              "Env",
+              "Bob"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Rectangle_4",
+            "enabled": "enabled",
+            "name": "Rectangle 4",
+            "merged": false,
+            "keywords": [
+              "Rectangle 4"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "Adversary",
+            "enabled": "enabled",
+            "name": "Adversary",
+            "merged": true,
+            "keywords": [
+              "Adversary"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "animate",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "Adv. Party",
+            "merged": true,
+            "keywords": [
+              "Adv. Party"
+            ],
+            "eventId": "15",
+            "params": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "type": "animate",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "Honest Party",
+            "merged": true,
+            "keywords": [
+              "Honest Party"
+            ],
+            "eventId": "16",
+            "params": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "type": "show",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": false,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "You_want_to_fund_a_channel",
+            "enabled": "enabled",
+            "name": "You want to fund a channel",
+            "merged": false,
+            "keywords": [
+              "You want to fund a channel"
+            ],
+            "eventId": "18"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": false,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "19"
+          },
+          {
+            "type": "show",
+            "id": "I_want_to_fund_a_channel",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": false,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "20"
+          },
+          {
+            "type": "hide",
+            "id": "I_want_to_fund_a_channel",
+            "enabled": "enabled",
+            "name": "I want to fund a channel",
+            "merged": false,
+            "keywords": [
+              "I want to fund a channel"
+            ],
+            "eventId": "21"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": true,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "22"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": false,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "23"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": true,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "24"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": true,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "25"
+          },
+          {
+            "type": "hide",
+            "id": "You_want_to_fund_a_channel",
+            "enabled": "enabled",
+            "name": "You want to fund a channel",
+            "merged": true,
+            "keywords": [
+              "You want to fund a channel"
+            ],
+            "eventId": "26"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": false,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "27"
+          },
+          {
+            "type": "show",
+            "id": "You_want_to_transfer_3_coins_on_chain",
+            "enabled": "enabled",
+            "name": "You want to transfer 3 coins in channel",
+            "merged": false,
+            "keywords": [
+              "You want to transfer 3 coins in channel"
+            ],
+            "eventId": "28"
+          },
+          {
+            "type": "show",
+            "id": "I_want_to_send_you_3_coins_on_chain",
+            "enabled": "enabled",
+            "name": "I want to transfer you 3 coins in channel",
+            "merged": false,
+            "keywords": [
+              "I want to transfer you 3 coins in channel"
+            ],
+            "eventId": "29"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": false,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "30"
+          },
+          {
+            "type": "hide",
+            "id": "I_want_to_send_you_3_coins_on_chain",
+            "enabled": "enabled",
+            "name": "I want to transfer you 3 coins in channel",
+            "merged": false,
+            "keywords": [
+              "I want to transfer you 3 coins in channel"
+            ],
+            "eventId": "31"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": false,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "32"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": false,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "33"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": true,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "34"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": true,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "35"
+          },
+          {
+            "type": "hide",
+            "id": "You_want_to_transfer_3_coins_on_chain",
+            "enabled": "enabled",
+            "name": "You want to transfer 3 coins in channel",
+            "merged": true,
+            "keywords": [
+              "You want to transfer 3 coins in channel"
+            ],
+            "eventId": "36"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": false,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "37"
+          },
+          {
+            "type": "show",
+            "id": "I_want_to_transfer_you_1_coin_in_channel",
+            "enabled": "enabled",
+            "name": "I want to transfer you 1 coin in channel",
+            "merged": true,
+            "keywords": [
+              "I want to transfer you 1 coin in channel"
+            ],
+            "eventId": "38"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": false,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "39"
+          },
+          {
+            "type": "hide",
+            "id": "I_want_to_transfer_you_1_coin_in_channel",
+            "enabled": "enabled",
+            "name": "I want to transfer you 1 coin in channel",
+            "merged": false,
+            "keywords": [
+              "I want to transfer you 1 coin in channel"
+            ],
+            "eventId": "40"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_10",
+            "enabled": "enabled",
+            "name": "Arrow 10",
+            "merged": true,
+            "keywords": [
+              "Arrow 10"
+            ],
+            "eventId": "41"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_9",
+            "enabled": "enabled",
+            "name": "Arrow 9",
+            "merged": true,
+            "keywords": [
+              "Arrow 9"
+            ],
+            "eventId": "42"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": false,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "43"
+          },
+          {
+            "type": "show",
+            "id": "You_want_to_close_the_channel",
+            "enabled": "enabled",
+            "name": "You want to close the channel",
+            "merged": true,
+            "keywords": [
+              "You want to close the channel"
+            ],
+            "eventId": "44"
+          },
+          {
+            "type": "hide",
+            "id": "You_want_to_close_the_channel",
+            "enabled": "enabled",
+            "name": "You want to close the channel",
+            "merged": false,
+            "keywords": [
+              "You want to close the channel"
+            ],
+            "eventId": "45"
+          },
+          {
+            "type": "hide",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": true,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "46"
+          },
+          {
+            "type": "show",
+            "id": "honestPartyAmount",
+            "enabled": "enabled",
+            "name": "honestPartyAmount",
+            "merged": false,
+            "keywords": [
+              "honestPartyAmount"
+            ],
+            "eventId": "47"
+          },
+          {
+            "type": "show",
+            "id": "closingRequestTime",
+            "enabled": "enabled",
+            "name": "closingRequestTime",
+            "merged": false,
+            "keywords": [
+              "closingRequestTime"
+            ],
+            "eventId": "48"
+          },
+          {
+            "type": "show",
+            "id": "lastWokenTime",
+            "enabled": "enabled",
+            "name": "lastWokenTime",
+            "merged": false,
+            "keywords": [
+              "lastWokenTime"
+            ],
+            "eventId": "49"
+          },
+          {
+            "type": "show",
+            "id": "A_game_played_by_the_Adversary_",
+            "enabled": "enabled",
+            "name": "A one-player game played by the Adversary.",
+            "merged": false,
+            "keywords": [
+              "A one-player game played by the Adversary."
+            ],
+            "eventId": "50"
+          },
+          {
+            "type": "show",
+            "id": "Adversary_wins_if__Enough_time_has_passed_since_closingRequestTime__but_The_Honest_Party_did_not_manage_to_gather_honestPartyAmount_on_chain_2",
+            "enabled": "enabled",
+            "name": "Adversary wins if: Enough time has passed since closingRequestTime, but The Honest Party did not manage to gather honestPartyAmount on chain.",
+            "merged": false,
+            "keywords": [
+              "Adversary wins if: Enough time has passed since closingRequestTime, but The Honest Party did not manage to gather honestPartyAmount on chain."
+            ],
+            "eventId": "51"
+          },
+          {
+            "type": "show",
+            "id": "We_verify_formally__that_the_Adversary_cannot_win_",
+            "enabled": "enabled",
+            "name": "We verify formally, that the Adversary never wins.",
+            "merged": false,
+            "keywords": [
+              "We verify formally, that the Adversary never wins."
+            ],
+            "eventId": "52"
+          },
+          {
+            "type": "hide",
+            "id": "A_game_played_by_the_Adversary_",
+            "enabled": "enabled",
+            "name": "A one-player game played by the Adversary.",
+            "merged": false,
+            "keywords": [
+              "A one-player game played by the Adversary."
+            ],
+            "eventId": "53"
+          },
+          {
+            "type": "hide",
+            "id": "Adversary_wins_if__Enough_time_has_passed_since_closingRequestTime__but_The_Honest_Party_did_not_manage_to_gather_honestPartyAmount_on_chain_2",
+            "enabled": "enabled",
+            "name": "Adversary wins if: Enough time has passed since closingRequestTime, but The Honest Party did not manage to gather honestPartyAmount on chain.",
+            "merged": true,
+            "keywords": [
+              "Adversary wins if: Enough time has passed since closingRequestTime, but The Honest Party did not manage to gather honestPartyAmount on chain."
+            ],
+            "eventId": "54"
+          },
+          {
+            "type": "hide",
+            "id": "We_verify_formally__that_the_Adversary_cannot_win_",
+            "enabled": "enabled",
+            "name": "We verify formally, that the Adversary never wins.",
+            "merged": true,
+            "keywords": [
+              "We verify formally, that the Adversary never wins."
+            ],
+            "eventId": "55"
+          }
+        ],
+        "keywords": [
+          "Statement"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1,
+            "x": -103,
+            "y": 0
+          },
+          "Group_5": {
+            "opacity": 1,
+            "x": -239,
+            "y": 247
+          },
+          "_": {
+            "opacity": 1
+          },
+          "Group_3": {
+            "opacity": 1
+          },
+          "Bob3": {
+            "opacity": 1
+          },
+          "Bob": {
+            "opacity": 1
+          },
+          "Bob2": {
+            "opacity": 1
+          },
+          "Rectangle_4": {
+            "opacity": 1
+          },
+          "Adversary": {
+            "opacity": 1
+          },
+          "Arrow_8": {
+            "opacity": 1
+          },
+          "You_want_to_fund_a_channel": {
+            "opacity": 1
+          },
+          "Arrow_9": {
+            "opacity": 1
+          },
+          "I_want_to_fund_a_channel": {
+            "opacity": 1
+          },
+          "Arrow_10": {
+            "opacity": 1
+          },
+          "You_want_to_transfer_3_coins_on_chain": {
+            "opacity": 1
+          },
+          "I_want_to_send_you_3_coins_on_chain": {
+            "opacity": 1
+          },
+          "I_want_to_transfer_you_1_coin_in_channel": {
+            "opacity": 1
+          },
+          "You_want_to_close_the_channel": {
+            "opacity": 1
+          },
+          "honestPartyAmount": {
+            "opacity": 1
+          },
+          "closingRequestTime": {
+            "opacity": 1
+          },
+          "lastWokenTime": {
+            "opacity": 1
+          },
+          "A_game_played_by_the_Adversary_": {
+            "opacity": 1
+          },
+          "Adversary_wins_if__Enough_time_has_passed_since_closingRequestTime__but_The_Honest_Party_did_not_manage_to_gather_honestPartyAmount_on_chain_2": {
+            "opacity": 1
+          },
+          "We_verify_formally__that_the_Adversary_cannot_win_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Techniques",
+        "id": "Techniques",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [],
+        "keywords": [
+          "Honest Party Interface",
+          "Simple Party",
+          "Evaluator",
+          "Signatures Component",
+          "A set of properties of an implementation of Honest Party that guarantees FundsSecurity.",
+          "A set of data about Honest Party that every implementation should be able to produce",
+          "Techniques"
+        ],
+        "eventId": "3",
+        "originalParams": {}
+      }
+    ],
+    "keywords": [
+      "A Verified Lightning Channel",
+      "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "Why32": {
+        "opacity": 1
+      },
+      "Lightning_Channel": {
+        "opacity": 1
+      },
+      "What_we_verify": {
+        "opacity": 1
+      },
+      "Proof_techinques": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
