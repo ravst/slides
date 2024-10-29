@@ -1817,10 +1817,10 @@
                         "type": "show",
                         "id": "_left_Enc_k_1__0___Enc_PRG_0_k_3___k_2____square_k_2_right_",
                         "enabled": "enabled",
-                        "name": "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), Enc(k_3, k_4),  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)",
+                        "name": "\\{k_1, k_2, k_4\\}",
                         "merged": false,
                         "keywords": [
-                          "\\left(k_1, Enc(k_1, k_2), Enc(k_2, 0), Enc(k_3, k_4),  Enc(k_4, 1), Enc\\left(k_5, (k_5, 0)\\right) \\right)"
+                          "\\{k_1, k_2, k_4\\}"
                         ],
                         "eventId": "5"
                       },
