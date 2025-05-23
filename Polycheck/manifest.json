@@ -155,18 +155,17 @@
               },
               {
                 "type": "show",
-                "id": "If_the_input_ends_with__a___then_output_contains__aa__2",
+                "id": "If_the_input_ends_with__a___then_output_contains__aa__",
                 "enabled": "enabled",
                 "name": "If the input ends with “a”, then output contains “aa”.",
                 "merged": false,
                 "keywords": [
                   "If the input ends with “a”, then output contains “aa”."
                 ],
-                "eventId": "5"
+                "eventId": "6"
               }
             ],
             "keywords": [
-              "If the input ends with “a”, then output contains “aa”.",
               "Mirror"
             ],
             "eventId": "1",
@@ -183,7 +182,7 @@
               "_contains__aa__": {
                 "opacity": 1
               },
-              "If_the_input_ends_with__a___then_output_contains__aa__2": {
+              "If_the_input_ends_with__a___then_output_contains__aa__": {
                 "opacity": 1
               }
             }
