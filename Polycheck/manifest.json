@@ -515,6 +515,17 @@
                 "eventId": "11"
               },
               {
+                "type": "hide",
+                "id": "M__Boja_czyk__Polyregular_Functions__2018",
+                "enabled": "enabled",
+                "name": "M. Bojańczyk. Polyregular Functions. 2018",
+                "merged": false,
+                "keywords": [
+                  "M. Bojańczyk. Polyregular Functions. 2018"
+                ],
+                "eventId": "13"
+              },
+              {
                 "type": "show",
                 "id": "Compute_P_______such_that___P_w_____P______w_",
                 "enabled": "enabled",
