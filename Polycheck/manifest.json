@@ -1,0 +1,716 @@
+{
+  "version": 3.1,
+  "presentation": "Polycheck",
+  "slideDict": {
+    "new_slide": "Title",
+    "Hoare_Triple_Verification": "Hoare_Triple_Verification",
+    "Mirror": "Mirror",
+    "Trim": "Trim",
+    "Our_work": "Our_work",
+    "Language": "Language",
+    "Verification_procedure": "Verification_procedure"
+  },
+  "tree": {
+    "type": "child",
+    "name": "Title",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+        "enabled": "enabled",
+        "name": "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+        "merged": false,
+        "keywords": [
+          "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański"
+        ],
+        "eventId": "3"
+      },
+      {
+        "type": "show",
+        "id": "CAV_2025",
+        "enabled": "enabled",
+        "name": "CAV 2025",
+        "merged": false,
+        "keywords": [
+          "CAV 2025"
+        ],
+        "eventId": "4"
+      },
+      {
+        "type": "show",
+        "id": "Group_6",
+        "enabled": "enabled",
+        "name": "Preprint",
+        "merged": false,
+        "keywords": [
+          "Preprint"
+        ],
+        "eventId": "5"
+      },
+      {
+        "type": "child",
+        "name": "Hoare Triple Verification",
+        "id": "Hoare_Triple_Verification",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "___phi____P______psi__",
+            "enabled": "enabled",
+            "name": "\\{\\phi\\}\\ P \\ \\{\\psi\\}",
+            "merged": false,
+            "keywords": [
+              "\\{\\phi\\}\\ P \\ \\{\\psi\\}"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "_x____phi_x______P_x____",
+            "enabled": "enabled",
+            "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+            "merged": false,
+            "keywords": [
+              "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Termination_2",
+            "enabled": "enabled",
+            "name": "Termination?",
+            "merged": false,
+            "keywords": [
+              "Termination?"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "_x____phi_x______P_x____3",
+            "enabled": "enabled",
+            "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+            "merged": false,
+            "keywords": [
+              "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "child",
+            "name": "Mirror",
+            "id": "Mirror",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "mirror__abc______abccab_",
+                "enabled": "enabled",
+                "name": "mirror(“abc”) = “abccab”",
+                "merged": false,
+                "keywords": [
+                  "mirror(“abc”) = “abccab”"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Code_snippet_wrapper",
+                "enabled": "enabled",
+                "name": "Code snippet wrapper",
+                "merged": false,
+                "keywords": [
+                  "Code snippet",
+                  "Code snippet wrapper"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "_ends_with__a__",
+                "enabled": "enabled",
+                "name": "{ends with “a”}",
+                "merged": false,
+                "keywords": [
+                  "{ends with “a”}"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "_contains__aa__",
+                "enabled": "enabled",
+                "name": "{contains “aa”}",
+                "merged": true,
+                "keywords": [
+                  "{contains “aa”}"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "If_the_input_ends_with__a___then_output_contains__aa__2",
+                "enabled": "enabled",
+                "name": "If the input ends with “a”, then output contains “aa”.",
+                "merged": false,
+                "keywords": [
+                  "If the input ends with “a”, then output contains “aa”."
+                ],
+                "eventId": "5"
+              }
+            ],
+            "keywords": [
+              "If the input ends with “a”, then output contains “aa”.",
+              "Mirror"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "mirror__abc______abccab_": {
+                "opacity": 1
+              },
+              "Code_snippet_wrapper": {
+                "opacity": 1
+              },
+              "_ends_with__a__": {
+                "opacity": 1
+              },
+              "_contains__aa__": {
+                "opacity": 1
+              },
+              "If_the_input_ends_with__a___then_output_contains__aa__2": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Trim",
+            "id": "Trim",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "trim___abc______abc_",
+                "enabled": "enabled",
+                "name": "trim(“ abc”) = “abc”",
+                "merged": false,
+                "keywords": [
+                  "trim(“ abc”) = “abc”"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Frame_1",
+                "enabled": "enabled",
+                "name": "Frame 1",
+                "merged": false,
+                "keywords": [
+                  "def trim(w): seen_non_space = False for x in w: if x != \" \": seen_non_space = True if seen_non_space: yield x",
+                  "Frame 1"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "___",
+                "enabled": "enabled",
+                "name": "{ }",
+                "merged": false,
+                "keywords": [
+                  "{ }"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "_does_not_start_with_____",
+                "enabled": "enabled",
+                "name": "{does not start with “ “}",
+                "merged": true,
+                "keywords": [
+                  "{does not start with “ “}"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "No_output_starts_with_____",
+                "enabled": "enabled",
+                "name": "No output starts with “ “.",
+                "merged": false,
+                "keywords": [
+                  "No output starts with “ “."
+                ],
+                "eventId": "5"
+              }
+            ],
+            "keywords": [
+              "Trim"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "trim___abc______abc_": {
+                "opacity": 1
+              },
+              "Frame_1": {
+                "opacity": 1
+              },
+              "___": {
+                "opacity": 1
+              },
+              "_does_not_start_with_____": {
+                "opacity": 1
+              },
+              "No_output_starts_with_____": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Termination_",
+            "enabled": "enabled",
+            "name": "In general undecidable.",
+            "merged": false,
+            "keywords": [
+              "In general undecidable."
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "_x____phi_x______P_x____2",
+            "enabled": "enabled",
+            "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+            "merged": false,
+            "keywords": [
+              "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Hoare Triple Verification"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "___phi____P______psi__": {
+            "opacity": 1
+          },
+          "_x____phi_x______P_x____": {
+            "opacity": 1
+          },
+          "Termination_2": {
+            "opacity": 1
+          },
+          "_x____phi_x______P_x____3": {
+            "opacity": 1
+          },
+          "Termination_": {
+            "opacity": 1
+          },
+          "_x____phi_x______P_x____2": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Our work",
+        "id": "Our_work",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_",
+            "enabled": "enabled",
+            "name": "High-level language for list manipulation, with an automatic Hoare triple verification.",
+            "merged": false,
+            "keywords": [
+              "High-level language for list manipulation, with an automatic Hoare triple verification."
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Nested_for_loops___Function_calls___Boolean_variables",
+            "enabled": "enabled",
+            "name": "Nested for-loops · Nested lists · Function calls · Boolean variables",
+            "merged": false,
+            "keywords": [
+              "Nested for-loops · Nested lists · Function calls · Boolean variables"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "child",
+            "name": "Language",
+            "id": "Language",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Zrzut_ekranu_2025_05_23_o_13_03_03_1",
+                "enabled": "enabled",
+                "name": "Zrzut ekranu 2025-05-23 o 13.03.03 1",
+                "merged": false,
+                "keywords": [
+                  "Zrzut ekranu 2025-05-23 o 13.03.03 1"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Only_for_loops_",
+                "enabled": "enabled",
+                "name": "Only for loops.",
+                "merged": false,
+                "keywords": [
+                  "Only for loops."
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Mutable_boolean_variables_",
+                "enabled": "enabled",
+                "name": "Mutable boolean variables.",
+                "merged": false,
+                "keywords": [
+                  "Mutable boolean variables."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Limited_index_comparison",
+                "enabled": "enabled",
+                "name": "Limited index comparison",
+                "merged": false,
+                "keywords": [
+                  "Limited index comparison"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Limited_index_comparison2",
+                "enabled": "enabled",
+                "name": "Limited index comparison",
+                "merged": false,
+                "keywords": [
+                  "Limited index comparison"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Limited_equality_checks",
+                "enabled": "enabled",
+                "name": "Limited equality checks",
+                "merged": false,
+                "keywords": [
+                  "Limited equality checks"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Intended_use_case__data_transformation_",
+                "enabled": "enabled",
+                "name": "Intended use case: data transformation.",
+                "merged": false,
+                "keywords": [
+                  "Intended use case: data transformation."
+                ],
+                "eventId": "7"
+              }
+            ],
+            "keywords": [
+              "Language"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Zrzut_ekranu_2025_05_23_o_13_03_03_1": {
+                "opacity": 1
+              },
+              "Only_for_loops_": {
+                "opacity": 1
+              },
+              "Mutable_boolean_variables_": {
+                "opacity": 1
+              },
+              "Limited_index_comparison": {
+                "opacity": 1
+              },
+              "Limited_index_comparison2": {
+                "opacity": 1
+              },
+              "Limited_equality_checks": {
+                "opacity": 1
+              },
+              "Intended_use_case__data_transformation_": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Verification procedure",
+            "id": "Verification_procedure",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "___phi____P______psi__",
+                "enabled": "enabled",
+                "name": "\\{\\phi\\}\\ P \\ \\{\\psi\\}",
+                "merged": false,
+                "keywords": [
+                  "\\{\\phi\\}\\ P \\ \\{\\psi\\}"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "_x____phi_x______P_x____",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Compile_P_into_logic__polyregular_functions__",
+                "enabled": "enabled",
+                "name": "Compile P into logic (polyregular functions).",
+                "merged": false,
+                "keywords": [
+                  "Compile P into logic (polyregular functions)."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Compute_P_______such_that___P_w_____P______w_",
+                "enabled": "enabled",
+                "name": "Compute P⁻¹(ψ), such that ψ(P(w)) ⇔ P⁻¹(ψ)(w)",
+                "merged": false,
+                "keywords": [
+                  "Compute P⁻¹(ψ), such that ψ(P(w)) ⇔ P⁻¹(ψ)(w)"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Check_if______P______is_satisfiable_",
+                "enabled": "enabled",
+                "name": "Check if ϕ ∧ ¬P⁻¹(ψ) is satisfiable.",
+                "merged": false,
+                "keywords": [
+                  "Check if ϕ ∧ ¬P⁻¹(ψ) is satisfiable."
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "_x____phi_x______P_x____2",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "_x____phi_x______P_x____3",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n "
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Group_12",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                  "MONA"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Group_11",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                  "CVC5"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "Group_10",
+                "enabled": "enabled",
+                "name": "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                "merged": false,
+                "keywords": [
+                  "∀x\\  \\phi(x) ⇒ψ (P(x))\n ",
+                  "Z3"
+                ],
+                "eventId": "10"
+              }
+            ],
+            "keywords": [
+              "Verification Procedure",
+              "Verification procedure"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "___phi____P______psi__": {
+                "opacity": 1
+              },
+              "_x____phi_x______P_x____": {
+                "opacity": 1
+              },
+              "Compile_P_into_logic__polyregular_functions__": {
+                "opacity": 1
+              },
+              "Compute_P_______such_that___P_w_____P______w_": {
+                "opacity": 1
+              },
+              "Check_if______P______is_satisfiable_": {
+                "opacity": 1
+              },
+              "_x____phi_x______P_x____2": {
+                "opacity": 1
+              },
+              "_x____phi_x______P_x____3": {
+                "opacity": 1
+              },
+              "Group_12": {
+                "opacity": 1
+              },
+              "Group_11": {
+                "opacity": 1
+              },
+              "Group_10": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Our work"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_": {
+            "opacity": 1
+          },
+          "Nested_for_loops___Function_calls___Boolean_variables": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Implementation",
+        "enabled": "enabled",
+        "name": "Implementation",
+        "merged": false,
+        "keywords": [
+          "Implementation"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "show",
+        "id": "___Available_____Functional_____Reusable_",
+        "enabled": "enabled",
+        "name": "[✔ Available] [✔ Functional] [✔ Reusable]",
+        "merged": false,
+        "keywords": [
+          "[✔ Available] [✔ Functional] [✔ Reusable]"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "show",
+        "id": "CAV_2025_Artifact_Evaluation",
+        "enabled": "enabled",
+        "name": "CAV 2025 Artifact Evaluation",
+        "merged": true,
+        "keywords": [
+          "CAV 2025 Artifact Evaluation"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "show",
+        "id": "Group_5",
+        "enabled": "enabled",
+        "name": "Github",
+        "merged": false,
+        "keywords": [
+          "Github"
+        ],
+        "eventId": "9"
+      }
+    ],
+    "keywords": [
+      "Polyregular Model Checking",
+      "Title"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
+        "opacity": 1
+      },
+      "CAV_2025": {
+        "opacity": 1
+      },
+      "Group_6": {
+        "opacity": 1
+      },
+      "Implementation": {
+        "opacity": 1
+      },
+      "___Available_____Functional_____Reusable_": {
+        "opacity": 1
+      },
+      "CAV_2025_Artifact_Evaluation": {
+        "opacity": 1
+      },
+      "Group_5": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
