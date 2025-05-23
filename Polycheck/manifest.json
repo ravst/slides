@@ -505,6 +505,17 @@
               },
               {
                 "type": "show",
+                "id": "M__Boja_czyk__Polyregular_Functions__2018",
+                "enabled": "enabled",
+                "name": "M. Bojańczyk. Polyregular Functions. 2018",
+                "merged": true,
+                "keywords": [
+                  "M. Bojańczyk. Polyregular Functions. 2018"
+                ],
+                "eventId": "11"
+              },
+              {
+                "type": "show",
                 "id": "Compute_P_______such_that___P_w_____P______w_",
                 "enabled": "enabled",
                 "name": "Compute P⁻¹(ψ), such that ψ(P(w)) ⇔ P⁻¹(ψ)(w)",
@@ -618,6 +629,9 @@
                 "opacity": 1
               },
               "Group_10": {
+                "opacity": 1
+              },
+              "M__Boja_czyk__Polyregular_Functions__2018": {
                 "opacity": 1
               }
             }
