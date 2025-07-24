@@ -1,0 +1,1025 @@
+{
+  "version": 3.1,
+  "presentation": "PolyregularModelCheckingCAV",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Regular_Model_Checking": "Regular_Model_Checking",
+    "Continuity": "Continuity",
+    "Polyregular_Functions": "Polyregular_Functions",
+    "Our_Language": "Our_Language",
+    "Flowline": "Flowline"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_",
+        "enabled": "enabled",
+        "name": "High-level language for list manipulation, with an automatic Hoare triple verification.",
+        "merged": false,
+        "keywords": [
+          "High-level language for list manipulation, with an automatic Hoare triple verification."
+        ],
+        "eventId": "5"
+      },
+      {
+        "type": "show",
+        "id": "ChatGPT_Image_24_07_2025_o_00_59_56_1",
+        "enabled": "enabled",
+        "name": "ChatGPT Image 24.07.2025 o 00_59_56 1",
+        "merged": false,
+        "keywords": [
+          "ChatGPT Image 24.07.2025 o 00_59_56 1"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "hide",
+        "id": "ChatGPT_Image_24_07_2025_o_00_59_56_1",
+        "enabled": "enabled",
+        "name": "ChatGPT Image 24.07.2025 o 00_59_56 1",
+        "merged": false,
+        "keywords": [
+          "ChatGPT Image 24.07.2025 o 00_59_56 1"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "child",
+        "name": "Regular Model Checking",
+        "id": "Regular_Model_Checking",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_43",
+            "enabled": "enabled",
+            "name": "Group 43",
+            "merged": false,
+            "keywords": [
+              "Group 43"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_44",
+            "enabled": "enabled",
+            "name": "post-condition",
+            "merged": false,
+            "keywords": [
+              "pre-condition",
+              "program",
+              "post-condition"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "_regular_property_",
+            "enabled": "enabled",
+            "name": "(regular property)",
+            "merged": false,
+            "keywords": [
+              "(regular property)"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "_regular_property_2",
+            "enabled": "enabled",
+            "name": "(regular property)",
+            "merged": true,
+            "keywords": [
+              "(regular property)"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "_regular_continous_",
+            "enabled": "enabled",
+            "name": "(regular-continous)",
+            "merged": false,
+            "keywords": [
+              "(regular-continous)"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Regular_Continuous_Functions",
+            "enabled": "enabled",
+            "name": "Regular-Continuous Functions",
+            "merged": false,
+            "keywords": [
+              "Regular-Continuous Functions"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "L__textrm__is_regular_____Rightarrow___f___1__L___textrm__is_regular_",
+            "enabled": "enabled",
+            "name": "L \\textrm{ is regular} \\ \\Rightarrow \\ f^{-1}(L) \\textrm{ is regular}",
+            "merged": false,
+            "keywords": [
+              "L \\textrm{ is regular} \\ \\Rightarrow \\ f^{-1}(L) \\textrm{ is regular}"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "child",
+            "name": "Continuity",
+            "id": "Continuity",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Rectangle_1",
+                "enabled": "enabled",
+                "name": "Rectangle 1",
+                "merged": false,
+                "keywords": [
+                  "Rectangle 1"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "_textrm_duplicate__w_____ww",
+                "enabled": "enabled",
+                "name": "\\textrm{duplicate}(w)  = ww",
+                "merged": true,
+                "keywords": [
+                  "\\textrm{duplicate}(w)  = ww"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "_textrm_duplicate___Sigma__________ww_______w____Sigma____",
+                "enabled": "enabled",
+                "name": "\\textrm{duplicate}(\\Sigma^*)  = \\{ ww \\ | \\ w ∈ \\Sigma^*\\}",
+                "merged": false,
+                "keywords": [
+                  "\\textrm{duplicate}(\\Sigma^*)  = \\{ ww \\ | \\ w ∈ \\Sigma^*\\}"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "_textrm_duplicate____1___Sigma________Sigma__",
+                "enabled": "enabled",
+                "name": "\\textrm{duplicate}^{-1}(\\Sigma^*)  = \\Sigma^*",
+                "merged": false,
+                "keywords": [
+                  "\\textrm{duplicate}^{-1}(\\Sigma^*)  = \\Sigma^*"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "Continuity"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Rectangle_1": {
+                "opacity": 1
+              },
+              "_textrm_duplicate__w_____ww": {
+                "opacity": 1
+              },
+              "_textrm_duplicate___Sigma__________ww_______w____Sigma____": {
+                "opacity": 1
+              },
+              "_textrm_duplicate____1___Sigma________Sigma__": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "It_suffices_to_check_containment",
+            "enabled": "enabled",
+            "name": "It suffices to check containment",
+            "merged": false,
+            "keywords": [
+              "It suffices to check containment"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "_phi__supseteq_P___1___psi__",
+            "enabled": "enabled",
+            "name": "\\phi \\supseteq P^{-1}(\\psi) ",
+            "merged": false,
+            "keywords": [
+              "\\phi \\supseteq P^{-1}(\\psi) "
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+            "enabled": "enabled",
+            "name": "Our contribution:  A rich programming language that is effectively regular continous.",
+            "merged": false,
+            "keywords": [
+              "Our contribution:  A rich programming language that is effectively regular continous."
+            ],
+            "eventId": "11"
+          }
+        ],
+        "keywords": [
+          "Regularity-Based Verification",
+          "Regular Model Checking"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "Group_43": {
+            "opacity": 1
+          },
+          "Group_44": {
+            "opacity": 1
+          },
+          "_regular_property_": {
+            "opacity": 1
+          },
+          "_regular_property_2": {
+            "opacity": 1
+          },
+          "_regular_continous_": {
+            "opacity": 1
+          },
+          "Regular_Continuous_Functions": {
+            "opacity": 1
+          },
+          "L__textrm__is_regular_____Rightarrow___f___1__L___textrm__is_regular_": {
+            "opacity": 1
+          },
+          "It_suffices_to_check_containment": {
+            "opacity": 1
+          },
+          "_phi__supseteq_P___1___psi__": {
+            "opacity": 1
+          },
+          "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Polyregular Functions",
+        "id": "Polyregular_Functions",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+            "enabled": "enabled",
+            "name": "Transducers",
+            "merged": false,
+            "keywords": [
+              "Transducers"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "i_e__output_producing_automata",
+            "enabled": "enabled",
+            "name": "i.e. output-producing automata",
+            "merged": false,
+            "keywords": [
+              "i.e. output-producing automata"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Sequential",
+            "enabled": "enabled",
+            "name": "Sequential",
+            "merged": false,
+            "keywords": [
+              "Sequential"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Rectangle_2",
+            "enabled": "enabled",
+            "name": "Rectangle 2",
+            "merged": true,
+            "keywords": [
+              "Rectangle 2"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_44",
+            "enabled": "enabled",
+            "name": "Group 44",
+            "merged": false,
+            "keywords": [
+              "DFA with Output",
+              "Group 44"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_19",
+            "enabled": "enabled",
+            "name": "Replace every a with ac",
+            "merged": false,
+            "keywords": [
+              "Replace every a with ac"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Regular",
+            "enabled": "enabled",
+            "name": "Regular",
+            "merged": false,
+            "keywords": [
+              "Regular"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Rectangle_3",
+            "enabled": "enabled",
+            "name": "Rectangle 3",
+            "merged": true,
+            "keywords": [
+              "Rectangle 3"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_45",
+            "enabled": "enabled",
+            "name": "Two-Way DFA  with Output",
+            "merged": false,
+            "keywords": [
+              "Two-Way DFA  with Output"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_20",
+            "enabled": "enabled",
+            "name": "Map reverse",
+            "merged": false,
+            "keywords": [
+              "Map reverse"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Group_11",
+            "enabled": "enabled",
+            "name": "Copyless SST",
+            "merged": false,
+            "keywords": [
+              "Copyless SST"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Group_10",
+            "enabled": "enabled",
+            "name": "1-Dimensional MSO Transductions",
+            "merged": false,
+            "keywords": [
+              "1-Dimensional MSO Transductions"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Polyregular",
+            "enabled": "enabled",
+            "name": "Polyregular",
+            "merged": false,
+            "keywords": [
+              "Polyregular"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Rectangle_4",
+            "enabled": "enabled",
+            "name": "Rectangle 4",
+            "merged": true,
+            "keywords": [
+              "Rectangle 4"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "Group_46",
+            "enabled": "enabled",
+            "name": "Two-Way Pebble DFA with Output",
+            "merged": false,
+            "keywords": [
+              "Two-Way Pebble DFA with Output"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "Group_462",
+            "enabled": "enabled",
+            "name": "Nested For-Programs",
+            "merged": false,
+            "keywords": [
+              "Nested For-Programs"
+            ],
+            "eventId": "20"
+          },
+          {
+            "type": "show",
+            "id": "Group_13",
+            "enabled": "enabled",
+            "name": "k-Dimensional MSO Transductions",
+            "merged": false,
+            "keywords": [
+              "k-Dimensional MSO Transductions"
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "Prefixes",
+            "enabled": "enabled",
+            "name": "Prefixes",
+            "merged": false,
+            "keywords": [
+              "Prefixes"
+            ],
+            "eventId": "28"
+          },
+          {
+            "type": "show",
+            "id": "prefex",
+            "enabled": "enabled",
+            "name": "prefex",
+            "merged": true,
+            "keywords": [
+              "prefex"
+            ],
+            "eventId": "26"
+          },
+          {
+            "type": "show",
+            "id": "This_work",
+            "enabled": "enabled",
+            "name": "This work",
+            "merged": false,
+            "keywords": [
+              "This work"
+            ],
+            "eventId": "24"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_1",
+            "enabled": "enabled",
+            "name": "Arrow 1",
+            "merged": true,
+            "keywords": [
+              "Arrow 1"
+            ],
+            "eventId": "25"
+          }
+        ],
+        "keywords": [
+          "Polyregular Functions"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets": {
+            "opacity": 1
+          },
+          "i_e__output_producing_automata": {
+            "opacity": 1
+          },
+          "Sequential": {
+            "opacity": 1
+          },
+          "Rectangle_2": {
+            "opacity": 1
+          },
+          "Group_44": {
+            "opacity": 1
+          },
+          "Group_19": {
+            "opacity": 1
+          },
+          "Regular": {
+            "opacity": 1
+          },
+          "Rectangle_3": {
+            "opacity": 1
+          },
+          "Group_45": {
+            "opacity": 1
+          },
+          "Group_11": {
+            "opacity": 1
+          },
+          "Group_10": {
+            "opacity": 1
+          },
+          "Group_20": {
+            "opacity": 1
+          },
+          "Polyregular": {
+            "opacity": 1
+          },
+          "Rectangle_4": {
+            "opacity": 1
+          },
+          "Group_46": {
+            "opacity": 1
+          },
+          "Group_13": {
+            "opacity": 1
+          },
+          "Group_462": {
+            "opacity": 1
+          },
+          "This_work": {
+            "opacity": 1
+          },
+          "Arrow_1": {
+            "opacity": 1
+          },
+          "prefex": {
+            "opacity": 1
+          },
+          "Group_17": {
+            "opacity": 1
+          },
+          "Prefixes": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Our Language",
+        "id": "Our_Language",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+            "enabled": "enabled",
+            "name": "The Language",
+            "merged": false,
+            "keywords": [
+              "The Language"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Nested_for_loops___Function_calls___Boolean_variables",
+            "enabled": "enabled",
+            "name": "Nested for-loops · Nested lists · Function calls · Boolean variables",
+            "merged": false,
+            "keywords": [
+              "Nested for-loops · Nested lists · Function calls · Boolean variables"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Zrzut_ekranu_2025_05_23_o_13_03_03_1",
+            "enabled": "enabled",
+            "name": "Zrzut ekranu 2025-05-23 o 13.03.03 1",
+            "merged": false,
+            "keywords": [
+              "Zrzut ekranu 2025-05-23 o 13.03.03 1"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_2",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_3",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_4",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_5",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Only_for_loops_6",
+            "enabled": "enabled",
+            "name": "Only for loops.",
+            "merged": false,
+            "keywords": [
+              "Only for loops."
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Intended_use_case__data_transformation_",
+            "enabled": "enabled",
+            "name": "Intended use case: data transformation.",
+            "merged": false,
+            "keywords": [
+              "Intended use case: data transformation."
+            ],
+            "eventId": "10"
+          }
+        ],
+        "keywords": [
+          "Our Language"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets": {
+            "opacity": 1
+          },
+          "Nested_for_loops___Function_calls___Boolean_variables": {
+            "opacity": 1
+          },
+          "Zrzut_ekranu_2025_05_23_o_13_03_03_1": {
+            "opacity": 1
+          },
+          "Only_for_loops_": {
+            "opacity": 1
+          },
+          "Only_for_loops_2": {
+            "opacity": 1
+          },
+          "Only_for_loops_3": {
+            "opacity": 1
+          },
+          "Only_for_loops_4": {
+            "opacity": 1
+          },
+          "Only_for_loops_5": {
+            "opacity": 1
+          },
+          "Only_for_loops_6": {
+            "opacity": 1
+          },
+          "Intended_use_case__data_transformation_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Flowline",
+        "id": "Flowline",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_36",
+            "enabled": "enabled",
+            "name": "High-Level For-Program",
+            "merged": false,
+            "keywords": [
+              "High-Level For-Program"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_37",
+            "enabled": "enabled",
+            "name": "Simple For-Program",
+            "merged": false,
+            "keywords": [
+              "Simple For-Program"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_2",
+            "enabled": "enabled",
+            "name": "Arrow 2",
+            "merged": true,
+            "keywords": [
+              "Arrow 2"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_38",
+            "enabled": "enabled",
+            "name": "k-Dimentional FO Transduction",
+            "merged": false,
+            "keywords": [
+              "k-Dimensional FO Transduction",
+              "k-Dimentional FO Transduction"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_3",
+            "enabled": "enabled",
+            "name": "Arrow 3",
+            "merged": true,
+            "keywords": [
+              "Arrow 3"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_42",
+            "enabled": "enabled",
+            "name": "FO Spec.",
+            "merged": false,
+            "keywords": [
+              "FO Spec."
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_8",
+            "enabled": "enabled",
+            "name": "Arrow 8",
+            "merged": false,
+            "keywords": [
+              "Arrow 8"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Arrow_4",
+            "enabled": "enabled",
+            "name": "Arrow 4",
+            "merged": true,
+            "keywords": [
+              "Arrow 4"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_39",
+            "enabled": "enabled",
+            "name": "FO Formula (on words)",
+            "merged": true,
+            "keywords": [
+              "FO Formula (on words)"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Group_46",
+            "enabled": "enabled",
+            "name": "Alt-Ergo",
+            "merged": false,
+            "keywords": [
+              "MONA",
+              "Alt-Ergo",
+              "CVC4"
+            ],
+            "eventId": "10"
+          }
+        ],
+        "keywords": [
+          "Verification Pipeline",
+          "Flowline"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Group_36": {
+            "opacity": 1
+          },
+          "Group_37": {
+            "opacity": 1
+          },
+          "Arrow_2": {
+            "opacity": 1
+          },
+          "Group_38": {
+            "opacity": 1
+          },
+          "Arrow_3": {
+            "opacity": 1
+          },
+          "Group_42": {
+            "opacity": 1
+          },
+          "Arrow_8": {
+            "opacity": 1
+          },
+          "Arrow_4": {
+            "opacity": 1
+          },
+          "Group_39": {
+            "opacity": 1
+          },
+          "Group_46": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Intended_use_case__data_transformation_2",
+        "enabled": "enabled",
+        "name": "Intended use case: data transformation.",
+        "merged": false,
+        "keywords": [
+          "Intended use case: data transformation."
+        ],
+        "eventId": "9"
+      },
+      {
+        "type": "show",
+        "id": "Group_5",
+        "enabled": "enabled",
+        "name": "Github",
+        "merged": false,
+        "keywords": [
+          "Github"
+        ],
+        "eventId": "15"
+      },
+      {
+        "type": "show",
+        "id": "Further_Work",
+        "enabled": "enabled",
+        "name": "Further Work",
+        "merged": false,
+        "keywords": [
+          "Further Work"
+        ],
+        "eventId": "10"
+      },
+      {
+        "type": "show",
+        "id": "Only_for_loops_3",
+        "enabled": "enabled",
+        "name": "Only for loops.",
+        "merged": false,
+        "keywords": [
+          "Only for loops."
+        ],
+        "eventId": "11"
+      },
+      {
+        "type": "show",
+        "id": "Only_for_loops_",
+        "enabled": "enabled",
+        "name": "Only for loops.",
+        "merged": false,
+        "keywords": [
+          "Only for loops."
+        ],
+        "eventId": "12"
+      },
+      {
+        "type": "show",
+        "id": "Only_for_loops_2",
+        "enabled": "enabled",
+        "name": "Only for loops.",
+        "merged": false,
+        "keywords": [
+          "Only for loops."
+        ],
+        "eventId": "13"
+      },
+      {
+        "type": "show",
+        "id": "Thank_You_",
+        "enabled": "enabled",
+        "name": "Thank You!",
+        "merged": false,
+        "keywords": [
+          "Thank You!"
+        ],
+        "eventId": "14"
+      }
+    ],
+    "keywords": [
+      "Polyregular Model Checking",
+      "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+      "CAV 2025",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_": {
+        "opacity": 1
+      },
+      "ChatGPT_Image_24_07_2025_o_00_59_56_1": {
+        "opacity": 1
+      },
+      "Intended_use_case__data_transformation_2": {
+        "opacity": 1
+      },
+      "Further_Work": {
+        "opacity": 1
+      },
+      "Only_for_loops_3": {
+        "opacity": 1
+      },
+      "Only_for_loops_": {
+        "opacity": 1
+      },
+      "Only_for_loops_2": {
+        "opacity": 1
+      },
+      "Thank_You_": {
+        "opacity": 1
+      },
+      "Group_5": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
