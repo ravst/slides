@@ -1,0 +1,630 @@
+{
+  "version": 3.1,
+  "presentation": "OsiagnieciaPlanyBadawcze (Bez kolorów)",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Polyregular_based_model_checking": "Polyregular_based_model_checking",
+    "Weryfikacja_w_oparciu_o_regularno__": "Weryfikacja_w_oparciu_o_regularno__",
+    "Nasz_j_zyk": "Nasz_j_zyk"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "Rectangle_21",
+        "enabled": "enabled",
+        "name": "Weryfikacja -- tlo",
+        "merged": false,
+        "keywords": [
+          "Weryfikacja -- tlo"
+        ],
+        "eventId": "1"
+      },
+      {
+        "type": "show",
+        "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+        "enabled": "enabled",
+        "name": "Formalna weryfikacja",
+        "merged": true,
+        "keywords": [
+          "Formalna weryfikacja"
+        ],
+        "eventId": "2"
+      },
+      {
+        "type": "show",
+        "id": "Rectangle_212",
+        "enabled": "enabled",
+        "name": "Transducery -- tlo",
+        "merged": false,
+        "keywords": [
+          "Transducery -- tlo"
+        ],
+        "eventId": "3"
+      },
+      {
+        "type": "show",
+        "id": "Teoria_transducer_w",
+        "enabled": "enabled",
+        "name": "Teoria transducerów",
+        "merged": true,
+        "keywords": [
+          "Teoria transducerów"
+        ],
+        "eventId": "4"
+      },
+      {
+        "type": "animate",
+        "id": "Rectangle_21",
+        "enabled": "enabled",
+        "name": "Weryfikacja -- tlo",
+        "merged": false,
+        "keywords": [
+          "Weryfikacja -- tlo"
+        ],
+        "eventId": "5",
+        "params": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "type": "animate",
+        "id": "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets",
+        "enabled": "enabled",
+        "name": "Formalna weryfikacja",
+        "merged": true,
+        "keywords": [
+          "Formalna weryfikacja"
+        ],
+        "eventId": "6",
+        "params": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "type": "animate",
+        "id": "Rectangle_212",
+        "enabled": "enabled",
+        "name": "Transducery -- tlo",
+        "merged": true,
+        "keywords": [
+          "Transducery -- tlo"
+        ],
+        "eventId": "7",
+        "params": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "type": "animate",
+        "id": "Teoria_transducer_w",
+        "enabled": "enabled",
+        "name": "Teoria transducerów",
+        "merged": true,
+        "keywords": [
+          "Teoria transducerów"
+        ],
+        "eventId": "8",
+        "params": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "type": "show",
+        "id": "Weryfikacja_i_transducery",
+        "enabled": "enabled",
+        "name": "Weryfikacja i transducery",
+        "merged": true,
+        "keywords": [
+          "Weryfikacja i transducery"
+        ],
+        "eventId": "9"
+      },
+      {
+        "type": "child",
+        "name": "Polyregular-based model checking",
+        "id": "Polyregular_based_model_checking",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Rectangle_25",
+            "enabled": "enabled",
+            "name": "Rectangle 25",
+            "merged": false,
+            "keywords": [
+              "Rectangle 25"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+            "enabled": "enabled",
+            "name": "Praca CAV",
+            "merged": true,
+            "keywords": [
+              "Praca CAV"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "child",
+            "name": "Weryfikacja w oparciu o regularność",
+            "id": "Weryfikacja_w_oparciu_o_regularno__",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_48",
+                "enabled": "enabled",
+                "name": "Group 48",
+                "merged": false,
+                "keywords": [
+                  "Group 48"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_49",
+                "enabled": "enabled",
+                "name": "post-condition",
+                "merged": true,
+                "keywords": [
+                  "pre-condition",
+                  "program",
+                  "post-condition"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_50",
+                "enabled": "enabled",
+                "name": "(regular property)",
+                "merged": false,
+                "keywords": [
+                  "(regular property)"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_51",
+                "enabled": "enabled",
+                "name": "(regular property)",
+                "merged": false,
+                "keywords": [
+                  "(regular property)"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Group_47",
+                "enabled": "enabled",
+                "name": "Rafał Stefański",
+                "merged": false,
+                "keywords": [
+                  "Rafał Stefański"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Group_52",
+                "enabled": "enabled",
+                "name": "Rafał Stefański",
+                "merged": false,
+                "keywords": [
+                  "Rafał Stefański"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Group_53",
+                "enabled": "enabled",
+                "name": "Our contribution:  A rich programming language that is effectively regular continous.",
+                "merged": false,
+                "keywords": [
+                  "Our contribution:  A rich programming language that is effectively regular continous."
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+                "enabled": "enabled",
+                "name": "Transducers note.",
+                "merged": false,
+                "keywords": [
+                  "Transducers note."
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Praca_CAV",
+                "enabled": "enabled",
+                "name": "Praca Polyreguar.",
+                "merged": false,
+                "keywords": [
+                  "Praca Polyreguar."
+                ],
+                "eventId": "9"
+              }
+            ],
+            "keywords": [
+              "Weryfikacja w oparciu o regularność"
+            ],
+            "eventId": "6",
+            "originalParams": {
+              "Group_48": {
+                "opacity": 1
+              },
+              "Group_49": {
+                "opacity": 1
+              },
+              "Group_50": {
+                "opacity": 1
+              },
+              "Group_51": {
+                "opacity": 1
+              },
+              "Group_47": {
+                "opacity": 1
+              },
+              "Group_52": {
+                "opacity": 1
+              },
+              "Group_53": {
+                "opacity": 1
+              },
+              "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_": {
+                "opacity": 1
+              },
+              "Praca_CAV": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Nasz język",
+            "id": "Nasz_j_zyk",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_",
+                "enabled": "enabled",
+                "name": "High-level language for list manipulation, with an automatic Hoare triple verification.",
+                "merged": false,
+                "keywords": [
+                  "High-level language for list manipulation, with an automatic Hoare triple verification."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "code_vector_cropped_1",
+                "enabled": "enabled",
+                "name": "code_vector_cropped 1",
+                "merged": false,
+                "keywords": [
+                  "def getBetween(l, i, j):",
+                  "    \"\"\" Get elements between i and j \"\"\"",
+                  "    for (k, c) in enumerate(l):",
+                  "        if i <= k and k <= j:",
+                  "            yield c",
+                  "Text",
+                  "def containsAB(w):",
+                  "    \"\"\" Contains \"ab\" as a subsequence \"\"\"",
+                  "    seen_a = False",
+                  "    for (x, c) in enumerate(w):",
+                  "        if c == \"a\":",
+                  "            seen_a = True",
+                  "        elif seen_a and c == \"b\":",
+                  "            return True",
+                  "    return False",
+                  "def subwordsWithAB(word):",
+                  "    \"\"\" Get subwords that contain \"ab\" \"\"\"",
+                  "    for (i,c) in enumerate(word):",
+                  "        for (j,d) in reversed(list(enumerate(word))):",
+                  "            s = getBetween(word, i, j)",
+                  "            if containsAB(s):",
+                  "                yield s",
+                  "code_vector_cropped 1"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "Język programowania",
+              "Nasz język"
+            ],
+            "eventId": "7",
+            "originalParams": {
+              "High_level_language_for_list_manipulation__with_an_automatic_Hoare_triple_verification_": {
+                "opacity": 1
+              },
+              "code_vector_cropped_1": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Group_49",
+            "enabled": "enabled",
+            "name": "[✔ Available] [✔ Functional] [✔ Reusable]",
+            "merged": false,
+            "keywords": [
+              "CAV 2025 Artifact Evaluation",
+              "[✔ Available] [✔ Functional] [✔ Reusable]",
+              "Implementation"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Weryfikacja programów polyregularnych",
+          "Polyregular-based model checking"
+        ],
+        "eventId": "10",
+        "originalParams": {
+          "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_": {
+            "opacity": 1
+          },
+          "Rectangle_25": {
+            "opacity": 1
+          },
+          "Group_49": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "Rectangle_24",
+        "enabled": "enabled",
+        "name": "Ramka polyreg model checking",
+        "merged": false,
+        "keywords": [
+          "Ramka polyreg model checking"
+        ],
+        "eventId": "14"
+      },
+      {
+        "type": "show",
+        "id": "Game_hopping2",
+        "enabled": "enabled",
+        "name": "Polyregular-redukcje",
+        "merged": false,
+        "keywords": [
+          "TransduceryInfniteAlphabets",
+          "Polyregular-redukcje"
+        ],
+        "eventId": "13"
+      },
+      {
+        "type": "show",
+        "id": "Linia",
+        "enabled": "enabled",
+        "name": "Linia",
+        "merged": true,
+        "keywords": [
+          "Plany",
+          "Linia"
+        ],
+        "eventId": "15"
+      },
+      {
+        "type": "show",
+        "id": "LightningInWhy3",
+        "enabled": "enabled",
+        "name": "LightningInWhy3",
+        "merged": false,
+        "keywords": [
+          "Lightining in Why3",
+          "LightningInWhy3"
+        ],
+        "eventId": "16"
+      },
+      {
+        "type": "show",
+        "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+        "enabled": "enabled",
+        "name": "Praca FC",
+        "merged": true,
+        "keywords": [
+          "Praca FC"
+        ],
+        "eventId": "21"
+      },
+      {
+        "type": "hide",
+        "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+        "enabled": "enabled",
+        "name": "Praca FC",
+        "merged": false,
+        "keywords": [
+          "Praca FC"
+        ],
+        "eventId": "22"
+      },
+      {
+        "type": "show",
+        "id": "SymbolicCryptographyInLean",
+        "enabled": "enabled",
+        "name": "SymbolicCryptographyInLean",
+        "merged": true,
+        "keywords": [
+          "Lightining in Why3",
+          "SymbolicCryptographyInLean"
+        ],
+        "eventId": "17"
+      },
+      {
+        "type": "show",
+        "id": "Praca_FC",
+        "enabled": "enabled",
+        "name": "Praca CSF",
+        "merged": true,
+        "keywords": [
+          "Praca CSF"
+        ],
+        "eventId": "23"
+      },
+      {
+        "type": "hide",
+        "id": "Praca_FC",
+        "enabled": "enabled",
+        "name": "Praca CSF",
+        "merged": false,
+        "keywords": [
+          "Praca CSF"
+        ],
+        "eventId": "24"
+      },
+      {
+        "type": "show",
+        "id": "Single_use",
+        "enabled": "enabled",
+        "name": "Game hopping",
+        "merged": true,
+        "keywords": [
+          "TransduceryInfniteAlphabets",
+          "Game hopping"
+        ],
+        "eventId": "18"
+      },
+      {
+        "type": "show",
+        "id": "Praca_FC2",
+        "enabled": "enabled",
+        "name": "Praca ICALP",
+        "merged": false,
+        "keywords": [
+          "Praca ICALP"
+        ],
+        "eventId": "25"
+      },
+      {
+        "type": "show",
+        "id": "Single_use2",
+        "enabled": "enabled",
+        "name": "Single-use",
+        "merged": true,
+        "keywords": [
+          "TransduceryInfniteAlphabets",
+          "Single-use"
+        ],
+        "eventId": "19"
+      },
+      {
+        "type": "hide",
+        "id": "Praca_FC2",
+        "enabled": "enabled",
+        "name": "Praca ICALP",
+        "merged": false,
+        "keywords": [
+          "Praca ICALP"
+        ],
+        "eventId": "26"
+      },
+      {
+        "type": "show",
+        "id": "Polyregular_redukcje",
+        "enabled": "enabled",
+        "name": "Polyregular infinite alphabets",
+        "merged": true,
+        "keywords": [
+          "TransduceryInfniteAlphabets",
+          "Polyregular infinite alphabets"
+        ],
+        "eventId": "20"
+      }
+    ],
+    "keywords": [
+      "Rafał Stefański",
+      "Osiągnięcia i plany badawcze",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "Rectangle_21": {
+        "opacity": 1,
+        "x": -257.239990234375,
+        "y": 0
+      },
+      "The_Single-use_Restriction_for_Register_Automata_and_Transducers_over_Infinite_Alphabets": {
+        "opacity": 1,
+        "x": -32,
+        "y": 0
+      },
+      "Rectangle_212": {
+        "opacity": 1,
+        "x": 257,
+        "y": 0
+      },
+      "Teoria_transducer_w": {
+        "opacity": 1,
+        "x": 32,
+        "y": 0
+      },
+      "Weryfikacja_i_transducery": {
+        "opacity": 1
+      },
+      "Game_hopping2": {
+        "opacity": 1
+      },
+      "Rectangle_24": {
+        "opacity": 1
+      },
+      "Linia": {
+        "opacity": 1
+      },
+      "LightningInWhy3": {
+        "opacity": 1
+      },
+      "SymbolicCryptographyInLean": {
+        "opacity": 1
+      },
+      "Single_use": {
+        "opacity": 1
+      },
+      "Single_use2": {
+        "opacity": 1
+      },
+      "Polyregular_redukcje": {
+        "opacity": 1
+      },
+      "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_": {
+        "opacity": 1
+      },
+      "Praca_FC": {
+        "opacity": 1
+      },
+      "Praca_FC2": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
