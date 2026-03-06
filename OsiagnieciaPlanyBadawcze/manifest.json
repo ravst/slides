@@ -243,6 +243,28 @@
                   "Our contribution:  A rich programming language that is effectively regular continous."
                 ],
                 "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_",
+                "enabled": "enabled",
+                "name": "Transducers note.",
+                "merged": false,
+                "keywords": [
+                  "Transducers note."
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Praca_CAV",
+                "enabled": "enabled",
+                "name": "Praca Polyreguar.",
+                "merged": false,
+                "keywords": [
+                  "Praca Polyreguar."
+                ],
+                "eventId": "9"
               }
             ],
             "keywords": [
@@ -269,6 +291,12 @@
                 "opacity": 1
               },
               "Group_53": {
+                "opacity": 1
+              },
+              "Our_contribution___A_rich_programming_language_that_is_effectively_regular_continous_": {
+                "opacity": 1
+              },
+              "Praca_CAV": {
                 "opacity": 1
               }
             }
