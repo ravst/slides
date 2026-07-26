@@ -1,0 +1,22 @@
+{
+  "version": 3.1,
+  "presentation": "Computationally Sound Symbolic Cryptography In Lean (",
+  "slideDict": {
+    "new_slide": "new_slide"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [],
+    "keywords": [
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {}
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

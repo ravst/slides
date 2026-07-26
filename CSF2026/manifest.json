@@ -1,0 +1,1140 @@
+{
+  "version": 3.1,
+  "presentation": "CSF2026",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Cryptographic_Expressions": "Cryptographic_Expressions",
+    "Computational_Indistinguishability": "Computational_Indistinguishability",
+    "Symbolic_Indistinguishability": "Symbolic_Indistinguishability",
+    "AdvView": "AdvView",
+    "Computational_Soundness_Theorem": "Computational_Soundness_Theorem"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+        "enabled": "enabled",
+        "name": "A Lean framework connecting symbolic and computational cryptography.",
+        "merged": false,
+        "keywords": [
+          "A Lean framework connecting symbolic and computational cryptography."
+        ],
+        "eventId": "5"
+      },
+      {
+        "type": "show",
+        "id": "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_",
+        "enabled": "enabled",
+        "name": "Paper",
+        "merged": false,
+        "keywords": [
+          "Paper"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "hide",
+        "id": "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_",
+        "enabled": "enabled",
+        "name": "Paper",
+        "merged": false,
+        "keywords": [
+          "Paper"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "child",
+        "name": "Cryptographic Expressions",
+        "id": "Cryptographic_Expressions",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+            "enabled": "enabled",
+            "name": "A formal language built from bits, keys, pairing, and encryption.",
+            "merged": false,
+            "keywords": [
+              "A formal language built from bits, keys, pairing, and encryption."
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Group_8",
+            "enabled": "enabled",
+            "name": "Group 8",
+            "merged": false,
+            "keywords": [
+              "Group 8"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "Boolean expressions",
+            "merged": false,
+            "keywords": [
+              "Boolean expressions"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "Key variables",
+            "merged": false,
+            "keywords": [
+              "Key variables"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "Pair constructor",
+            "merged": false,
+            "keywords": [
+              "Pair constructor"
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "Group_6",
+            "enabled": "enabled",
+            "name": "Controlled swap",
+            "merged": false,
+            "keywords": [
+              "Controlled swap"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "Group_7",
+            "enabled": "enabled",
+            "name": "Encryption operation",
+            "merged": false,
+            "keywords": [
+              "Encryption operation"
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "show",
+            "id": "image_1",
+            "enabled": "enabled",
+            "name": "image 1",
+            "merged": false,
+            "keywords": [
+              "image 1"
+            ],
+            "eventId": "17"
+          }
+        ],
+        "keywords": [
+          "Cryptographic Expressions"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+            "x": 0,
+            "y": 0,
+            "opacity": 1
+          },
+          "Group_3": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "Group_6": {
+            "opacity": 1
+          },
+          "Group_7": {
+            "opacity": 1
+          },
+          "Group_8": {
+            "opacity": 1
+          },
+          "image_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Computational Indistinguishability",
+        "id": "Computational_Indistinguishability",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+            "enabled": "enabled",
+            "name": "Each expression denotes a distribution over bitstrings.",
+            "merged": false,
+            "keywords": [
+              "Each expression denotes a distribution over bitstrings."
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Fix_an_encryption_scheme",
+            "enabled": "enabled",
+            "name": "Fix an encryption scheme",
+            "merged": false,
+            "keywords": [
+              "Fix an encryption scheme"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Sample_random_variable_values",
+            "enabled": "enabled",
+            "name": "Sample random variable values",
+            "merged": false,
+            "keywords": [
+              "Sample random variable values"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "page1",
+            "enabled": "enabled",
+            "name": "page1",
+            "merged": false,
+            "keywords": [
+              "page1"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Evaluate_expressions_recursively_",
+            "enabled": "enabled",
+            "name": "Evaluate expressions recursively:",
+            "merged": false,
+            "keywords": [
+              "Evaluate expressions recursively:"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__0__right____right____0",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[ 0 \\right]\\!\\right] = 0",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[ 0 \\right]\\!\\right] = 0"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "_left____left____e__right____right_______left____left__e__right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[ ¬ e \\right]\\!\\right] = ¬ \\left[\\!\\left[ e \\right]\\!\\right]",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[ ¬ e \\right]\\!\\right] = ¬ \\left[\\!\\left[ e \\right]\\!\\right]"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__b_i__right____right____B_i",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[ b_i \\right]\\!\\right] = B_i",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[ b_i \\right]\\!\\right] = B_i"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "_left____left___e_1_e_2___right____right_____left____left__e_1__right____right___________left____left__e_2__right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[ (e_1,e_2) \\right]\\!\\right] = \\left[\\!\\left[ e_1 \\right]\\!\\right] \\,\\|\\,  \\left[\\!\\left[ e_2 \\right]\\!\\right]",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[ (e_1,e_2) \\right]\\!\\right] = \\left[\\!\\left[ e_1 \\right]\\!\\right] \\,\\|\\,  \\left[\\!\\left[ e_2 \\right]\\!\\right]"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_10",
+            "enabled": "enabled",
+            "name": "...",
+            "merged": false,
+            "keywords": [
+              "..."
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "image_2",
+            "enabled": "enabled",
+            "name": "image 2",
+            "merged": false,
+            "keywords": [
+              "image 2"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Two_expressions_are_computationally_indistinguishable_if_no_PPT_adversary_can_distinguish_their_computational_interpretations_with_non_negligible_advantage_",
+            "enabled": "enabled",
+            "name": "Two expressions are computationally indistinguishable if no PPT adversary can distinguish their computational interpretations with non-negligible advantage.",
+            "merged": false,
+            "keywords": [
+              "Two expressions are computationally indistinguishable if no PPT adversary can distinguish their computational interpretations with non-negligible advantage."
+            ],
+            "eventId": "11"
+          }
+        ],
+        "keywords": [
+          "Computational Indistinguishability"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+            "opacity": 1
+          },
+          "Fix_an_encryption_scheme": {
+            "opacity": 1
+          },
+          "page1": {
+            "opacity": 1
+          },
+          "Evaluate_expressions_recursively_": {
+            "opacity": 1
+          },
+          "_left____left__0__right____right____0": {
+            "opacity": 1
+          },
+          "_left____left____e__right____right_______left____left__e__right____right_": {
+            "opacity": 1
+          },
+          "_left____left__b_i__right____right____B_i": {
+            "opacity": 1
+          },
+          "_left____left___e_1_e_2___right____right_____left____left__e_1__right____right___________left____left__e_2__right____right_": {
+            "opacity": 1
+          },
+          "Group_10": {
+            "opacity": 1
+          },
+          "image_2": {
+            "opacity": 1
+          },
+          "Two_expressions_are_computationally_indistinguishable_if_no_PPT_adversary_can_distinguish_their_computational_interpretations_with_non_negligible_advantage_": {
+            "opacity": 1
+          },
+          "Sample_random_variable_values": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Symbolic Indistinguishability",
+        "id": "Symbolic_Indistinguishability",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+            "enabled": "enabled",
+            "name": "A syntactic notion of indistinguishability.",
+            "merged": false,
+            "keywords": [
+              "A syntactic notion of indistinguishability."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Line_12",
+            "enabled": "enabled",
+            "name": "Line 12",
+            "merged": false,
+            "keywords": [
+              "Line 12"
+            ],
+            "eventId": "20"
+          },
+          {
+            "type": "show",
+            "id": "Line_11",
+            "enabled": "enabled",
+            "name": "Line 11",
+            "merged": true,
+            "keywords": [
+              "Line 11"
+            ],
+            "eventId": "19"
+          },
+          {
+            "type": "show",
+            "id": "Normalize",
+            "enabled": "enabled",
+            "name": "Normalize",
+            "merged": true,
+            "keywords": [
+              "Normalize"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Hide_inaccesible_data",
+            "enabled": "enabled",
+            "name": "Hide inaccesible data",
+            "merged": true,
+            "keywords": [
+              "Hide inaccesible data"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Rename_variables",
+            "enabled": "enabled",
+            "name": "Rename variables",
+            "merged": true,
+            "keywords": [
+              "Rename variables"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "A_protocol_used_for_implementing_multi_party_computation_",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_19",
+            "enabled": "enabled",
+            "name": "Group 19",
+            "merged": false,
+            "keywords": [
+              "Group 19"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "image_3",
+            "enabled": "enabled",
+            "name": "image 3",
+            "merged": false,
+            "keywords": [
+              "image 3"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "A_protocol_used_for_implementing_multi_party_computation_3",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "_k_1_k_1_k_2_b_2_____longmapsto____k_2_k_2_k_1___b_2_",
+            "enabled": "enabled",
+            "name": "(k_1,k_1,k_2,b_2) \\;\\longmapsto\\; (k_2,k_2,k_1,¬ b_2)",
+            "merged": false,
+            "keywords": [
+              "(k_1,k_1,k_2,b_2) \\;\\longmapsto\\; (k_2,k_2,k_1,¬ b_2)"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "show",
+            "id": "image_4",
+            "enabled": "enabled",
+            "name": "image 4",
+            "merged": false,
+            "keywords": [
+              "image 4"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "Group_17",
+            "enabled": "enabled",
+            "name": "A protocol used for implementing multi-party computation.",
+            "merged": false,
+            "keywords": [
+              "A protocol used for implementing multi-party computation."
+            ],
+            "eventId": "15"
+          },
+          {
+            "type": "child",
+            "name": "AdvView",
+            "id": "AdvView",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "Starting from all keys, alternate hiding and key extraction",
+                "merged": false,
+                "keywords": [
+                  "Starting from all keys, alternate hiding and key extraction"
+                ],
+                "eventId": "39"
+              },
+              {
+                "type": "show",
+                "id": "until_reaching_the_greatest_fixpoint_",
+                "enabled": "enabled",
+                "name": "until reaching the greatest fixpoint.",
+                "merged": false,
+                "keywords": [
+                  "until reaching the greatest fixpoint."
+                ],
+                "eventId": "40"
+              },
+              {
+                "type": "show",
+                "id": "_______________________E___Collect_all_key_variables_that_appear_as_data_in_E___Omitting_those_used_only_to_enrypt__",
+                "enabled": "enabled",
+                "name": "extract keys description",
+                "merged": false,
+                "keywords": [
+                  "extract keys description"
+                ],
+                "eventId": "41"
+              },
+              {
+                "type": "show",
+                "id": "page15",
+                "enabled": "enabled",
+                "name": "Expr G1",
+                "merged": false,
+                "keywords": [
+                  "Expr G1"
+                ],
+                "eventId": "42"
+              },
+              {
+                "type": "show",
+                "id": "Group_35",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G1",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G1"
+                ],
+                "eventId": "43"
+              },
+              {
+                "type": "show",
+                "id": "__k_1__k_2__k_3__k_4__k_5__",
+                "enabled": "enabled",
+                "name": "Set G1",
+                "merged": false,
+                "keywords": [
+                  "Set G1"
+                ],
+                "eventId": "44"
+              },
+              {
+                "type": "show",
+                "id": "_________E_S___In_E__mask_plaintexts_encrypted_under_keys_not_in_S_by_replacing_them_with___",
+                "enabled": "enabled",
+                "name": "hide descruption",
+                "merged": false,
+                "keywords": [
+                  "hide descruption"
+                ],
+                "eventId": "45"
+              },
+              {
+                "type": "show",
+                "id": "Group_352",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 G1",
+                "merged": false,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 G1"
+                ],
+                "eventId": "46"
+              },
+              {
+                "type": "show",
+                "id": "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3____Enc_k_4__1___Enc_left_k_5___k_5__0__right___right_2",
+                "enabled": "enabled",
+                "name": "Expr G2",
+                "merged": false,
+                "keywords": [
+                  "Expr G2"
+                ],
+                "eventId": "47"
+              },
+              {
+                "type": "show",
+                "id": "Rectangle_212",
+                "enabled": "enabled",
+                "name": "Greatest Fixpoint Frame",
+                "merged": true,
+                "keywords": [
+                  "Greatest Fixpoint Frame"
+                ],
+                "eventId": "48"
+              },
+              {
+                "type": "show",
+                "id": "Group_25",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G2",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G2"
+                ],
+                "eventId": "49"
+              },
+              {
+                "type": "show",
+                "id": "__k_1__k_2__k_4__k_5__2",
+                "enabled": "enabled",
+                "name": "Set G2",
+                "merged": false,
+                "keywords": [
+                  "Set G2"
+                ],
+                "eventId": "50"
+              },
+              {
+                "type": "show",
+                "id": "Group_26",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 G2",
+                "merged": false,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 G2"
+                ],
+                "eventId": "51"
+              },
+              {
+                "type": "show",
+                "id": "Group_20",
+                "enabled": "enabled",
+                "name": "Expr G3",
+                "merged": false,
+                "keywords": [
+                  "Expr G3"
+                ],
+                "eventId": "73"
+              },
+              {
+                "type": "show",
+                "id": "Group_27",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G3",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 G3"
+                ],
+                "eventId": "53"
+              },
+              {
+                "type": "show",
+                "id": "page12",
+                "enabled": "enabled",
+                "name": "Set G3",
+                "merged": false,
+                "keywords": [
+                  "Set G3"
+                ],
+                "eventId": "54"
+              },
+              {
+                "type": "show",
+                "id": "Group_353",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 G4",
+                "merged": false,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 G4"
+                ],
+                "eventId": "55"
+              },
+              {
+                "type": "show",
+                "id": "Rectangle_21",
+                "enabled": "enabled",
+                "name": "Least fixpoint frame",
+                "merged": false,
+                "keywords": [
+                  "Least fixpoint frame"
+                ],
+                "eventId": "57"
+              },
+              {
+                "type": "show",
+                "id": "_emptyset",
+                "enabled": "enabled",
+                "name": "Set L1",
+                "merged": true,
+                "keywords": [
+                  "Set L1"
+                ],
+                "eventId": "58"
+              },
+              {
+                "type": "show",
+                "id": "Group_28",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 L1",
+                "merged": true,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 L1"
+                ],
+                "eventId": "59"
+              },
+              {
+                "type": "show",
+                "id": "_left_k_1___square__k_1____square__k_2____square__k_3_____square__k_4____square__k_5___right_",
+                "enabled": "enabled",
+                "name": "Expr L1",
+                "merged": true,
+                "keywords": [
+                  "Expr L1"
+                ],
+                "eventId": "60"
+              },
+              {
+                "type": "show",
+                "id": "Group_30",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L1",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L1"
+                ],
+                "eventId": "61"
+              },
+              {
+                "type": "show",
+                "id": "__k_1__",
+                "enabled": "enabled",
+                "name": "Set L2",
+                "merged": true,
+                "keywords": [
+                  "Set L2"
+                ],
+                "eventId": "62"
+              },
+              {
+                "type": "show",
+                "id": "Group_29",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 L2",
+                "merged": false,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 L2"
+                ],
+                "eventId": "63"
+              },
+              {
+                "type": "show",
+                "id": "_left_k_1__Enc_k_1__k_2____square__k_2____square__k_3_____square__k_4____square__k_5___right_",
+                "enabled": "enabled",
+                "name": "Expr L2",
+                "merged": true,
+                "keywords": [
+                  "Expr L2"
+                ],
+                "eventId": "64"
+              },
+              {
+                "type": "show",
+                "id": "Group_31",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L3",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L3"
+                ],
+                "eventId": "65"
+              },
+              {
+                "type": "show",
+                "id": "__k_1__k_2__",
+                "enabled": "enabled",
+                "name": "Set L3",
+                "merged": true,
+                "keywords": [
+                  "Set L3"
+                ],
+                "eventId": "66"
+              },
+              {
+                "type": "show",
+                "id": "Group_33",
+                "enabled": "enabled",
+                "name": "𝚑𝚒𝚍𝚎 L3",
+                "merged": false,
+                "keywords": [
+                  "𝚑𝚒𝚍𝚎",
+                  "𝚑𝚒𝚍𝚎 L3"
+                ],
+                "eventId": "67"
+              },
+              {
+                "type": "show",
+                "id": "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4____square__k_5___right_",
+                "enabled": "enabled",
+                "name": "Expr L3",
+                "merged": true,
+                "keywords": [
+                  "Expr L3"
+                ],
+                "eventId": "68"
+              },
+              {
+                "type": "show",
+                "id": "Group_32",
+                "enabled": "enabled",
+                "name": "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L4",
+                "merged": false,
+                "keywords": [
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜",
+                  "𝚎𝚡𝚝𝚛𝚊𝚌𝚝𝙺𝚎𝚢𝚜 L4"
+                ],
+                "eventId": "74"
+              },
+              {
+                "type": "show",
+                "id": "Greatest_fixpoint__we_must_rule_out_the_adversary_s_access_to_a_key_",
+                "enabled": "enabled",
+                "name": "Greatest fixpoint: we must rule out the adversary’s access to a key.",
+                "merged": false,
+                "keywords": [
+                  "Greatest fixpoint: we must rule out the adversary’s access to a key."
+                ],
+                "eventId": "70"
+              },
+              {
+                "type": "show",
+                "id": "Least_fixpoint__the_adversary_must_justify_access_to_the_key_",
+                "enabled": "enabled",
+                "name": "Least fixpoint: the adversary must justify access to the key.",
+                "merged": true,
+                "keywords": [
+                  "Least fixpoint: the adversary must justify access to the key."
+                ],
+                "eventId": "71"
+              },
+              {
+                "type": "show",
+                "id": "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_",
+                "enabled": "enabled",
+                "name": "Paper",
+                "merged": true,
+                "keywords": [
+                  "Paper"
+                ],
+                "eventId": "72"
+              }
+            ],
+            "keywords": [
+              "Computing the adversary’s view",
+              "AdvView"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "until_reaching_the_greatest_fixpoint_": {
+                "opacity": 1
+              },
+              "_______________________E___Collect_all_key_variables_that_appear_as_data_in_E___Omitting_those_used_only_to_enrypt__": {
+                "opacity": 1
+              },
+              "page15": {
+                "opacity": 1
+              },
+              "Group_35": {
+                "opacity": 1
+              },
+              "__k_1__k_2__k_3__k_4__k_5__": {
+                "opacity": 1
+              },
+              "_________E_S___In_E__mask_plaintexts_encrypted_under_keys_not_in_S_by_replacing_them_with___": {
+                "opacity": 1
+              },
+              "Group_352": {
+                "opacity": 1
+              },
+              "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3____Enc_k_4__1___Enc_left_k_5___k_5__0__right___right_2": {
+                "opacity": 1
+              },
+              "Rectangle_212": {
+                "opacity": 1
+              },
+              "Group_25": {
+                "opacity": 1
+              },
+              "__k_1__k_2__k_4__k_5__2": {
+                "opacity": 1
+              },
+              "Group_26": {
+                "opacity": 1
+              },
+              "Group_27": {
+                "opacity": 1
+              },
+              "page12": {
+                "opacity": 1
+              },
+              "Group_353": {
+                "opacity": 1
+              },
+              "Rectangle_21": {
+                "opacity": 1
+              },
+              "_emptyset": {
+                "opacity": 1
+              },
+              "Group_28": {
+                "opacity": 1
+              },
+              "_left_k_1___square__k_1____square__k_2____square__k_3_____square__k_4____square__k_5___right_": {
+                "opacity": 1
+              },
+              "Group_30": {
+                "opacity": 1
+              },
+              "__k_1__": {
+                "opacity": 1
+              },
+              "Group_29": {
+                "opacity": 1
+              },
+              "_left_k_1__Enc_k_1__k_2____square__k_2____square__k_3_____square__k_4____square__k_5___right_": {
+                "opacity": 1
+              },
+              "Group_31": {
+                "opacity": 1
+              },
+              "__k_1__k_2__": {
+                "opacity": 1
+              },
+              "Group_33": {
+                "opacity": 1
+              },
+              "_left_k_1__Enc_k_1__k_2___Enc_k_2__0____square__k_3_____square__k_4____square__k_5___right_": {
+                "opacity": 1
+              },
+              "Greatest_fixpoint__we_must_rule_out_the_adversary_s_access_to_a_key_": {
+                "opacity": 1
+              },
+              "Least_fixpoint__the_adversary_must_justify_access_to_the_key_": {
+                "opacity": 1
+              },
+              "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_": {
+                "opacity": 1
+              },
+              "Group_20": {
+                "opacity": 1
+              },
+              "Group_32": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "image_5",
+            "enabled": "enabled",
+            "name": "image 5",
+            "merged": false,
+            "keywords": [
+              "image 5"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "Symbolically_indistinguishable___equal_adversary_views__up_to_renaming_and_normalization_",
+            "enabled": "enabled",
+            "name": "Symbolically indistinguishable ⇔ equal adversary views, up to renaming and normalization.",
+            "merged": false,
+            "keywords": [
+              "Symbolically indistinguishable ⇔ equal adversary views, up to renaming and normalization."
+            ],
+            "eventId": "17"
+          },
+          {
+            "type": "show",
+            "id": "image_6",
+            "enabled": "enabled",
+            "name": "image 6",
+            "merged": false,
+            "keywords": [
+              "image 6"
+            ],
+            "eventId": "18"
+          }
+        ],
+        "keywords": [
+          "Symbolic Indistinguishability"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+            "opacity": 1
+          },
+          "Normalize": {
+            "opacity": 1
+          },
+          "Hide_inaccesible_data": {
+            "opacity": 1
+          },
+          "Rename_variables": {
+            "opacity": 1
+          },
+          "A_protocol_used_for_implementing_multi_party_computation_": {
+            "opacity": 1
+          },
+          "Group_19": {
+            "opacity": 1
+          },
+          "image_3": {
+            "opacity": 1
+          },
+          "A_protocol_used_for_implementing_multi_party_computation_3": {
+            "opacity": 1
+          },
+          "_k_1_k_1_k_2_b_2_____longmapsto____k_2_k_2_k_1___b_2_": {
+            "opacity": 1
+          },
+          "A_protocol_used_for_implementing_multi_party_computation_2": {
+            "opacity": 1
+          },
+          "image_4": {
+            "opacity": 1
+          },
+          "Group_17": {
+            "opacity": 1
+          },
+          "image_5": {
+            "opacity": 1
+          },
+          "Symbolically_indistinguishable___equal_adversary_views__up_to_renaming_and_normalization_": {
+            "opacity": 1
+          },
+          "image_6": {
+            "opacity": 1
+          },
+          "Line_11": {
+            "opacity": 1
+          },
+          "Line_12": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Computational Soundness Theorem",
+        "id": "Computational_Soundness_Theorem",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [],
+        "keywords": [
+          "Computational Soundness Theorem",
+          "Symbolic Indistinguishability ⇒ Computational Inistinguishability"
+        ],
+        "eventId": "4",
+        "originalParams": {}
+      }
+    ],
+    "keywords": [
+      "Computationally Sound Symbolic Cryptography in Lean",
+      "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+      "¹ University of Warsaw · ² IDEAS Research Institute · ³ University of California San Diego (UC San Diego)",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+        "opacity": 1
+      },
+      "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
