@@ -7,7 +7,11 @@
     "Computational_Indistinguishability": "Computational_Indistinguishability",
     "Symbolic_Indistinguishability": "Symbolic_Indistinguishability",
     "AdvView": "AdvView",
-    "Computational_Soundness_Theorem": "Computational_Soundness_Theorem"
+    "Computational_Soundness_Theorem": "Computational_Soundness_Theorem",
+    "AdvViewIndist": "AdvViewIndist",
+    "Axiomatic_PPT_Adversary": "Axiomatic_PPT_Adversary",
+    "Garbling": "Garbling",
+    "Reduction": "Reduction"
   },
   "tree": {
     "type": "child",
@@ -47,7 +51,7 @@
         "keywords": [
           "Paper"
         ],
-        "eventId": "8"
+        "eventId": "13"
       },
       {
         "type": "child",
@@ -1110,19 +1114,530 @@
         "id": "Computational_Soundness_Theorem",
         "enabled": "enabled",
         "merged": false,
-        "children": [],
+        "children": [
+          {
+            "type": "show",
+            "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+            "enabled": "enabled",
+            "name": "Symbolic Indistinguishability ⇒ Computational Inistinguishability",
+            "merged": false,
+            "keywords": [
+              "Symbolic Indistinguishability ⇒ Computational Inistinguishability"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__operatorname_normalize__E__right____right_____left____left_E_right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[\\operatorname{normalize}(E)\\right]\\!\\right] = \\left[\\!\\left[E\\right]\\!\\right]",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[\\operatorname{normalize}(E)\\right]\\!\\right] = \\left[\\!\\left[E\\right]\\!\\right]"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__operatorname_rename____rho__E__right____right_____left____left_E_right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[\\operatorname{rename}_{\\rho}(E)\\right]\\!\\right] = \\left[\\!\\left[E\\right]\\!\\right]",
+            "merged": true,
+            "keywords": [
+              "\\left[\\!\\left[\\operatorname{rename}_{\\rho}(E)\\right]\\!\\right] = \\left[\\!\\left[E\\right]\\!\\right]"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__operatorname_adversaryView__E__right____right___approx___mathrm_c___left____left_E_right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[\\operatorname{adversaryView}(E)\\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[E\\right]\\!\\right]",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[\\operatorname{adversaryView}(E)\\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[E\\right]\\!\\right]"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "_left____left__E_1__right____right___approx___mathrm_c___left____left___operatorname_view__E_1___right____right_____left____left___operatorname_normalize___operatorname_rename____rho___operatorname_view__E_1_____right____right_____left____left___operatorname_normalize___operatorname_view__E_2____right____right_____left____left___operatorname_view__E_2___right____right___approx___mathrm_c___left____left__E_2__right____right_",
+            "enabled": "enabled",
+            "name": "\\left[\\!\\left[ E_1 \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ \\operatorname{view}(E_1) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{normalize}(\\operatorname{rename}_{\\rho}(\\operatorname{view}(E_1))) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{normalize}(\\operatorname{view}(E_2)) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{view}(E_2) \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ E_2 \\right]\\!\\right]",
+            "merged": false,
+            "keywords": [
+              "\\left[\\!\\left[ E_1 \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ \\operatorname{view}(E_1) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{normalize}(\\operatorname{rename}_{\\rho}(\\operatorname{view}(E_1))) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{normalize}(\\operatorname{view}(E_2)) \\right]\\!\\right] = \\left[\\!\\left[ \\operatorname{view}(E_2) \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ E_2 \\right]\\!\\right]"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "child",
+            "name": "AdvViewIndist",
+            "id": "AdvViewIndist",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "_left____left___square_k__right____right_____operatorname_Enc___K_k__1__1_",
+                "enabled": "enabled",
+                "name": "\\left[\\!\\left[ \\square_k \\right]\\!\\right] = \\operatorname{Enc}_{K_k}(1⋯ 1)",
+                "merged": false,
+                "keywords": [
+                  "\\left[\\!\\left[ \\square_k \\right]\\!\\right] = \\operatorname{Enc}_{K_k}(1⋯ 1)"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "Conditional upon the encryption scheme being IND-CPA secure.",
+                "merged": false,
+                "keywords": [
+                  "Conditional upon the encryption scheme being IND-CPA secure."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "image_7",
+                "enabled": "enabled",
+                "name": "image 7",
+                "merged": false,
+                "keywords": [
+                  "image 7"
+                ],
+                "eventId": "12"
+              },
+              {
+                "type": "show",
+                "id": "image_8",
+                "enabled": "enabled",
+                "name": "image 8",
+                "merged": true,
+                "keywords": [
+                  "image 8"
+                ],
+                "eventId": "10"
+              },
+              {
+                "type": "show",
+                "id": "_approx_c",
+                "enabled": "enabled",
+                "name": "\\approx_c",
+                "merged": true,
+                "keywords": [
+                  "\\approx_c"
+                ],
+                "eventId": "13"
+              },
+              {
+                "type": "show",
+                "id": "It_suffices_to_show_that_",
+                "enabled": "enabled",
+                "name": "It suffices to show that:",
+                "merged": false,
+                "keywords": [
+                  "It suffices to show that:"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "k____operatorname_extractKeys__E___quad_Longrightarrow_quad__left____left__E__right____right___approx___mathrm_c___left____left___operatorname_hideOneKey___k__E___right____right_",
+                "enabled": "enabled",
+                "name": "k ∉ \\operatorname{extractKeys}(E) \\quad\\Longrightarrow\\quad \\left[\\!\\left[ E \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ \\operatorname{hideOneKey}_{k}(E) \\right]\\!\\right]",
+                "merged": true,
+                "keywords": [
+                  "k ∉ \\operatorname{extractKeys}(E) \\quad\\Longrightarrow\\quad \\left[\\!\\left[ E \\right]\\!\\right] \\approx_{\\mathrm c} \\left[\\!\\left[ \\operatorname{hideOneKey}_{k}(E) \\right]\\!\\right]"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "image_10",
+                "enabled": "enabled",
+                "name": "image 10",
+                "merged": false,
+                "keywords": [
+                  "image 10"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "_circ",
+                "enabled": "enabled",
+                "name": "\\circ",
+                "merged": true,
+                "keywords": [
+                  "\\circ"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "image_9",
+                "enabled": "enabled",
+                "name": "image 9",
+                "merged": true,
+                "keywords": [
+                  "image 9"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "_circ2",
+                "enabled": "enabled",
+                "name": "\\circ",
+                "merged": true,
+                "keywords": [
+                  "\\circ"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "image_11",
+                "enabled": "enabled",
+                "name": "image 11",
+                "merged": true,
+                "keywords": [
+                  "image 11"
+                ],
+                "eventId": "14"
+              },
+              {
+                "type": "hide",
+                "id": "image_8",
+                "enabled": "enabled",
+                "name": "image 8",
+                "merged": true,
+                "keywords": [
+                  "image 8"
+                ],
+                "eventId": "11"
+              },
+              {
+                "type": "child",
+                "name": "Reduction",
+                "id": "Reduction",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [],
+                "keywords": [
+                  "Reduction"
+                ],
+                "eventId": "15",
+                "originalParams": {}
+              }
+            ],
+            "keywords": [
+              "AdvViewIndist"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "_left____left___square_k__right____right_____operatorname_Enc___K_k__1__1_": {
+                "opacity": 1
+              },
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "It_suffices_to_show_that_": {
+                "opacity": 1
+              },
+              "k____operatorname_extractKeys__E___quad_Longrightarrow_quad__left____left__E__right____right___approx___mathrm_c___left____left___operatorname_hideOneKey___k__E___right____right_": {
+                "opacity": 1
+              },
+              "image_10": {
+                "opacity": 1
+              },
+              "_circ": {
+                "opacity": 1
+              },
+              "image_9": {
+                "opacity": 1
+              },
+              "_circ2": {
+                "opacity": 1
+              },
+              "image_8": {
+                "opacity": 1
+              },
+              "image_7": {
+                "opacity": 1
+              },
+              "_approx_c": {
+                "opacity": 1
+              },
+              "image_11": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Axiomatic PPT Adversary",
+            "id": "Axiomatic_PPT_Adversary",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Symbolic_Indistinguishability___Computational_Inistinguishability",
+                "enabled": "enabled",
+                "name": "Modeling PPT adversaries, without modeling PPT.",
+                "merged": false,
+                "keywords": [
+                  "Modeling PPT adversaries, without modeling PPT."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme2",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme3",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme4",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme5",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "image_11",
+                "enabled": "enabled",
+                "name": "image 11",
+                "merged": false,
+                "keywords": [
+                  "image 11"
+                ],
+                "eventId": "7"
+              }
+            ],
+            "keywords": [
+              "Axiomatic approach to PPT",
+              "Axiomatic PPT Adversary"
+            ],
+            "eventId": "6",
+            "originalParams": {
+              "Symbolic_Indistinguishability___Computational_Inistinguishability": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme2": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme3": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme5": {
+                "opacity": 1
+              },
+              "image_11": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme4": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
         "keywords": [
-          "Computational Soundness Theorem",
-          "Symbolic Indistinguishability ⇒ Computational Inistinguishability"
+          "Computational Soundness Theorem"
         ],
         "eventId": "4",
-        "originalParams": {}
+        "originalParams": {
+          "_left____left__operatorname_adversaryView__E__right____right___approx___mathrm_c___left____left_E_right____right_": {
+            "opacity": 1
+          },
+          "_left____left__operatorname_normalize__E__right____right_____left____left_E_right____right_": {
+            "opacity": 1
+          },
+          "_left____left__operatorname_rename____rho__E__right____right_____left____left_E_right____right_": {
+            "opacity": 1
+          },
+          "_left____left__E_1__right____right___approx___mathrm_c___left____left___operatorname_view__E_1___right____right_____left____left___operatorname_normalize___operatorname_rename____rho___operatorname_view__E_1_____right____right_____left____left___operatorname_normalize___operatorname_view__E_2____right____right_____left____left___operatorname_view__E_2___right____right___approx___mathrm_c___left____left__E_2__right____right_": {
+            "opacity": 1
+          },
+          "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Garbling",
+        "id": "Garbling",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+            "enabled": "enabled",
+            "name": "Compiling Boolean circuits into cryptographic expressions.",
+            "merged": false,
+            "keywords": [
+              "Compiling Boolean circuits into cryptographic expressions."
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "_C_x________xrightarrow__operatorname_Garble_________operatorname_Gb__C_x_____mathrm_Expr_",
+            "enabled": "enabled",
+            "name": "(C,x)\\ \\ \\ \\xrightarrow{\\operatorname{Garble}}\\ \\ \\ \\operatorname{Gb}(C,x) : \\mathrm{Expr}",
+            "merged": false,
+            "keywords": [
+              "(C,x)\\ \\ \\ \\xrightarrow{\\operatorname{Garble}}\\ \\ \\ \\operatorname{Gb}(C,x) : \\mathrm{Expr}"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "_C_C_x____xrightarrow__operatorname_Simulate____operatorname_Sim__C_C_x______mathrm_Expr_",
+            "enabled": "enabled",
+            "name": "(C,C(x)) \\xrightarrow{\\operatorname{Simulate}} \\operatorname{Sim}(C,C(x)) : \\mathrm{Expr}",
+            "merged": true,
+            "keywords": [
+              "(C,C(x)) \\xrightarrow{\\operatorname{Simulate}} \\operatorname{Sim}(C,C(x)) : \\mathrm{Expr}"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "image_12",
+            "enabled": "enabled",
+            "name": "image 12",
+            "merged": false,
+            "keywords": [
+              "image 12"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "B__Li_and_D__Micciancio___Symbolic_Security_of_Garbled_Circuits___CSF_2018_",
+            "enabled": "enabled",
+            "name": "B. Li and D. Micciancio. “Symbolic Security of Garbled Circuits.” CSF 2018.",
+            "merged": false,
+            "keywords": [
+              "B. Li and D. Micciancio. “Symbolic Security of Garbled Circuits.” CSF 2018."
+            ],
+            "eventId": "5"
+          }
+        ],
+        "keywords": [
+          "Case Study: Circuit Garbling",
+          "Garbling"
+        ],
+        "eventId": "9",
+        "originalParams": {
+          "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+            "opacity": 1
+          },
+          "_C_x________xrightarrow__operatorname_Garble_________operatorname_Gb__C_x_____mathrm_Expr_": {
+            "opacity": 1
+          },
+          "_C_C_x____xrightarrow__operatorname_Simulate____operatorname_Sim__C_C_x______mathrm_Expr_": {
+            "opacity": 1
+          },
+          "image_12": {
+            "opacity": 1
+          },
+          "B__Li_and_D__Micciancio___Symbolic_Security_of_Garbled_Circuits___CSF_2018_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "image_13",
+        "enabled": "enabled",
+        "name": "image 13",
+        "merged": false,
+        "keywords": [
+          "image 13"
+        ],
+        "eventId": "10"
+      },
+      {
+        "type": "show",
+        "id": "image_14",
+        "enabled": "enabled",
+        "name": "image 14",
+        "merged": true,
+        "keywords": [
+          "image 14"
+        ],
+        "eventId": "11"
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "14"
       }
     ],
     "keywords": [
       "Computationally Sound Symbolic Cryptography in Lean",
       "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
-      "¹ University of Warsaw · ² IDEAS Research Institute · ³ University of California San Diego (UC San Diego)",
+      "¹ University of Warsaw · ² IDEAS Research Institute · ³ University of California San Diego",
       "new slide"
     ],
     "eventId": "root",
@@ -1131,6 +1646,15 @@
         "opacity": 1
       },
       "D__Micciancio___Computational_Soundness__Co_induction__and_Encryption_Cycles___EUROCRYPT_2010_": {
+        "opacity": 1
+      },
+      "image_13": {
+        "opacity": 1
+      },
+      "image_14": {
+        "opacity": 1
+      },
+      "Thank_you_": {
         "opacity": 1
       }
     }
