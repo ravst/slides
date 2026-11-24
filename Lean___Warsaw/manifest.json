@@ -1,0 +1,2724 @@
+{
+  "version": 3.1,
+  "presentation": "Lean @ Warsaw",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "HOPSCOTCH": "HOPSCOTCH",
+    "Security_definitions": "Encryption_Schemes",
+    "IND_CPA": "IND_CPA",
+    "SpecificationLean": "SpecificationLean",
+    "OracleType": "OracleType",
+    "IND_CPA_Oracles": "IND_CPA_Oracles",
+    "IND_CPA_RAND": "IND_CPA_RAND",
+    "IND_CCA": "IND_CCA",
+    "IND_CCA_Lean": "IND_CCA_Lean",
+    "GameHoppingProofs": "GameHoppingProofs",
+    "RAND_CPA_to_IND_CPA_on_paper": "RAND_CPA_to_IND_CPA_on_paper",
+    "Hops_in_Lean": "Hops_in_Lean",
+    "Proofs_in_Lean": "Proofs_in_Lean",
+    "Lightning": "Lightning",
+    "Lightning_Channel": "Lightning_Channel",
+    "Opening": "Opening",
+    "Transfer": "Transfer",
+    "Close": "Close",
+    "Security_experiment": "Security_experiment",
+    "Lean_formalization": "Lean_formalization",
+    "Symbolic_Crypto": "Symbolic_Crypto",
+    "Cryptographic_expresions": "Cryptographic_expresions",
+    "Computational_indistingushability": "Computational_indistingushability",
+    "Symbolic_indistinguishability_": "Symbolic_indistinguishability_",
+    "Circuit_garbling": "Circuit_garbling"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "What_properties_do_we_want_to_verify_",
+        "enabled": "enabled",
+        "name": "What are we actually proving?",
+        "merged": false,
+        "keywords": [
+          "What are we actually proving?"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "show",
+        "id": "Project_title___HOPSCOTCH__Oracles_Indistinguishability",
+        "enabled": "enabled",
+        "name": "Project title — HOPSCOTCH: Oracles Indistinguishability",
+        "merged": false,
+        "keywords": [
+          "Project title — HOPSCOTCH: Oracles Indistinguishability"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "show",
+        "id": "Project_title____Computationally_Sound__Symbolic_Cryptography",
+        "enabled": "enabled",
+        "name": "Project title — (Computationally Sound) Symbolic Cryptography",
+        "merged": false,
+        "keywords": [
+          "Project title — (Computationally Sound) Symbolic Cryptography"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "show",
+        "id": "Project_title___Funds_Security_in_Lightning_and_Bitcoin",
+        "enabled": "enabled",
+        "name": "Project title — Funds Security in Lightning and Bitcoin",
+        "merged": false,
+        "keywords": [
+          "Project title — Funds Security in Lightning and Bitcoin"
+        ],
+        "eventId": "9"
+      },
+      {
+        "type": "child",
+        "name": "HOPSCOTCH",
+        "id": "HOPSCOTCH",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+            "enabled": "enabled",
+            "name": "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+            "merged": false,
+            "keywords": [
+              "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "child",
+            "name": "Encryption Schemes",
+            "id": "Security_definitions",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "What_is_an_ecryption_scheme_",
+                "enabled": "enabled",
+                "name": "What is an ecryption scheme?",
+                "merged": false,
+                "keywords": [
+                  "What is an ecryption scheme?"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "_mathrm_KeyGen_____mathrm_Unit___overset______longrightarrow___mathrm_Key___qquad__mathrm_Enc_____mathrm_Msg_____mathrm_Key___overset______longrightarrow___mathrm_Ciphertext___qquad__mathrm_Dec_____mathrm_Ciphertext_____mathrm_Key___longrightarrow__mathrm_Msg_",
+                "enabled": "enabled",
+                "name": "\\mathrm{KeyGen} : \\mathrm{Unit} \\overset{\\$}{\\longrightarrow} \\mathrm{Key}\n\\qquad\n\\mathrm{Enc} : \\mathrm{Msg} × \\mathrm{Key} \\overset{\\$}{\\longrightarrow} \\mathrm{Ciphertext}\n\\qquad\n\\mathrm{Dec} : \\mathrm{Ciphertext} × \\mathrm{Key} \\longrightarrow \\mathrm{Msg}",
+                "merged": false,
+                "keywords": [
+                  "\\mathrm{KeyGen} : \\mathrm{Unit} \\overset{\\$}{\\longrightarrow} \\mathrm{Key}\n\\qquad\n\\mathrm{Enc} : \\mathrm{Msg} × \\mathrm{Key} \\overset{\\$}{\\longrightarrow} \\mathrm{Ciphertext}\n\\qquad\n\\mathrm{Dec} : \\mathrm{Ciphertext} × \\mathrm{Key} \\longrightarrow \\mathrm{Msg}"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "encryption_definition_lean_fixed_1",
+                "enabled": "enabled",
+                "name": "encryption-definition-lean-fixed 1",
+                "merged": false,
+                "keywords": [
+                  "encryption-definition-lean-fixed 1"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "When_is_an_encryption_scheme_secure_",
+                "enabled": "enabled",
+                "name": "When is an encryption scheme secure?",
+                "merged": false,
+                "keywords": [
+                  "When is an encryption scheme secure?"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "child",
+                "name": "IND-CPA",
+                "id": "IND_CPA",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "ind_cpa_specification_informal_fixed_1",
+                    "enabled": "enabled",
+                    "name": "ind-cpa-specification-informal-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "ind-cpa-specification-informal-fixed 1"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "ind_cpa_O_L_fixed_1",
+                    "enabled": "enabled",
+                    "name": "ind-cpa-O_L-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "ind-cpa-O_L-fixed 1"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "ind_cpa_O_R_fixed_2",
+                    "enabled": "enabled",
+                    "name": "ind-cpa-O_R-fixed 2",
+                    "merged": false,
+                    "keywords": [
+                      "ind-cpa-O_R-fixed 2"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": false,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "No_polynomial_time_adversary_can_distinguish_O__from_O__with_non_negligible_advantage_",
+                    "enabled": "enabled",
+                    "name": "No polynomial-time adversary can distinguish Oᵣ from Oₗ with non-negligible advantage.",
+                    "merged": false,
+                    "keywords": [
+                      "No polynomial-time adversary can distinguish Oᵣ from Oₗ with non-negligible advantage."
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "child",
+                    "name": "SpecificationLean",
+                    "id": "SpecificationLean",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "Group",
+                        "enabled": "enabled",
+                        "name": "Group",
+                        "merged": false,
+                        "keywords": [
+                          "Group"
+                        ],
+                        "eventId": "5"
+                      },
+                      {
+                        "type": "show",
+                        "id": "oracle_spec_definition_fixed_1",
+                        "enabled": "enabled",
+                        "name": "oracle-spec-definition-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "oracle-spec-definition-fixed 1"
+                        ],
+                        "eventId": "2"
+                      },
+                      {
+                        "type": "show",
+                        "id": "ind_cpa_specification_lean_fixed_1",
+                        "enabled": "enabled",
+                        "name": "ind-cpa-specification-lean-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "ind-cpa-specification-lean-fixed 1"
+                        ],
+                        "eventId": "3"
+                      }
+                    ],
+                    "keywords": [
+                      "Specification",
+                      "SpecificationLean"
+                    ],
+                    "eventId": "1",
+                    "originalParams": {
+                      "oracle_spec_definition_fixed_1": {
+                        "opacity": 1
+                      },
+                      "ind_cpa_specification_lean_fixed_1": {
+                        "opacity": 1
+                      },
+                      "Group": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "child",
+                    "name": "OracleType",
+                    "id": "OracleType",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "No_polynomial_time_adversary_can_distinguish_O__from_O__with_non_negligible_advantage_",
+                        "enabled": "enabled",
+                        "name": "Oracle computations use internal state and probability.",
+                        "merged": false,
+                        "keywords": [
+                          "Oracle computations use internal state and probability."
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "rstate_combined_definition_fixed_1",
+                        "enabled": "enabled",
+                        "name": "rstate-combined-definition-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "rstate-combined-definition-fixed 1"
+                        ],
+                        "eventId": "2"
+                      },
+                      {
+                        "type": "show",
+                        "id": "sroracle_definition_fixed_1",
+                        "enabled": "enabled",
+                        "name": "sroracle-definition-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "sroracle-definition-fixed 1"
+                        ],
+                        "eventId": "3"
+                      }
+                    ],
+                    "keywords": [
+                      "Oracle Type",
+                      "OracleType"
+                    ],
+                    "eventId": "2",
+                    "originalParams": {
+                      "No_polynomial_time_adversary_can_distinguish_O__from_O__with_non_negligible_advantage_": {
+                        "opacity": 1
+                      },
+                      "rstate_combined_definition_fixed_1": {
+                        "opacity": 1
+                      },
+                      "sroracle_definition_fixed_1": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "child",
+                    "name": "IND-CPA Oracles",
+                    "id": "IND_CPA_Oracles",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "ind_cpa_lean_O_L_fixed_1",
+                        "enabled": "enabled",
+                        "name": "ind-cpa-lean-O_L-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "ind-cpa-lean-O_L-fixed 1"
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "ind_cpa_lean_O_R_fixed_1",
+                        "enabled": "enabled",
+                        "name": "ind-cpa-lean-O_R-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "ind-cpa-lean-O_R-fixed 1"
+                        ],
+                        "eventId": "2"
+                      }
+                    ],
+                    "keywords": [
+                      "IND-CPA Oracles"
+                    ],
+                    "eventId": "3",
+                    "originalParams": {
+                      "ind_cpa_lean_O_L_fixed_1": {
+                        "opacity": 1
+                      },
+                      "ind_cpa_lean_O_R_fixed_1": {
+                        "opacity": 1
+                      }
+                    }
+                  }
+                ],
+                "keywords": [
+                  "IND-CPA: Indistingdishability under Chosen Plaintext Attack",
+                  "IND-CPA"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "ind_cpa_specification_informal_fixed_1": {
+                    "opacity": 1
+                  },
+                  "ind_cpa_O_L_fixed_1": {
+                    "opacity": 1
+                  },
+                  "ind_cpa_O_R_fixed_2": {
+                    "opacity": 1
+                  },
+                  "_approx": {
+                    "opacity": 1
+                  },
+                  "No_polynomial_time_adversary_can_distinguish_O__from_O__with_non_negligible_advantage_": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "IND-CPA-RAND",
+                "id": "IND_CPA_RAND",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "rand_cpa_specification_informal_fixed_1",
+                    "enabled": "enabled",
+                    "name": "rand-cpa-specification-informal-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "rand-cpa-specification-informal-fixed 1"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "rand_cpa_rand_informal_fixed_1",
+                    "enabled": "enabled",
+                    "name": "rand-cpa-rand-informal-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "rand-cpa-rand-informal-fixed 1"
+                    ],
+                    "eventId": "10"
+                  },
+                  {
+                    "type": "show",
+                    "id": "rand_cpa_real_informal_fixed_1",
+                    "enabled": "enabled",
+                    "name": "rand-cpa-real-informal-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "rand-cpa-real-informal-fixed 1"
+                    ],
+                    "eventId": "12"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "13"
+                  },
+                  {
+                    "type": "show",
+                    "id": "rand_cpa_rand_lean_fixed_1",
+                    "enabled": "enabled",
+                    "name": "rand-cpa-rand-lean-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "rand-cpa-rand-lean-fixed 1"
+                    ],
+                    "eventId": "11"
+                  }
+                ],
+                "keywords": [
+                  "RAND-CPA: Indistingdishability from random noise",
+                  "IND-CPA-RAND"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "rand_cpa_specification_informal_fixed_1": {
+                    "opacity": 1
+                  },
+                  "rand_cpa_rand_informal_fixed_1": {
+                    "opacity": 1
+                  },
+                  "rand_cpa_rand_lean_fixed_1": {
+                    "opacity": 1
+                  },
+                  "rand_cpa_real_informal_fixed_1": {
+                    "opacity": 1
+                  },
+                  "_approx": {
+                    "opacity": 1
+                  },
+                  "rand_cpa_real_lean_fixed_1": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "IND-CCA",
+                "id": "IND_CCA",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "ind_cca_O_L_fixed_1",
+                    "enabled": "enabled",
+                    "name": "ind-cca-O_L-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "ind-cca-O_L-fixed 1"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "ind_cca_O_R_fixed_1",
+                    "enabled": "enabled",
+                    "name": "ind-cca-O_R-fixed 1",
+                    "merged": true,
+                    "keywords": [
+                      "ind-cca-O_R-fixed 1"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "child",
+                    "name": "IND-CCA Lean",
+                    "id": "IND_CCA_Lean",
+                    "enabled": "enabled",
+                    "merged": false,
+                    "children": [
+                      {
+                        "type": "show",
+                        "id": "ind_cca_state_lean_fixed_1",
+                        "enabled": "enabled",
+                        "name": "ind-cca-state-lean-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "ind-cca-state-lean-fixed 1"
+                        ],
+                        "eventId": "1"
+                      },
+                      {
+                        "type": "show",
+                        "id": "ind_cca_lean_O_L_fixed_1",
+                        "enabled": "enabled",
+                        "name": "ind-cca-lean-O_L-fixed 1",
+                        "merged": false,
+                        "keywords": [
+                          "ind-cca-lean-O_L-fixed 1"
+                        ],
+                        "eventId": "2"
+                      }
+                    ],
+                    "keywords": [
+                      "IND-CCA Lean"
+                    ],
+                    "eventId": "2",
+                    "originalParams": {
+                      "ind_cca_state_lean_fixed_1": {
+                        "opacity": 1
+                      },
+                      "ind_cca_lean_O_L_fixed_1": {
+                        "opacity": 1
+                      }
+                    }
+                  }
+                ],
+                "keywords": [
+                  "IND-CCA: Indistingdishability under Chosen Ciphertext Attack",
+                  "IND-CCA"
+                ],
+                "eventId": "3",
+                "originalParams": {
+                  "ind_cca_spec_informal_1": {
+                    "opacity": 1
+                  },
+                  "ind_cca_O_L_fixed_1": {
+                    "opacity": 1
+                  },
+                  "ind_cca_O_R_fixed_1": {
+                    "opacity": 1
+                  },
+                  "_approx": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "Secure enscryption schemes",
+              "Encryption Schemes"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "What_is_an_ecryption_scheme_": {
+                "opacity": 1
+              },
+              "_mathrm_KeyGen_____mathrm_Unit___overset______longrightarrow___mathrm_Key___qquad__mathrm_Enc_____mathrm_Msg_____mathrm_Key___overset______longrightarrow___mathrm_Ciphertext___qquad__mathrm_Dec_____mathrm_Ciphertext_____mathrm_Key___longrightarrow__mathrm_Msg_": {
+                "opacity": 1
+              },
+              "When_is_an_encryption_scheme_secure_": {
+                "opacity": 1
+              },
+              "encryption_definition_lean_fixed_1": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "GameHoppingProofs",
+            "id": "GameHoppingProofs",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "child",
+                "name": "RAND-CPA to IND-CPA on paper",
+                "id": "RAND_CPA_to_IND_CPA_on_paper",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "00_left_oracle_1",
+                    "enabled": "enabled",
+                    "name": "00-left-oracle 1",
+                    "merged": false,
+                    "keywords": [
+                      "00-left-oracle 1"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "06_right_oracle_1",
+                    "enabled": "enabled",
+                    "name": "06-right-oracle 1",
+                    "merged": false,
+                    "keywords": [
+                      "06-right-oracle 1"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": false,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "01_left_reduction_real_1",
+                    "enabled": "enabled",
+                    "name": "01-left-reduction-real 1",
+                    "merged": true,
+                    "keywords": [
+                      "01-left-reduction-real 1"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "02_left_reduction_random_1",
+                    "enabled": "enabled",
+                    "name": "02-left-reduction-random 1",
+                    "merged": false,
+                    "keywords": [
+                      "02-left-reduction-random 1"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx2",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "03_uniform_oracle_1",
+                    "enabled": "enabled",
+                    "name": "03-uniform-oracle 1",
+                    "merged": false,
+                    "keywords": [
+                      "03-uniform-oracle 1"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx3",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "04_right_reduction_random_1",
+                    "enabled": "enabled",
+                    "name": "04-right-reduction-random 1",
+                    "merged": false,
+                    "keywords": [
+                      "04-right-reduction-random 1"
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx4",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "10"
+                  },
+                  {
+                    "type": "show",
+                    "id": "05_right_reduction_real_1",
+                    "enabled": "enabled",
+                    "name": "05-right-reduction-real 1",
+                    "merged": true,
+                    "keywords": [
+                      "05-right-reduction-real 1"
+                    ],
+                    "eventId": "11"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx5",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "13"
+                  },
+                  {
+                    "type": "show",
+                    "id": "05_right_reduction_real_1",
+                    "enabled": "enabled",
+                    "name": "05-right-reduction-real 1",
+                    "merged": true,
+                    "keywords": [
+                      "05-right-reduction-real 1"
+                    ],
+                    "eventId": "14"
+                  },
+                  {
+                    "type": "show",
+                    "id": "_approx6",
+                    "enabled": "enabled",
+                    "name": "\\approx",
+                    "merged": true,
+                    "keywords": [
+                      "\\approx"
+                    ],
+                    "eventId": "15"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Equivalence_hops",
+                    "enabled": "enabled",
+                    "name": "Equivalence hops",
+                    "merged": false,
+                    "keywords": [
+                      "Equivalence hops"
+                    ],
+                    "eventId": "16"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Reduction_hops",
+                    "enabled": "enabled",
+                    "name": "Reduction hops",
+                    "merged": false,
+                    "keywords": [
+                      "Reduction hops"
+                    ],
+                    "eventId": "17"
+                  }
+                ],
+                "keywords": [
+                  "RAND-CPA implies IND-CPA",
+                  "RAND-CPA to IND-CPA on paper"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "00_left_oracle_1": {
+                    "opacity": 1
+                  },
+                  "06_right_oracle_1": {
+                    "opacity": 1
+                  },
+                  "_approx": {
+                    "opacity": 1
+                  },
+                  "01_left_reduction_real_1": {
+                    "opacity": 1
+                  },
+                  "02_left_reduction_random_1": {
+                    "opacity": 1
+                  },
+                  "_approx2": {
+                    "opacity": 1
+                  },
+                  "03_uniform_oracle_1": {
+                    "opacity": 1
+                  },
+                  "_approx3": {
+                    "opacity": 1
+                  },
+                  "04_right_reduction_random_1": {
+                    "opacity": 1
+                  },
+                  "_approx4": {
+                    "opacity": 1
+                  },
+                  "05_right_reduction_real_1": {
+                    "opacity": 1
+                  },
+                  "_approx5": {
+                    "opacity": 1
+                  },
+                  "_approx6": {
+                    "opacity": 1
+                  },
+                  "Equivalence_hops": {
+                    "opacity": 1
+                  },
+                  "Reduction_hops": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Hops in Lean",
+                "id": "Hops_in_Lean",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "oracle_reduction_definition_fixed_1",
+                    "enabled": "enabled",
+                    "name": "oracle-reduction-definition-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "oracle-reduction-definition-fixed 1"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "oracle_observational_equivalence_fixed_1",
+                    "enabled": "enabled",
+                    "name": "oracle-observational-equivalence-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "oracle-observational-equivalence-fixed 1"
+                    ],
+                    "eventId": "2"
+                  }
+                ],
+                "keywords": [
+                  "Reductions and Observational Equivalence in Lean",
+                  "Hops in Lean"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "oracle_reduction_definition_fixed_1": {
+                    "opacity": 1
+                  },
+                  "oracle_observational_equivalence_fixed_1": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Proofs in Lean",
+                "id": "Proofs_in_Lean",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "game_hopping_proof_object_fixed_1",
+                    "enabled": "enabled",
+                    "name": "game-hopping-proof-object-fixed 1",
+                    "merged": false,
+                    "keywords": [
+                      "game-hopping-proof-object-fixed 1"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Conrete_Security__Given_a_game_hopping_proof__we_transform_any_distinguisher_of_the_endpoint_oracles_into_distinguishers_against_the_assumptions__with_an_explicit_bound_on_its_advantage_",
+                    "enabled": "enabled",
+                    "name": "Conrete Security: Given a game-hopping proof, we transform any distinguisher of the endpoint oracles into distinguishers against the assumptions, with an explicit bound on its advantage.",
+                    "merged": false,
+                    "keywords": [
+                      "Conrete Security: Given a game-hopping proof, we transform any distinguisher of the endpoint oracles into distinguishers against the assumptions, with an explicit bound on its advantage."
+                    ],
+                    "eventId": "2"
+                  }
+                ],
+                "keywords": [
+                  "Indistinguishability proof objects",
+                  "Proofs in Lean"
+                ],
+                "eventId": "3",
+                "originalParams": {
+                  "game_hopping_proof_object_fixed_1": {
+                    "opacity": 1
+                  },
+                  "Conrete_Security__Given_a_game_hopping_proof__we_transform_any_distinguisher_of_the_endpoint_oracles_into_distinguishers_against_the_assumptions__with_an_explicit_bound_on_its_advantage_": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "Indistinguishability proofs",
+              "GameHoppingProofs"
+            ],
+            "eventId": "2",
+            "originalParams": {}
+          },
+          {
+            "type": "show",
+            "id": "selected_related_work_fixed_1",
+            "enabled": "enabled",
+            "name": "selected-related-work-fixed 1",
+            "merged": false,
+            "keywords": [
+              "selected-related-work-fixed 1"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "qr_github_card_fixed_1",
+            "enabled": "enabled",
+            "name": "qr-github-card-fixed 1",
+            "merged": false,
+            "keywords": [
+              "qr-github-card-fixed 1"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "qr_arxiv_card_fixed_1",
+            "enabled": "enabled",
+            "name": "qr-arxiv-card-fixed 1",
+            "merged": true,
+            "keywords": [
+              "qr-arxiv-card-fixed 1"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "HOPSCOTCH"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
+            "opacity": 1
+          },
+          "selected_related_work_fixed_1": {
+            "opacity": 1
+          },
+          "qr_github_card_fixed_1": {
+            "opacity": 1
+          },
+          "qr_arxiv_card_fixed_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Lightning",
+        "id": "Lightning",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "child",
+            "name": "Lightning Channel",
+            "id": "Lightning_Channel",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Alice_and_Bob_want_to_perfom_many_transactions_on_Bitcoin_",
+                "enabled": "enabled",
+                "name": "Alice and Bob want to perfom many transactions on Bitcoin,",
+                "merged": false,
+                "keywords": [
+                  "Alice and Bob want to perfom many transactions on Bitcoin,"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "but_Bitcoin_transactions_are_costly_and_take_a_lot_of_time_",
+                "enabled": "enabled",
+                "name": "but Bitcoin transactions are costly and take a lot of time.",
+                "merged": false,
+                "keywords": [
+                  "but Bitcoin transactions are costly and take a lot of time."
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Instead_they_open_a_channel_",
+                "enabled": "enabled",
+                "name": "Instead they open a channel.",
+                "merged": false,
+                "keywords": [
+                  "Instead they open a channel."
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "child",
+                "name": "Opening",
+                "id": "Opening",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "01___Alice___Bob",
+                    "enabled": "enabled",
+                    "name": "01 · Alice → Bob",
+                    "merged": false,
+                    "keywords": [
+                      "01 · Alice → Bob"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "02___Bob___Alice",
+                    "enabled": "enabled",
+                    "name": "02 · Bob → Alice",
+                    "merged": false,
+                    "keywords": [
+                      "02 · Bob → Alice"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "03___Alice___Bob",
+                    "enabled": "enabled",
+                    "name": "03 · Alice → Bob",
+                    "merged": true,
+                    "keywords": [
+                      "03 · Alice → Bob"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message___Alice___Bitcoin",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message · Alice → Bitcoin",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message · Alice → Bitcoin"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Alice_balance___10",
+                    "enabled": "enabled",
+                    "name": "Alice balance · 10",
+                    "merged": false,
+                    "keywords": [
+                      "Alice balance · 10"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bob_balance___0",
+                    "enabled": "enabled",
+                    "name": "Bob balance · 0",
+                    "merged": true,
+                    "keywords": [
+                      "Bob balance · 0"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message_count",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message count",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message count"
+                    ],
+                    "eventId": "7"
+                  }
+                ],
+                "keywords": [
+                  "Channel Opening",
+                  "Alice label",
+                  "Bob label",
+                  "Bitcoin label",
+                  "Opening"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "01___Alice___Bob": {
+                    "opacity": 1
+                  },
+                  "02___Bob___Alice": {
+                    "opacity": 1
+                  },
+                  "03___Alice___Bob": {
+                    "opacity": 1
+                  },
+                  "Bitcoin_message___Alice___Bitcoin": {
+                    "opacity": 1
+                  },
+                  "Alice_balance___10": {
+                    "opacity": 1
+                  },
+                  "Bob_balance___0": {
+                    "opacity": 1
+                  },
+                  "Bitcoin_message_count": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Transfer",
+                "id": "Transfer",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "01___Alice___Bob",
+                    "enabled": "enabled",
+                    "name": "01 · Alice → Bob",
+                    "merged": false,
+                    "keywords": [
+                      "01 · Alice → Bob"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "02___Bob___Alice",
+                    "enabled": "enabled",
+                    "name": "02 · Bob → Alice",
+                    "merged": false,
+                    "keywords": [
+                      "02 · Bob → Alice"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "03___Alice___Bob",
+                    "enabled": "enabled",
+                    "name": "03 · Alice → Bob",
+                    "merged": false,
+                    "keywords": [
+                      "03 · Alice → Bob"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "hide",
+                    "id": "Alice_balance___Start___10",
+                    "enabled": "enabled",
+                    "name": "Alice balance · Start · 10",
+                    "merged": false,
+                    "keywords": [
+                      "Alice balance · Start · 10"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "hide",
+                    "id": "Bob_balance___Start___0",
+                    "enabled": "enabled",
+                    "name": "Bob balance · Start · 0",
+                    "merged": true,
+                    "keywords": [
+                      "Bob balance · Start · 0"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Alice_balance___End___7",
+                    "enabled": "enabled",
+                    "name": "Alice balance · End · 7",
+                    "merged": true,
+                    "keywords": [
+                      "Alice balance · End · 7"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bob_balance___End___3",
+                    "enabled": "enabled",
+                    "name": "Bob balance · End · 3",
+                    "merged": true,
+                    "keywords": [
+                      "Bob balance · End · 3"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message_count",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message count",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message count"
+                    ],
+                    "eventId": "8"
+                  }
+                ],
+                "keywords": [
+                  "Channel Transfer",
+                  "Alice label",
+                  "Bob label",
+                  "Bitcoin label",
+                  "Alice balance · Start · 10",
+                  "Bob balance · Start · 0",
+                  "Transfer"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "01___Alice___Bob": {
+                    "opacity": 1
+                  },
+                  "02___Bob___Alice": {
+                    "opacity": 1
+                  },
+                  "03___Alice___Bob": {
+                    "opacity": 1
+                  },
+                  "Alice_balance___Start___10": {
+                    "opacity": 1
+                  },
+                  "Bob_balance___Start___0": {
+                    "opacity": 1
+                  },
+                  "Alice_balance___End___7": {
+                    "opacity": 1
+                  },
+                  "Bob_balance___End___3": {
+                    "opacity": 1
+                  },
+                  "Bitcoin_message_count": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Close",
+                "id": "Close",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message_1___Alice___Bitcoin",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message 1 · Alice → Bitcoin",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message 1 · Alice → Bitcoin"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message_2___Alice___Bitcoin",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message 2 · Alice → Bitcoin",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message 2 · Alice → Bitcoin"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "hide",
+                    "id": "Bob_balance___6",
+                    "enabled": "enabled",
+                    "name": "Bob balance · 6",
+                    "merged": false,
+                    "keywords": [
+                      "Bob balance · 6"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "hide",
+                    "id": "Alice_balance___4",
+                    "enabled": "enabled",
+                    "name": "Alice balance · 4",
+                    "merged": true,
+                    "keywords": [
+                      "Alice balance · 4"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "On_chain_settlement___Alice_4__Bob_6",
+                    "enabled": "enabled",
+                    "name": "On-chain settlement · Alice 4, Bob 6",
+                    "merged": true,
+                    "keywords": [
+                      "On-chain settlement · Alice 4, Bob 6"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Bitcoin_message_count",
+                    "enabled": "enabled",
+                    "name": "Bitcoin message count",
+                    "merged": false,
+                    "keywords": [
+                      "Bitcoin message count"
+                    ],
+                    "eventId": "6"
+                  }
+                ],
+                "keywords": [
+                  "Channel Close",
+                  "Alice label",
+                  "Bob label",
+                  "Bitcoin label",
+                  "Alice balance · 4",
+                  "Bob balance · 6",
+                  "Close"
+                ],
+                "eventId": "3",
+                "originalParams": {
+                  "Bitcoin_message_1___Alice___Bitcoin": {
+                    "opacity": 1
+                  },
+                  "Bitcoin_message_2___Alice___Bitcoin": {
+                    "opacity": 1
+                  },
+                  "Bob_balance___6": {
+                    "opacity": 1
+                  },
+                  "Alice_balance___4": {
+                    "opacity": 1
+                  },
+                  "On_chain_settlement___Alice_4__Bob_6": {
+                    "opacity": 1
+                  },
+                  "Bitcoin_message_count": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "Lightning Channel"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Alice_and_Bob_want_to_perfom_many_transactions_on_Bitcoin_": {
+                "opacity": 1
+              },
+              "but_Bitcoin_transactions_are_costly_and_take_a_lot_of_time_": {
+                "opacity": 1
+              },
+              "Instead_they_open_a_channel_": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Security experiment",
+            "id": "Security_experiment",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski",
+                "enabled": "enabled",
+                "name": "Security experiment",
+                "merged": false,
+                "keywords": [
+                  "Security experiment"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Rectangle_4",
+                "enabled": "enabled",
+                "name": "Experiment boundary",
+                "merged": false,
+                "keywords": [
+                  "Experiment boundary"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Bob2",
+                "enabled": "enabled",
+                "name": "Alice",
+                "merged": false,
+                "keywords": [
+                  "Alice"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Environment",
+                "enabled": "enabled",
+                "name": "Environment",
+                "merged": false,
+                "keywords": [
+                  "Env",
+                  "Environment"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Bob",
+                "enabled": "enabled",
+                "name": "Signature functionality",
+                "merged": false,
+                "keywords": [
+                  "Sigs",
+                  "Signature functionality"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "_",
+                "enabled": "enabled",
+                "name": "Bitcoin ledger",
+                "merged": false,
+                "keywords": [
+                  "₿",
+                  "Bitcoin ledger"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Group_3",
+                "enabled": "enabled",
+                "name": "Network queue",
+                "merged": false,
+                "keywords": [
+                  "Net",
+                  "Network queue"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Bob3",
+                "enabled": "enabled",
+                "name": "Time / clock",
+                "merged": false,
+                "keywords": [
+                  "Time",
+                  "Time / clock"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Group_5",
+                "enabled": "enabled",
+                "name": "Corrupted party",
+                "merged": false,
+                "keywords": [
+                  "Bob Adv.",
+                  "Corrupted party"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "honestPartyAmount",
+                "enabled": "enabled",
+                "name": "honestPartyAmount",
+                "merged": false,
+                "keywords": [
+                  "honestPartyAmount"
+                ],
+                "eventId": "10"
+              },
+              {
+                "type": "show",
+                "id": "closingRequestTime",
+                "enabled": "enabled",
+                "name": "closingRequestTime",
+                "merged": false,
+                "keywords": [
+                  "closingRequestTime"
+                ],
+                "eventId": "11"
+              },
+              {
+                "type": "show",
+                "id": "lastWokenTime",
+                "enabled": "enabled",
+                "name": "lastWokenTime",
+                "merged": false,
+                "keywords": [
+                  "lastWokenTime"
+                ],
+                "eventId": "12"
+              },
+              {
+                "type": "show",
+                "id": "Adversary_s_allowed_moves",
+                "enabled": "enabled",
+                "name": "Adversary’s allowed moves",
+                "merged": false,
+                "keywords": [
+                  "Adversary’s allowed moves"
+                ],
+                "eventId": "13"
+              },
+              {
+                "type": "show",
+                "id": "Diagram_and_moves_divider",
+                "enabled": "enabled",
+                "name": "Diagram and moves divider",
+                "merged": true,
+                "keywords": [
+                  "Diagram and moves divider"
+                ],
+                "eventId": "21"
+              },
+              {
+                "type": "show",
+                "id": "1__Sign_a_message_",
+                "enabled": "enabled",
+                "name": "1. Sign a message.",
+                "merged": false,
+                "keywords": [
+                  "1. Sign a message."
+                ],
+                "eventId": "14"
+              },
+              {
+                "type": "show",
+                "id": "2__Submit_a_transaction_to_Bitcoin_",
+                "enabled": "enabled",
+                "name": "2. Submit a transaction to Bitcoin.",
+                "merged": false,
+                "keywords": [
+                  "2. Submit a transaction to Bitcoin."
+                ],
+                "eventId": "15"
+              },
+              {
+                "type": "show",
+                "id": "3__Deliver_a_queued_transaction_",
+                "enabled": "enabled",
+                "name": "3. Deliver a queued transaction.",
+                "merged": false,
+                "keywords": [
+                  "3. Deliver a queued transaction."
+                ],
+                "eventId": "16"
+              },
+              {
+                "type": "show",
+                "id": "4__Advance_time_",
+                "enabled": "enabled",
+                "name": "4. Advance time.",
+                "merged": false,
+                "keywords": [
+                  "4. Advance time."
+                ],
+                "eventId": "17"
+              },
+              {
+                "type": "show",
+                "id": "5__Send_a_message_to_Alice_",
+                "enabled": "enabled",
+                "name": "5. Send a message to Alice.",
+                "merged": false,
+                "keywords": [
+                  "5. Send a message to Alice."
+                ],
+                "eventId": "18"
+              },
+              {
+                "type": "show",
+                "id": "6__Issue_an_environment_instruction_",
+                "enabled": "enabled",
+                "name": "6. Issue an environment instruction.",
+                "merged": false,
+                "keywords": [
+                  "6. Issue an environment instruction."
+                ],
+                "eventId": "19"
+              },
+              {
+                "type": "show",
+                "id": "Adversary_win_condition",
+                "enabled": "enabled",
+                "name": "Adversary win condition",
+                "merged": false,
+                "keywords": [
+                  "Win condition",
+                  "Adversary win condition"
+                ],
+                "eventId": "20"
+              }
+            ],
+            "keywords": [
+              "Security",
+              "Security experiment"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "S__Dziembowski___G__Fabia_ski___D__Micciancio___R__Stefa_ski": {
+                "opacity": 1
+              },
+              "Rectangle_4": {
+                "opacity": 1
+              },
+              "Bob2": {
+                "opacity": 1
+              },
+              "Environment": {
+                "opacity": 1
+              },
+              "Bob": {
+                "opacity": 1
+              },
+              "_": {
+                "opacity": 1
+              },
+              "Group_3": {
+                "opacity": 1
+              },
+              "Bob3": {
+                "opacity": 1
+              },
+              "Group_5": {
+                "opacity": 1
+              },
+              "honestPartyAmount": {
+                "opacity": 1
+              },
+              "closingRequestTime": {
+                "opacity": 1
+              },
+              "lastWokenTime": {
+                "opacity": 1
+              },
+              "Adversary_s_allowed_moves": {
+                "opacity": 1
+              },
+              "1__Sign_a_message_": {
+                "opacity": 1
+              },
+              "2__Submit_a_transaction_to_Bitcoin_": {
+                "opacity": 1
+              },
+              "3__Deliver_a_queued_transaction_": {
+                "opacity": 1
+              },
+              "4__Advance_time_": {
+                "opacity": 1
+              },
+              "5__Send_a_message_to_Alice_": {
+                "opacity": 1
+              },
+              "6__Issue_an_environment_instruction_": {
+                "opacity": 1
+              },
+              "Adversary_win_condition": {
+                "opacity": 1
+              },
+              "Diagram_and_moves_divider": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Lean formalization",
+            "id": "Lean_formalization",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Game_state",
+                "enabled": "enabled",
+                "name": "Game state",
+                "merged": false,
+                "keywords": [
+                  "Game state"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Moves",
+                "enabled": "enabled",
+                "name": "Moves",
+                "merged": false,
+                "keywords": [
+                  "Moves"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Move_applicability",
+                "enabled": "enabled",
+                "name": "Move applicability",
+                "merged": false,
+                "keywords": [
+                  "Move applicability"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Apply_move",
+                "enabled": "enabled",
+                "name": "Apply move",
+                "merged": false,
+                "keywords": [
+                  "Apply move"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Reachable_states",
+                "enabled": "enabled",
+                "name": "Reachable states",
+                "merged": false,
+                "keywords": [
+                  "Reachable states"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "Funds_security",
+                "enabled": "enabled",
+                "name": "Funds security",
+                "merged": false,
+                "keywords": [
+                  "Funds security"
+                ],
+                "eventId": "5"
+              }
+            ],
+            "keywords": [
+              "Lean formalization title",
+              "Lean formalization"
+            ],
+            "eventId": "3",
+            "originalParams": {
+              "Game_state": {
+                "opacity": 1
+              },
+              "Moves": {
+                "opacity": 1
+              },
+              "Move_applicability": {
+                "opacity": 1
+              },
+              "Apply_move": {
+                "opacity": 1
+              },
+              "Funds_security": {
+                "opacity": 1
+              },
+              "Reachable_states": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "related_work_fixed_1",
+            "enabled": "enabled",
+            "name": "related-work-fixed 1",
+            "merged": false,
+            "keywords": [
+              "related-work-fixed 1"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "qr_arxiv_card_fixed_2",
+            "enabled": "enabled",
+            "name": "qr-arxiv-card-fixed 2",
+            "merged": false,
+            "keywords": [
+              "qr-arxiv-card-fixed 2"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "qr_github_card_fixed_2",
+            "enabled": "enabled",
+            "name": "qr-github-card-fixed 2",
+            "merged": true,
+            "keywords": [
+              "qr-github-card-fixed 2"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+          "Lightning"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "related_work_fixed_1": {
+            "opacity": 1
+          },
+          "qr_arxiv_card_fixed_2": {
+            "opacity": 1
+          },
+          "qr_github_card_fixed_2": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Symbolic Crypto",
+        "id": "Symbolic_Crypto",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "child",
+            "name": "Cryptographic expresions",
+            "id": "Cryptographic_expresions",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "A formal language built from bits, keys, pairing, and encryption.",
+                "merged": false,
+                "keywords": [
+                  "A formal language built from bits, keys, pairing, and encryption."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_3",
+                "enabled": "enabled",
+                "name": "Boolean expressions",
+                "merged": false,
+                "keywords": [
+                  "Boolean expressions"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_4",
+                "enabled": "enabled",
+                "name": "Key variables",
+                "merged": false,
+                "keywords": [
+                  "Key variables"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_5",
+                "enabled": "enabled",
+                "name": "Pair constructor",
+                "merged": false,
+                "keywords": [
+                  "Pair constructor"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Group_6",
+                "enabled": "enabled",
+                "name": "Controlled swap",
+                "merged": false,
+                "keywords": [
+                  "Controlled swap"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Group_7",
+                "enabled": "enabled",
+                "name": "Encryption operation",
+                "merged": false,
+                "keywords": [
+                  "Encryption operation"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Group_8",
+                "enabled": "enabled",
+                "name": "Group 8",
+                "merged": false,
+                "keywords": [
+                  "Group 8"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "image_1",
+                "enabled": "enabled",
+                "name": "image 1",
+                "merged": false,
+                "keywords": [
+                  "image 1"
+                ],
+                "eventId": "7"
+              }
+            ],
+            "keywords": [
+              "Cryptographic Expressions",
+              "Cryptographic expresions"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "Group_3": {
+                "opacity": 1
+              },
+              "Group_4": {
+                "opacity": 1
+              },
+              "Group_5": {
+                "opacity": 1
+              },
+              "Group_6": {
+                "opacity": 1
+              },
+              "Group_8": {
+                "opacity": 1
+              },
+              "image_1": {
+                "opacity": 1
+              },
+              "Group_7": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Computational indistingushability",
+            "id": "Computational_indistingushability",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "Each expression denotes a distribution over bitstrings.",
+                "merged": false,
+                "keywords": [
+                  "Each expression denotes a distribution over bitstrings."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Fix_an_encryption_scheme",
+                "enabled": "enabled",
+                "name": "Fix an encryption scheme",
+                "merged": false,
+                "keywords": [
+                  "Fix an encryption scheme"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Sample_random_variable_values",
+                "enabled": "enabled",
+                "name": "Sample random variable values",
+                "merged": false,
+                "keywords": [
+                  "Sample random variable values"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "page1",
+                "enabled": "enabled",
+                "name": "page1",
+                "merged": true,
+                "keywords": [
+                  "page1"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Evaluate_expressions_recursively_",
+                "enabled": "enabled",
+                "name": "Evaluate expressions recursively:",
+                "merged": false,
+                "keywords": [
+                  "Evaluate expressions recursively:"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "_left____left____e__right____right_______left____left__e__right____right_",
+                "enabled": "enabled",
+                "name": "\\left[\\!\\left[ ¬ e \\right]\\!\\right] = ¬ \\left[\\!\\left[ e \\right]\\!\\right]",
+                "merged": false,
+                "keywords": [
+                  "\\left[\\!\\left[ ¬ e \\right]\\!\\right] = ¬ \\left[\\!\\left[ e \\right]\\!\\right]"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "_left____left__b_i__right____right____B_i",
+                "enabled": "enabled",
+                "name": "\\left[\\!\\left[ b_i \\right]\\!\\right] = B_i",
+                "merged": false,
+                "keywords": [
+                  "\\left[\\!\\left[ b_i \\right]\\!\\right] = B_i"
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "_left____left___e_1_e_2___right____right_____left____left__e_1__right____right___________left____left__e_2__right____right_",
+                "enabled": "enabled",
+                "name": "\\left[\\!\\left[ (e_1,e_2) \\right]\\!\\right] = \\left[\\!\\left[ e_1 \\right]\\!\\right] \\,\\|\\,  \\left[\\!\\left[ e_2 \\right]\\!\\right]",
+                "merged": false,
+                "keywords": [
+                  "\\left[\\!\\left[ (e_1,e_2) \\right]\\!\\right] = \\left[\\!\\left[ e_1 \\right]\\!\\right] \\,\\|\\,  \\left[\\!\\left[ e_2 \\right]\\!\\right]"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Group_10",
+                "enabled": "enabled",
+                "name": "...",
+                "merged": false,
+                "keywords": [
+                  "..."
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Two_expressions_are_computationally_indistinguishable_if_no_PPT_adversary_can_distinguish_their_computational_interpretations_with_non_negligible_advantage_",
+                "enabled": "enabled",
+                "name": "Two expressions are computationally indistinguishable if no PPT adversary can distinguish their computational interpretations with non-negligible advantage.",
+                "merged": false,
+                "keywords": [
+                  "Two expressions are computationally indistinguishable if no PPT adversary can distinguish their computational interpretations with non-negligible advantage."
+                ],
+                "eventId": "10"
+              },
+              {
+                "type": "show",
+                "id": "image_2",
+                "enabled": "enabled",
+                "name": "image 2",
+                "merged": false,
+                "keywords": [
+                  "image 2"
+                ],
+                "eventId": "11"
+              }
+            ],
+            "keywords": [
+              "Computational Indistinguishability",
+              "Computational indistingushability"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "Fix_an_encryption_scheme": {
+                "opacity": 1
+              },
+              "Sample_random_variable_values": {
+                "opacity": 1
+              },
+              "page1": {
+                "opacity": 1
+              },
+              "Evaluate_expressions_recursively_": {
+                "opacity": 1
+              },
+              "_left____left____e__right____right_______left____left__e__right____right_": {
+                "opacity": 1
+              },
+              "_left____left___e_1_e_2___right____right_____left____left__e_1__right____right___________left____left__e_2__right____right_": {
+                "opacity": 1
+              },
+              "Group_10": {
+                "opacity": 1
+              },
+              "_left____left__b_i__right____right____B_i": {
+                "opacity": 1
+              },
+              "Two_expressions_are_computationally_indistinguishable_if_no_PPT_adversary_can_distinguish_their_computational_interpretations_with_non_negligible_advantage_": {
+                "opacity": 1
+              },
+              "image_2": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Symbolic indistinguishability.",
+            "id": "Symbolic_indistinguishability_",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "A syntactic notion of indistinguishability.",
+                "merged": false,
+                "keywords": [
+                  "A syntactic notion of indistinguishability."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Normalize",
+                "enabled": "enabled",
+                "name": "Normalize",
+                "merged": false,
+                "keywords": [
+                  "Normalize"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Group_19",
+                "enabled": "enabled",
+                "name": "Group 19",
+                "merged": false,
+                "keywords": [
+                  "Group 19"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "image_3",
+                "enabled": "enabled",
+                "name": "image 3",
+                "merged": false,
+                "keywords": [
+                  "image 3"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Line_11",
+                "enabled": "enabled",
+                "name": "Line 11",
+                "merged": false,
+                "keywords": [
+                  "Line 11"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "Hide_inaccesible_data",
+                "enabled": "enabled",
+                "name": "Hide inaccesible data",
+                "merged": false,
+                "keywords": [
+                  "Hide inaccesible data"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "Group_17",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "9"
+              },
+              {
+                "type": "show",
+                "id": "Greatest_fixpoint_heading",
+                "enabled": "enabled",
+                "name": "Greatest fixpoint heading",
+                "merged": false,
+                "keywords": [
+                  "Greatest fixpoint heading"
+                ],
+                "eventId": "10"
+              },
+              {
+                "type": "show",
+                "id": "Fixpoint_step_1",
+                "enabled": "enabled",
+                "name": "Fixpoint step 1",
+                "merged": true,
+                "keywords": [
+                  "Fixpoint step 1"
+                ],
+                "eventId": "21"
+              },
+              {
+                "type": "show",
+                "id": "Fixpoint_step_2",
+                "enabled": "enabled",
+                "name": "Fixpoint step 2",
+                "merged": true,
+                "keywords": [
+                  "Fixpoint step 2"
+                ],
+                "eventId": "20"
+              },
+              {
+                "type": "show",
+                "id": "Hide_inaccessible_data_example",
+                "enabled": "enabled",
+                "name": "Hide inaccessible data example",
+                "merged": false,
+                "keywords": [
+                  "Hide inaccessible data example"
+                ],
+                "eventId": "11"
+              },
+              {
+                "type": "show",
+                "id": "image_5",
+                "enabled": "enabled",
+                "name": "image 5",
+                "merged": false,
+                "keywords": [
+                  "image 5"
+                ],
+                "eventId": "12"
+              },
+              {
+                "type": "show",
+                "id": "Line_12",
+                "enabled": "enabled",
+                "name": "Line 12",
+                "merged": false,
+                "keywords": [
+                  "Line 12"
+                ],
+                "eventId": "22"
+              },
+              {
+                "type": "show",
+                "id": "Rename_variables",
+                "enabled": "enabled",
+                "name": "Rename variables",
+                "merged": true,
+                "keywords": [
+                  "Rename variables"
+                ],
+                "eventId": "13"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_3",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "14"
+              },
+              {
+                "type": "show",
+                "id": "A_protocol_used_for_implementing_multi_party_computation_2",
+                "enabled": "enabled",
+                "name": "A protocol used for implementing multi-party computation.",
+                "merged": false,
+                "keywords": [
+                  "A protocol used for implementing multi-party computation."
+                ],
+                "eventId": "15"
+              },
+              {
+                "type": "show",
+                "id": "_k_1_k_1_k_2_b_2_____longmapsto____k_2_k_2_k_1___b_2_",
+                "enabled": "enabled",
+                "name": "(k_1,k_1,k_2,b_2) \\;\\longmapsto\\; (k_2,k_2,k_1,¬ b_2)",
+                "merged": false,
+                "keywords": [
+                  "(k_1,k_1,k_2,b_2) \\;\\longmapsto\\; (k_2,k_2,k_1,¬ b_2)"
+                ],
+                "eventId": "16"
+              },
+              {
+                "type": "show",
+                "id": "image_4",
+                "enabled": "enabled",
+                "name": "image 4",
+                "merged": false,
+                "keywords": [
+                  "image 4"
+                ],
+                "eventId": "17"
+              },
+              {
+                "type": "show",
+                "id": "Symbolically_indistinguishable___equal_adversary_views__up_to_renaming_and_normalization_",
+                "enabled": "enabled",
+                "name": "Symbolically indistinguishable ⇔ equal adversary views, up to renaming and normalization.",
+                "merged": false,
+                "keywords": [
+                  "Symbolically indistinguishable ⇔ equal adversary views, up to renaming and normalization."
+                ],
+                "eventId": "18"
+              },
+              {
+                "type": "show",
+                "id": "image_6",
+                "enabled": "enabled",
+                "name": "image 6",
+                "merged": false,
+                "keywords": [
+                  "image 6"
+                ],
+                "eventId": "19"
+              }
+            ],
+            "keywords": [
+              "Symbolic Indistinguishability",
+              "Symbolic indistinguishability."
+            ],
+            "eventId": "3",
+            "originalParams": {
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "Normalize": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_": {
+                "opacity": 1
+              },
+              "Group_19": {
+                "opacity": 1
+              },
+              "image_3": {
+                "opacity": 1
+              },
+              "Hide_inaccesible_data": {
+                "opacity": 1
+              },
+              "Line_11": {
+                "opacity": 1
+              },
+              "Group_17": {
+                "opacity": 1
+              },
+              "Greatest_fixpoint_heading": {
+                "opacity": 1
+              },
+              "Hide_inaccessible_data_example": {
+                "opacity": 1
+              },
+              "image_5": {
+                "opacity": 1
+              },
+              "Rename_variables": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_3": {
+                "opacity": 1
+              },
+              "A_protocol_used_for_implementing_multi_party_computation_2": {
+                "opacity": 1
+              },
+              "_k_1_k_1_k_2_b_2_____longmapsto____k_2_k_2_k_1___b_2_": {
+                "opacity": 1
+              },
+              "image_4": {
+                "opacity": 1
+              },
+              "Symbolically_indistinguishable___equal_adversary_views__up_to_renaming_and_normalization_": {
+                "opacity": 1
+              },
+              "image_6": {
+                "opacity": 1
+              },
+              "Fixpoint_step_2": {
+                "opacity": 1
+              },
+              "Fixpoint_step_1": {
+                "opacity": 1
+              },
+              "Line_12": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Computational_iff_symbolic",
+            "enabled": "enabled",
+            "name": "Computational iff symbolic",
+            "merged": false,
+            "keywords": [
+              "Computational iff symbolic"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "child",
+            "name": "Circuit garbling",
+            "id": "Circuit_garbling",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "B__Li_and_D__Micciancio___Symbolic_Security_of_Garbled_Circuits___CSF_2018_",
+                "enabled": "enabled",
+                "name": "B. Li and D. Micciancio. “Symbolic Security of Garbled Circuits.” CSF 2018.",
+                "merged": false,
+                "keywords": [
+                  "B. Li and D. Micciancio. “Symbolic Security of Garbled Circuits.” CSF 2018."
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "A_Lean_framework_connecting_symbolic_and_computational_cryptography_",
+                "enabled": "enabled",
+                "name": "Compiling Boolean circuits into cryptographic expressions.",
+                "merged": false,
+                "keywords": [
+                  "Compiling Boolean circuits into cryptographic expressions."
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "_C_x________xrightarrow__operatorname_Garble_________operatorname_Gb__C_x_____mathrm_Expr_",
+                "enabled": "enabled",
+                "name": "(C,x)\\ \\ \\ \\xrightarrow{\\operatorname{Garble}}\\ \\ \\ \\operatorname{Gb}(C,x) : \\mathrm{Expr}",
+                "merged": false,
+                "keywords": [
+                  "(C,x)\\ \\ \\ \\xrightarrow{\\operatorname{Garble}}\\ \\ \\ \\operatorname{Gb}(C,x) : \\mathrm{Expr}"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "_C_C_x____xrightarrow__operatorname_Simulate____operatorname_Sim__C_C_x______mathrm_Expr_",
+                "enabled": "enabled",
+                "name": "(C,C(x)) \\xrightarrow{\\operatorname{Simulate}} \\operatorname{Sim}(C,C(x)) : \\mathrm{Expr}",
+                "merged": false,
+                "keywords": [
+                  "(C,C(x)) \\xrightarrow{\\operatorname{Simulate}} \\operatorname{Sim}(C,C(x)) : \\mathrm{Expr}"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "image_12",
+                "enabled": "enabled",
+                "name": "image 12",
+                "merged": false,
+                "keywords": [
+                  "image 12"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "Case Study: Circuit Garbling",
+              "Circuit garbling"
+            ],
+            "eventId": "4",
+            "originalParams": {
+              "A_Lean_framework_connecting_symbolic_and_computational_cryptography_": {
+                "opacity": 1
+              },
+              "_C_x________xrightarrow__operatorname_Garble_________operatorname_Gb__C_x_____mathrm_Expr_": {
+                "opacity": 1
+              },
+              "_C_C_x____xrightarrow__operatorname_Simulate____operatorname_Sim__C_C_x______mathrm_Expr_": {
+                "opacity": 1
+              },
+              "image_12": {
+                "opacity": 1
+              },
+              "B__Li_and_D__Micciancio___Symbolic_Security_of_Garbled_Circuits___CSF_2018_": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "related_work_fixed_2",
+            "enabled": "enabled",
+            "name": "related-work-fixed 2",
+            "merged": false,
+            "keywords": [
+              "related-work-fixed 2"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "qr_eprint_card_fixed_1",
+            "enabled": "enabled",
+            "name": "qr-eprint-card-fixed 1",
+            "merged": false,
+            "keywords": [
+              "qr-eprint-card-fixed 1"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "qr_github_card_fixed_3",
+            "enabled": "enabled",
+            "name": "qr-github-card-fixed 3",
+            "merged": true,
+            "keywords": [
+              "qr-github-card-fixed 3"
+            ],
+            "eventId": "7"
+          }
+        ],
+        "keywords": [
+          "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+          "Symbolic Crypto"
+        ],
+        "eventId": "5",
+        "originalParams": {
+          "related_work_fixed_2": {
+            "opacity": 1
+          },
+          "qr_eprint_card_fixed_1": {
+            "opacity": 1
+          },
+          "qr_github_card_fixed_3": {
+            "opacity": 1
+          },
+          "Computational_iff_symbolic": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "alphaproof_signal_fixed_1",
+        "enabled": "enabled",
+        "name": "alphaproof-signal-fixed 1",
+        "merged": false,
+        "keywords": [
+          "alphaproof-signal-fixed 1"
+        ],
+        "eventId": "12"
+      },
+      {
+        "type": "show",
+        "id": "praxis_fixed_1",
+        "enabled": "enabled",
+        "name": "praxis-fixed 1",
+        "merged": false,
+        "keywords": [
+          "praxis-fixed 1"
+        ],
+        "eventId": "13"
+      },
+      {
+        "type": "show",
+        "id": "Thank_you_",
+        "enabled": "enabled",
+        "name": "Thank you!",
+        "merged": false,
+        "keywords": [
+          "Thank you!"
+        ],
+        "eventId": "14"
+      }
+    ],
+    "keywords": [
+      "Cryptography in Lean",
+      "S. Dziembowski • G. Fabiański • D. Micciancio • R. Stefański",
+      "Lean @ Warsaw, 24.11.2026",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "What_properties_do_we_want_to_verify_": {
+        "opacity": 1
+      },
+      "Project_title___HOPSCOTCH__Oracles_Indistinguishability": {
+        "opacity": 1
+      },
+      "Project_title____Computationally_Sound__Symbolic_Cryptography": {
+        "opacity": 1
+      },
+      "Project_title___Funds_Security_in_Lightning_and_Bitcoin": {
+        "opacity": 1
+      },
+      "alphaproof_signal_fixed_1": {
+        "opacity": 1
+      },
+      "praxis_fixed_1": {
+        "opacity": 1
+      },
+      "Thank_you_": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}
