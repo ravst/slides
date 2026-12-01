@@ -1,0 +1,1456 @@
+{
+  "version": 3.1,
+  "presentation": "Lean's DTT",
+  "slideDict": {
+    "new_slide": "new_slide",
+    "Lean_s_DTT": "Lean_s_DTT",
+    "Types": "Types",
+    "Equality": "Equality",
+    "Equlvalence": "Equlvalence",
+    "Computation": "Computation",
+    "Other_rules": "Other_rules",
+    "What_s_not_modelled": "What_s_not_modelled",
+    "Induction": "Induction",
+    "Propositional_equality": "Propositional_equality"
+  },
+  "tree": {
+    "type": "child",
+    "name": "new slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "show",
+        "id": "What_do_we_trust_when_we_trust_a_Lean_proof_",
+        "enabled": "enabled",
+        "name": "What do we trust when we trust a Lean proof?",
+        "merged": false,
+        "keywords": [
+          "What do we trust when we trust a Lean proof?"
+        ],
+        "eventId": "2"
+      },
+      {
+        "type": "show",
+        "id": "lean_pipeline_1",
+        "enabled": "enabled",
+        "name": "lean-pipeline 1",
+        "merged": false,
+        "keywords": [
+          "Source code",
+          "Term elaboration",
+          "Pre-definition",
+          "Expr + explicit recursion",
+          "Elimination of recursion",
+          "Termination, recursors",
+          "Compiler",
+          "Kernel",
+          "Logical definition",
+          "Executable code",
+          "lean-pipeline 1"
+        ],
+        "eventId": "3"
+      },
+      {
+        "type": "show",
+        "id": "Formalization_correctness",
+        "enabled": "enabled",
+        "name": "Formalization correctness",
+        "merged": false,
+        "keywords": [
+          "Formalization correctness:",
+          "Does the source statement express the intended mathematical theorem?",
+          "Formalization correctness"
+        ],
+        "eventId": "4"
+      },
+      {
+        "type": "show",
+        "id": "Elaboration_correctness",
+        "enabled": "enabled",
+        "name": "Elaboration correctness",
+        "merged": false,
+        "keywords": [
+          "Elaboration correctness:",
+          "Does the elaborated statement faithfully represent the source statement?",
+          "Elaboration correctness"
+        ],
+        "eventId": "5"
+      },
+      {
+        "type": "show",
+        "id": "Logical_consistency",
+        "enabled": "enabled",
+        "name": "Logical consistency",
+        "merged": false,
+        "keywords": [
+          "Logical consistency:",
+          "Is the underlying type theory consistent?",
+          "Logical consistency"
+        ],
+        "eventId": "6"
+      },
+      {
+        "type": "show",
+        "id": "Kernel_soundness",
+        "enabled": "enabled",
+        "name": "Kernel soundness",
+        "merged": false,
+        "keywords": [
+          "Kernel soundness:",
+          "Does the kernel correctly implement the type theory?",
+          "Kernel soundness"
+        ],
+        "eventId": "7"
+      },
+      {
+        "type": "show",
+        "id": "Execution_correctness",
+        "enabled": "enabled",
+        "name": "Execution correctness",
+        "merged": false,
+        "keywords": [
+          "Execution correctness:",
+          "Is the kernel faithfully executed?",
+          "Execution correctness"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "child",
+        "name": "Lean's DTT",
+        "id": "Lean_s_DTT",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Grammar_prefix___T____",
+            "enabled": "enabled",
+            "name": "Grammar prefix — T ::=",
+            "merged": false,
+            "keywords": [
+              "Grammar prefix — T ::="
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "01___variable",
+            "enabled": "enabled",
+            "name": "01 — variable",
+            "merged": false,
+            "keywords": [
+              "Constructor — variable",
+              "Comment — variable",
+              "01 — variable"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "Alternative separator 1",
+            "merged": false,
+            "keywords": [
+              "Constructor — universe",
+              "Comment — universe",
+              "Alternative separator 1"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "Universe parameters — u bar",
+            "merged": false,
+            "keywords": [
+              "Constant — c",
+              "Universe parameters — u bar",
+              "Comment — constant",
+              "Alternative separator 2"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_3",
+            "enabled": "enabled",
+            "name": "Constructor — application",
+            "merged": false,
+            "keywords": [
+              "Constructor — application",
+              "Comment — application",
+              "Alternative separator 3"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Group_4",
+            "enabled": "enabled",
+            "name": "Constructor — abstraction",
+            "merged": false,
+            "keywords": [
+              "Constructor — abstraction",
+              "Comment — abstraction",
+              "Alternative separator 4"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "Group_5",
+            "enabled": "enabled",
+            "name": "Constructor — dependent product",
+            "merged": false,
+            "keywords": [
+              "Constructor — dependent product",
+              "Comment — dependent product",
+              "Alternative separator 5"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Standard_constructors___bvar_to_forallE",
+            "enabled": "enabled",
+            "name": "Standard constructors — bvar to forallE",
+            "merged": false,
+            "keywords": [
+              "Declaration — inductive Expr",
+              "bvar",
+              "sort",
+              "const",
+              "app",
+              "lam",
+              "forallE",
+              "Standard constructors — bvar to forallE"
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "Not_present_in_VExpr___separate_block",
+            "enabled": "enabled",
+            "name": "Not present in VExpr — separate block",
+            "merged": false,
+            "keywords": [
+              "-- Not present in VExpr",
+              "fvar",
+              "letE",
+              "lit",
+              "mdata",
+              "proj",
+              "Not present in VExpr — separate block"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "child",
+            "name": "Types",
+            "id": "Types",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Typing_judgement___notation",
+                "enabled": "enabled",
+                "name": "Typing judgement — notation",
+                "merged": false,
+                "keywords": [
+                  "Typing judgement — notation"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Typing_judgement___explanation",
+                "enabled": "enabled",
+                "name": "Typing judgement — explanation",
+                "merged": false,
+                "keywords": [
+                  "Typing judgement — explanation"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "01___Variable",
+                "enabled": "enabled",
+                "name": "01 — Variable",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Conclusion",
+                  "01 — Variable"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "02___Sort",
+                "enabled": "enabled",
+                "name": "02 — Sort",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Conclusion",
+                  "02 — Sort"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "03___Constant",
+                "enabled": "enabled",
+                "name": "03 — Constant",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Universe parameters",
+                  "Conclusion",
+                  "03 — Constant"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "04___Forall__dependent_product_",
+                "enabled": "enabled",
+                "name": "04 — Forall (dependent product)",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Conclusion",
+                  "04 — Forall (dependent product)"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "show",
+                "id": "05___Abstraction",
+                "enabled": "enabled",
+                "name": "05 — Abstraction",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Conclusion",
+                  "05 — Abstraction"
+                ],
+                "eventId": "7"
+              },
+              {
+                "type": "show",
+                "id": "06___Application",
+                "enabled": "enabled",
+                "name": "06 — Application",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Conclusion",
+                  "06 — Application"
+                ],
+                "eventId": "8"
+              },
+              {
+                "type": "show",
+                "id": "07___Conversion",
+                "enabled": "enabled",
+                "name": "07 — Conversion",
+                "merged": false,
+                "keywords": [
+                  "Rule name",
+                  "Premises",
+                  "Conclusion",
+                  "07 — Conversion"
+                ],
+                "eventId": "9"
+              }
+            ],
+            "keywords": [
+              "Typing Judgement",
+              "Types"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Typing_judgement___notation": {
+                "opacity": 1
+              },
+              "Typing_judgement___explanation": {
+                "opacity": 1
+              },
+              "01___Variable": {
+                "opacity": 1
+              },
+              "02___Sort": {
+                "opacity": 1
+              },
+              "03___Constant": {
+                "opacity": 1
+              },
+              "04___Forall__dependent_product_": {
+                "opacity": 1
+              },
+              "05___Abstraction": {
+                "opacity": 1
+              },
+              "06___Application": {
+                "opacity": 1
+              },
+              "07___Conversion": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Equality",
+            "id": "Equality",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Equality_judgement___notation",
+                "enabled": "enabled",
+                "name": "Equality judgement — notation",
+                "merged": false,
+                "keywords": [
+                  "Equality judgement — notation"
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Equality_judgement___explanation",
+                "enabled": "enabled",
+                "name": "Equality judgement — explanation",
+                "merged": true,
+                "keywords": [
+                  "Equality judgement — explanation"
+                ],
+                "eventId": "6"
+              },
+              {
+                "type": "child",
+                "name": "Equlvalence",
+                "id": "Equlvalence",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "01___Reflexivity",
+                    "enabled": "enabled",
+                    "name": "01 — Reflexivity",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "01 — Reflexivity"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "02___Symmetry",
+                    "enabled": "enabled",
+                    "name": "02 — Symmetry",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "02 — Symmetry"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "03___Transitivity",
+                    "enabled": "enabled",
+                    "name": "03 — Transitivity",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "03 — Transitivity"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "04___Application",
+                    "enabled": "enabled",
+                    "name": "04 — Application",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "04 — Application"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "05___Abstraction",
+                    "enabled": "enabled",
+                    "name": "05 — Abstraction",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "05 — Abstraction"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "06___Forall",
+                    "enabled": "enabled",
+                    "name": "06 — Forall",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "06 — Forall"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "07___Sort",
+                    "enabled": "enabled",
+                    "name": "07 — Sort",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "07 — Sort"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "08___Constant",
+                    "enabled": "enabled",
+                    "name": "08 — Constant",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "Universe parameters",
+                      "08 — Constant"
+                    ],
+                    "eventId": "6"
+                  }
+                ],
+                "keywords": [
+                  "Structural rules",
+                  "Equlvalence"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "01___Reflexivity": {
+                    "opacity": 1
+                  },
+                  "04___Application": {
+                    "opacity": 1
+                  },
+                  "07___Sort": {
+                    "opacity": 1
+                  },
+                  "02___Symmetry": {
+                    "opacity": 1
+                  },
+                  "05___Abstraction": {
+                    "opacity": 1
+                  },
+                  "08___Constant": {
+                    "opacity": 1
+                  },
+                  "03___Transitivity": {
+                    "opacity": 1
+                  },
+                  "06___Forall": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Computation",
+                "id": "Computation",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "____Function_application",
+                    "enabled": "enabled",
+                    "name": "β — Function application",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Conclusion",
+                      "β — Function application"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "____Function_extensionality",
+                    "enabled": "enabled",
+                    "name": "η — Function extensionality",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Definitional eta",
+                      "Premises",
+                      "Conclusion",
+                      "Freshness assumption",
+                      "η — Function extensionality"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "____Unfolding_definitions",
+                    "enabled": "enabled",
+                    "name": "δ — Unfolding definitions",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Premises",
+                      "Universe parameters",
+                      "Conclusion",
+                      "δ — Unfolding definitions"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "____Recursor_reduction",
+                    "enabled": "enabled",
+                    "name": "ι — Recursor reduction",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Inductive-type dependency",
+                      "Nat.rec — zero case",
+                      "Nat.rec — successor case",
+                      "ι — Recursor reduction"
+                    ],
+                    "eventId": "4"
+                  }
+                ],
+                "keywords": [
+                  "Computation rules",
+                  "Computation"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "____Function_application": {
+                    "opacity": 1
+                  },
+                  "____Function_extensionality": {
+                    "opacity": 1
+                  },
+                  "____Unfolding_definitions": {
+                    "opacity": 1
+                  },
+                  "____Recursor_reduction": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Other rules",
+                "id": "Other_rules",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "Proof_irrelevance",
+                    "enabled": "enabled",
+                    "name": "Proof irrelevance",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Nature of the rule",
+                      "Premises",
+                      "Conclusion",
+                      "Meaning",
+                      "Example — rfl",
+                      "Proof irrelevance"
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Quotient_reduction",
+                    "enabled": "enabled",
+                    "name": "Quotient reduction",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Kernel quotient reduction",
+                      "Quot.mk heading",
+                      "Quot.mk explanation",
+                      "Quot.mk mapping",
+                      "Relation subscript",
+                      "Quot.lift heading",
+                      "Quot.lift explanation",
+                      "Lifted function type",
+                      "Well-definedness introduction",
+                      "Well-definedness condition",
+                      "Definitional equality introduction",
+                      "Lift on an equivalence class",
+                      "Kernel rule conclusion",
+                      "Quotient reduction"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Structure_eta",
+                    "enabled": "enabled",
+                    "name": "Structure eta",
+                    "merged": false,
+                    "keywords": [
+                      "Rule name",
+                      "Structure eta equality",
+                      "Meaning",
+                      "Structure eta"
+                    ],
+                    "eventId": "3"
+                  }
+                ],
+                "keywords": [
+                  "Other rules"
+                ],
+                "eventId": "3",
+                "originalParams": {
+                  "Proof_irrelevance": {
+                    "opacity": 1
+                  },
+                  "Quotient_reduction": {
+                    "opacity": 1
+                  },
+                  "Structure_eta": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "show",
+                "id": "Undecidability_and_isDefEq_guarantee",
+                "enabled": "enabled",
+                "name": "Undecidability and isDefEq guarantee",
+                "merged": false,
+                "keywords": [
+                  "Undecidability",
+                  "Important label",
+                  "Successful isDefEq check",
+                  "Definitional equality conclusion",
+                  "Undecidability and isDefEq guarantee"
+                ],
+                "eventId": "7"
+              }
+            ],
+            "keywords": [
+              "Definitional equality judgement",
+              "Equality"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "Equality_judgement___notation": {
+                "opacity": 1
+              },
+              "Equality_judgement___explanation": {
+                "opacity": 1
+              },
+              "Undecidability_and_isDefEq_guarantee": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "What's not modelled",
+            "id": "What_s_not_modelled",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "child",
+                "name": "Induction",
+                "id": "Induction",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "Each_inductive_type_comes_equipped_with_inductor_",
+                    "enabled": "enabled",
+                    "name": "Each inductive type comes equipped with inductor.",
+                    "merged": false,
+                    "keywords": [
+                      "Each inductive type comes equipped with inductor."
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Tree_definition",
+                    "enabled": "enabled",
+                    "name": "Tree definition",
+                    "merged": false,
+                    "keywords": [
+                      "Tree α n — trees with leaves labelled by α",
+                      "inductive Tree (α : Type u) : Nat → Type u where",
+                      "α is a parameter; n is an index.",
+                      "Tree definition"
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Tree_rec",
+                    "enabled": "enabled",
+                    "name": "Tree.rec",
+                    "merged": false,
+                    "keywords": [
+                      "Tree.rec"
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Parameter",
+                    "enabled": "enabled",
+                    "name": "Parameter",
+                    "merged": false,
+                    "keywords": [
+                      "Parameter",
+                      "Parameter formula",
+                      "Universe u",
+                      "Parameter punctuation"
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Motive",
+                    "enabled": "enabled",
+                    "name": "Motive",
+                    "merged": false,
+                    "keywords": [
+                      "Motive",
+                      "∀ 𝑃 : (∀ 𝑛 : ℕ. Tree α 𝑛 → Sort(𝑣))."
+                    ],
+                    "eventId": "15"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Minor_premise___leaf",
+                    "enabled": "enabled",
+                    "name": "Minor premise — leaf",
+                    "merged": false,
+                    "keywords": [
+                      "Minor premise — leaf",
+                      "(∀ 𝑎 : α. 𝑃 0 (leaf 𝑎)) →"
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Minor_premise___node",
+                    "enabled": "enabled",
+                    "name": "Minor premise — node",
+                    "merged": false,
+                    "keywords": [
+                      "Minor premise — node",
+                      "(∀ 𝑛 : ℕ. ∀ 𝑙, 𝑟 : Tree α 𝑛.",
+                      "Two induction hypotheses"
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Index",
+                    "enabled": "enabled",
+                    "name": "Index",
+                    "merged": false,
+                    "keywords": [
+                      "Index",
+                      "∀ 𝑛 : ℕ."
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Major_premise",
+                    "enabled": "enabled",
+                    "name": "Major premise",
+                    "merged": false,
+                    "keywords": [
+                      "Major premise",
+                      "∀ 𝑡 : Tree α 𝑛."
+                    ],
+                    "eventId": "10"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Result",
+                    "enabled": "enabled",
+                    "name": "Result",
+                    "merged": false,
+                    "keywords": [
+                      "Result",
+                      "𝑃 𝑛 𝑡"
+                    ],
+                    "eventId": "11"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Recursive_sum",
+                    "enabled": "enabled",
+                    "name": "Recursive sum",
+                    "merged": false,
+                    "keywords": [
+                      "Example — sum of the leaves",
+                      "def sum : (n : Nat) → Tree Nat n → Nat",
+                      "Recursive sum"
+                    ],
+                    "eventId": "12"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Inductor_application",
+                    "enabled": "enabled",
+                    "name": "Inductor application",
+                    "merged": false,
+                    "keywords": [
+                      "The same sum via Tree.rec",
+                      "01 · Code — Tree.rec application",
+                      "Motive",
+                      "fun _ _ => Nat",
+                      "Every recursive call returns a natural number.",
+                      "Minor premise — leaf",
+                      "fun a => a",
+                      "Return the value stored in the leaf.",
+                      "Minor premise — node",
+                      "fun n l r sl sr => sl + sr",
+                      "Add the results of the two recursive calls.",
+                      "Major premise",
+                      "t",
+                      "The tree we want to process.",
+                      "Inductor application"
+                    ],
+                    "eventId": "13"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Non_recursive_types___destructor",
+                    "enabled": "enabled",
+                    "name": "Non-recursive types — destructor",
+                    "merged": false,
+                    "keywords": [
+                      "For simple non-recursive types, there are no induction hypotheses;\nthe inductor becomes a destructor.",
+                      "Option α",
+                      "→",
+                      "none   ↦   𝑃 none",
+                      "some 𝑎   ↦   𝑃 (some 𝑎)",
+                      "Non-recursive types — destructor"
+                    ],
+                    "eventId": "14"
+                  }
+                ],
+                "keywords": [
+                  "Induction"
+                ],
+                "eventId": "1",
+                "originalParams": {
+                  "Each_inductive_type_comes_equipped_with_inductor_": {
+                    "opacity": 1
+                  },
+                  "Tree_definition": {
+                    "opacity": 1
+                  },
+                  "Tree_rec": {
+                    "opacity": 1
+                  },
+                  "Parameter": {
+                    "opacity": 1
+                  },
+                  "Minor_premise___leaf": {
+                    "opacity": 1
+                  },
+                  "Minor_premise___node": {
+                    "opacity": 1
+                  },
+                  "Index": {
+                    "opacity": 1
+                  },
+                  "Major_premise": {
+                    "opacity": 1
+                  },
+                  "Result": {
+                    "opacity": 1
+                  },
+                  "Recursive_sum": {
+                    "opacity": 1
+                  },
+                  "Inductor_application": {
+                    "opacity": 1
+                  },
+                  "Non_recursive_types___destructor": {
+                    "opacity": 1
+                  },
+                  "Motive": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "type": "child",
+                "name": "Propositional equality",
+                "id": "Propositional_equality",
+                "enabled": "enabled",
+                "merged": false,
+                "children": [
+                  {
+                    "type": "show",
+                    "id": "Propositional_equality_is_actually_defined_in_the_language_",
+                    "enabled": "enabled",
+                    "name": "Propositional equality is actually defined in the language.",
+                    "merged": false,
+                    "keywords": [
+                      "Propositional equality is actually defined in the language."
+                    ],
+                    "eventId": "1"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Eq___inductive_definition",
+                    "enabled": "enabled",
+                    "name": "Eq — inductive definition",
+                    "merged": false,
+                    "keywords": [
+                      "Eq definition — code",
+                      "Eq — inductive definition"
+                    ],
+                    "eventId": "2"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Parameters",
+                    "enabled": "enabled",
+                    "name": "Parameters",
+                    "merged": false,
+                    "keywords": [
+                      "Parameters",
+                      "α : Sort(𝑢)",
+                      "Remain fixed throughout the inductive construction."
+                    ],
+                    "eventId": "3"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Index",
+                    "enabled": "enabled",
+                    "name": "Index",
+                    "merged": false,
+                    "keywords": [
+                      "Index",
+                      "𝑏 : α",
+                      "Determines which member of the inductive family we inhabit."
+                    ],
+                    "eventId": "4"
+                  },
+                  {
+                    "type": "show",
+                    "id": "The_only_constructor",
+                    "enabled": "enabled",
+                    "name": "The only constructor",
+                    "merged": false,
+                    "keywords": [
+                      "The only constructor",
+                      "refl(𝑎) : Eq 𝑎 𝑎",
+                      "The constructor fixes the index to be equal to the parameter."
+                    ],
+                    "eventId": "5"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Eq_rec",
+                    "enabled": "enabled",
+                    "name": "Eq.rec",
+                    "merged": false,
+                    "keywords": [
+                      "Eq.rec"
+                    ],
+                    "eventId": "6"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Parameters2",
+                    "enabled": "enabled",
+                    "name": "Parameters",
+                    "merged": false,
+                    "keywords": [
+                      "Parameters",
+                      "∀ 𝐴 : Sort(𝑢). ∀ 𝑎 : 𝐴."
+                    ],
+                    "eventId": "7"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Motive",
+                    "enabled": "enabled",
+                    "name": "Motive",
+                    "merged": false,
+                    "keywords": [
+                      "Motive",
+                      "∀ 𝑃 : (∀ 𝑏 : 𝐴. 𝑎 = 𝑏 → Sort(𝑣)).",
+                      "Depends on both the index and the element of the inductive family."
+                    ],
+                    "eventId": "8"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Minor_premise___refl",
+                    "enabled": "enabled",
+                    "name": "Minor premise — refl",
+                    "merged": false,
+                    "keywords": [
+                      "Minor premise — refl",
+                      "𝑃 𝑎 (refl(𝑎)) →",
+                      "One constructor, no recursive arguments, no induction hypotheses."
+                    ],
+                    "eventId": "9"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Index2",
+                    "enabled": "enabled",
+                    "name": "Index",
+                    "merged": false,
+                    "keywords": [
+                      "Index",
+                      "∀ 𝑏 : 𝐴."
+                    ],
+                    "eventId": "10"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Major_premise",
+                    "enabled": "enabled",
+                    "name": "Major premise",
+                    "merged": false,
+                    "keywords": [
+                      "Major premise",
+                      "∀ ℎ : 𝑎 = 𝑏."
+                    ],
+                    "eventId": "11"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Result",
+                    "enabled": "enabled",
+                    "name": "Result",
+                    "merged": false,
+                    "keywords": [
+                      "Result",
+                      "𝑃 𝑏 ℎ"
+                    ],
+                    "eventId": "12"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Eq_rec2",
+                    "enabled": "enabled",
+                    "name": "Eq.rec",
+                    "merged": false,
+                    "keywords": [
+                      "Eq.rec"
+                    ],
+                    "eventId": "13"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Parameters3",
+                    "enabled": "enabled",
+                    "name": "Parameters",
+                    "merged": false,
+                    "keywords": [
+                      "Parameters",
+                      "∀ 𝐴 : Sort(𝑢). ∀ 𝑎 : 𝐴."
+                    ],
+                    "eventId": "14"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Motive___simplified",
+                    "enabled": "enabled",
+                    "name": "Motive — simplified",
+                    "merged": false,
+                    "keywords": [
+                      "Motive — simplified",
+                      "∀ 𝑃 : (𝐴 → Sort(𝑣))."
+                    ],
+                    "eventId": "15"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Minor_premise___refl2",
+                    "enabled": "enabled",
+                    "name": "Minor premise — refl",
+                    "merged": false,
+                    "keywords": [
+                      "Minor premise — refl",
+                      "𝑃 𝑎 →"
+                    ],
+                    "eventId": "16"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Index3",
+                    "enabled": "enabled",
+                    "name": "Index",
+                    "merged": false,
+                    "keywords": [
+                      "Index",
+                      "∀ 𝑏 : 𝐴."
+                    ],
+                    "eventId": "17"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Major_premise2",
+                    "enabled": "enabled",
+                    "name": "Major premise",
+                    "merged": false,
+                    "keywords": [
+                      "Major premise",
+                      "∀ ℎ : 𝑎 = 𝑏."
+                    ],
+                    "eventId": "18"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Result2",
+                    "enabled": "enabled",
+                    "name": "Result",
+                    "merged": false,
+                    "keywords": [
+                      "Result",
+                      "𝑃 𝑏"
+                    ],
+                    "eventId": "19"
+                  },
+                  {
+                    "type": "show",
+                    "id": "It_can_be_defined_using_the_full_inductor_",
+                    "enabled": "enabled",
+                    "name": "It can be defined using the full inductor.",
+                    "merged": false,
+                    "keywords": [
+                      "It can be defined using the full inductor."
+                    ],
+                    "eventId": "20"
+                  },
+                  {
+                    "type": "show",
+                    "id": "It_can_be_defined_using_the_full_inductor_",
+                    "enabled": "enabled",
+                    "name": "It can be defined using the full inductor.",
+                    "merged": false,
+                    "keywords": [
+                      "It can be defined using the full inductor."
+                    ],
+                    "eventId": "21"
+                  },
+                  {
+                    "type": "show",
+                    "id": "Substitution_of_equals_for_equals",
+                    "enabled": "enabled",
+                    "name": "Substitution of equals for equals",
+                    "merged": false,
+                    "keywords": [
+                      "What have we obtained?",
+                      "𝑃(𝑎)       𝑎 = 𝑏",
+                      "𝑃(𝑏)",
+                      "Substitution of equals for equals.",
+                      "Substitution of equals for equals"
+                    ],
+                    "eventId": "22"
+                  }
+                ],
+                "keywords": [
+                  "Propositional equality"
+                ],
+                "eventId": "2",
+                "originalParams": {
+                  "Propositional_equality_is_actually_defined_in_the_language_": {
+                    "opacity": 1
+                  },
+                  "Eq___inductive_definition": {
+                    "opacity": 1
+                  },
+                  "Parameters": {
+                    "opacity": 1
+                  },
+                  "Index": {
+                    "opacity": 1
+                  },
+                  "The_only_constructor": {
+                    "opacity": 1
+                  },
+                  "Eq_rec": {
+                    "opacity": 1
+                  },
+                  "Parameters2": {
+                    "opacity": 1
+                  },
+                  "Motive": {
+                    "opacity": 1
+                  },
+                  "Minor_premise___refl": {
+                    "opacity": 1
+                  },
+                  "Index2": {
+                    "opacity": 1
+                  },
+                  "Major_premise": {
+                    "opacity": 1
+                  },
+                  "Result": {
+                    "opacity": 1
+                  },
+                  "Eq_rec2": {
+                    "opacity": 1
+                  },
+                  "Parameters3": {
+                    "opacity": 1
+                  },
+                  "Motive___simplified": {
+                    "opacity": 1
+                  },
+                  "Minor_premise___refl2": {
+                    "opacity": 1
+                  },
+                  "Index3": {
+                    "opacity": 1
+                  },
+                  "Major_premise2": {
+                    "opacity": 1
+                  },
+                  "Result2": {
+                    "opacity": 1
+                  },
+                  "It_can_be_defined_using_the_full_inductor_": {
+                    "opacity": 1
+                  },
+                  "Substitution_of_equals_for_equals": {
+                    "opacity": 1
+                  }
+                }
+              }
+            ],
+            "keywords": [
+              "What's not modelled"
+            ],
+            "eventId": "3",
+            "originalParams": {}
+          }
+        ],
+        "keywords": [
+          "Lean's dependent type theory",
+          "Lean's DTT"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "Grammar_prefix___T____": {
+            "opacity": 1
+          },
+          "01___variable": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          },
+          "Group_2": {
+            "opacity": 1
+          },
+          "Group_3": {
+            "opacity": 1
+          },
+          "Group_4": {
+            "opacity": 1
+          },
+          "Group_5": {
+            "opacity": 1
+          },
+          "Standard_constructors___bvar_to_forallE": {
+            "opacity": 1
+          },
+          "Not_present_in_VExpr___separate_block": {
+            "opacity": 1
+          }
+        }
+      }
+    ],
+    "keywords": [
+      "Dependent Type theory revisited",
+      "new slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "What_do_we_trust_when_we_trust_a_Lean_proof_": {
+        "opacity": 1
+      },
+      "lean_pipeline_1": {
+        "opacity": 1
+      },
+      "Formalization_correctness": {
+        "opacity": 1
+      },
+      "Elaboration_correctness": {
+        "opacity": 1
+      },
+      "Logical_consistency": {
+        "opacity": 1
+      },
+      "Kernel_soundness": {
+        "opacity": 1
+      },
+      "Execution_correctness": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

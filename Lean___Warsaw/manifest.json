@@ -372,7 +372,7 @@
                   }
                 ],
                 "keywords": [
-                  "IND-CPA: Indistingdishability under Chosen Plaintext Attack",
+                  "IND-CPA: Indistinguishability under Chosen Plaintext Attack",
                   "IND-CPA"
                 ],
                 "eventId": "1",
@@ -458,7 +458,7 @@
                   }
                 ],
                 "keywords": [
-                  "RAND-CPA: Indistingdishability from random noise",
+                  "RAND-CPA: Indistinguishability from random noise",
                   "IND-CPA-RAND"
                 ],
                 "eventId": "2",
@@ -568,7 +568,7 @@
                   }
                 ],
                 "keywords": [
-                  "IND-CCA: Indistingdishability under Chosen Ciphertext Attack",
+                  "IND-CCA: Indistinguishability under Chosen Ciphertext Attack",
                   "IND-CCA"
                 ],
                 "eventId": "3",
@@ -589,7 +589,7 @@
               }
             ],
             "keywords": [
-              "Secure enscryption schemes",
+              "Secure encryption schemes",
               "Encryption Schemes"
             ],
             "eventId": "1",
@@ -1897,7 +1897,7 @@
         "children": [
           {
             "type": "child",
-            "name": "Cryptographic expresions",
+            "name": "Cryptographic Expressions",
             "id": "Cryptographic_expresions",
             "enabled": "enabled",
             "merged": false,
@@ -1992,8 +1992,7 @@
               }
             ],
             "keywords": [
-              "Cryptographic Expressions",
-              "Cryptographic expresions"
+              "Cryptographic Expressions"
             ],
             "eventId": "1",
             "originalParams": {
@@ -2025,7 +2024,7 @@
           },
           {
             "type": "child",
-            "name": "Computational indistingushability",
+            "name": "Computational Indistinguishability",
             "id": "Computational_indistingushability",
             "enabled": "enabled",
             "merged": false,
@@ -2153,8 +2152,7 @@
               }
             ],
             "keywords": [
-              "Computational Indistinguishability",
-              "Computational indistingushability"
+              "Computational Indistinguishability"
             ],
             "eventId": "2",
             "originalParams": {
@@ -2507,10 +2505,10 @@
             "type": "show",
             "id": "Computational_iff_symbolic",
             "enabled": "enabled",
-            "name": "Computational iff symbolic",
+            "name": "Computational implied by symbolic",
             "merged": false,
             "keywords": [
-              "Computational iff symbolic"
+              "Computational implied by symbolic"
             ],
             "eventId": "8"
           },
