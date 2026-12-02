@@ -443,7 +443,7 @@
               },
               {
                 "type": "child",
-                "name": "Equlvalence",
+                "name": "Equivalence",
                 "id": "Equlvalence",
                 "enabled": "enabled",
                 "merged": false,
@@ -564,7 +564,7 @@
                 ],
                 "keywords": [
                   "Structural rules",
-                  "Equlvalence"
+                  "Equivalence"
                 ],
                 "eventId": "1",
                 "originalParams": {
@@ -863,11 +863,12 @@
                     "type": "show",
                     "id": "Motive",
                     "enabled": "enabled",
-                    "name": "Motive",
+                    "name": "Tree_rec_motive_reveal",
                     "merged": false,
                     "keywords": [
-                      "Motive",
-                      "∀ 𝑃 : (∀ 𝑛 : ℕ. Tree α 𝑛 → Sort(𝑣))."
+                      "Tree_rec_motive_heading",
+                      "∀ 𝑃 : (∀ 𝑛 : ℕ. Tree α 𝑛 → Sort(𝑣)).",
+                      "Tree_rec_motive_reveal"
                     ],
                     "eventId": "15"
                   },
@@ -954,7 +955,7 @@
                     "keywords": [
                       "The same sum via Tree.rec",
                       "01 · Code — Tree.rec application",
-                      "Motive",
+                      "Sum_motive_heading",
                       "fun _ _ => Nat",
                       "Every recursive call returns a natural number.",
                       "Minor premise — leaf",
@@ -966,6 +967,8 @@
                       "Major premise",
                       "t",
                       "The tree we want to process.",
+                      "Sum_parameter_heading",
+                      "Sum_parameter_Nat",
                       "Inductor application"
                     ],
                     "eventId": "13"
@@ -1423,7 +1426,7 @@
       }
     ],
     "keywords": [
-      "Dependent Type theory revisited",
+      "Dependent type theory revisited",
       "new slide"
     ],
     "eventId": "root",
